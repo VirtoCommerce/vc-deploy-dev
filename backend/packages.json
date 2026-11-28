@@ -374,10 +374,6 @@
           "BlobName": "VirtoCommerce.TaskManagement_3.1010.0-alpha.230.zip"
         },
         {
-          "Id": "VirtoCommerce.Payment",
-          "BlobName": "VirtoCommerce.Payment_3.1014.0-alpha.322.zip"
-        },
-        {
           "Id": "VirtoCommerce.GDPR",
           "BlobName": "VirtoCommerce.GDPR_3.1006.0-alpha.195.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1029.0-alpha.410.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Payment",
+          "BlobName": "VirtoCommerce.Payment_3.1015.0-alpha.324.zip"
         }
       ]
     }
