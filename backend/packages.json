@@ -2,7 +2,7 @@
   "ManifestVersion": "2.0",
   "PlatformVersion": "3.1107.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1107.0-pr-3182-2232-vcst-7074-2232d606",
+  "PlatformImageTag": "3.1107.0-pr-3182-0880-vcst-7074-0880bccf",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -61,7 +61,7 @@
           "BlobName": "VirtoCommerce.AdminAngularJs_3.1099.0-pr-7-ef1c.zip"
         },
         {
-          "BlobName": "VirtoCommerce.AdminShell_3.1102.0-pr-25-738b.zip"
+          "BlobName": "VirtoCommerce.AdminShell_3.1102.0-pr-25-5d0e.zip"
         }
       ]
     },
