@@ -218,10 +218,6 @@
           "BlobName": "VirtoCommerce.ProductComparison_3.1000.0-alpha.7.zip"
         },
         {
-          "Id": "VirtoCommerce.AdminShell",
-          "BlobName": "VirtoCommerce.AdminShell_3.1101.0-alpha.61.zip"
-        },
-        {
           "Id": "VirtoCommerce.Orders",
           "BlobName": "VirtoCommerce.Orders_3.1022.0-alpha.1468.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Payment",
           "BlobName": "VirtoCommerce.Payment_3.1015.0-alpha.324.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "BlobName": "VirtoCommerce.AdminShell_3.1102.0-alpha.64.zip"
         }
       ]
     }
