@@ -226,10 +226,6 @@
           "BlobName": "VirtoCommerce.ApplicationInsights_3.1008.0-alpha.90.zip"
         },
         {
-          "Id": "VirtoCommerce.AdminAngularJs",
-          "BlobName": "VirtoCommerce.AdminAngularJs_3.1098.0-alpha.20.zip"
-        },
-        {
           "Id": "VirtoCommerce.Xapi",
           "BlobName": "VirtoCommerce.Xapi_3.1033.0-alpha.236.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.AdminShell",
           "BlobName": "VirtoCommerce.AdminShell_3.1102.0-alpha.64.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminAngularJs",
+          "BlobName": "VirtoCommerce.AdminAngularJs_3.1099.0-alpha.23.zip"
         }
       ]
     }
