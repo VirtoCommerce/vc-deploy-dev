@@ -39,13 +39,24 @@
       MCP__Scopes__ucp__AllowSelfRegisteredClients: true
       # Behind the ingress the platform sees http; without this the OAuth issuer is http:// and no client accepts it (virtostart sets it too).
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
+    # --- Intent Search (VirtoCommerce.IntentSearch, added 2026-11-30, trial on platform 3.1107) ---
+    # Values are NAMES of secrets in Key Vault "vcptcore", not the values. This repo is public:
+    # the Weaviate cluster URL is kept out of it too. The module reads both sections.
+    secretConfig:
+      Weaviate__Url: intentsearch-weaviate-url
+      Weaviate__ApiKey: intentsearch-weaviate-apikey
+      Weaviate__HuggingFaceToken: intentsearch-hf-token
+      Categorization__WeaviateUrl: intentsearch-weaviate-url
+      Categorization__WeaviateApiKey: intentsearch-weaviate-apikey
+      Categorization__HuggingfaceToken: intentsearch-hf-token
   storefront:
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/storefront
     imageTag: 6.0
     config:
       APPINSIGHTS_INSTRUMENTATIONKEY: adc98546-3f8a-4462-a0b2-7c822b5565ba
     themes:
-      FE: https://github.com/VirtoCommerce/vc-frontend-next/releases/download/3.3.0/vc-frontend-next-3.3.0.zip
+      # = theme/artifact.json (keep in sync: an infra deploy re-applies this value and would revert the theme)
+      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.3.0-akzonobel-3-3-0-gd3d7b4a.zip
   customApps:
     app1:
       enabled: false
