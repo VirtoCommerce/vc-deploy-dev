@@ -116,7 +116,7 @@
       FileUpload__Scopes__6__AllowedExtensions__3: .webp
       FileUpload__Scopes__6__AllowedExtensions__4: .pdf
       DOTNET_USE_POLLING_FILE_WATCHER: true
-      Reload: 32
+      Reload: 33
 
       Serilog__Using__0: Serilog.Sinks.Console
       Serilog__Using__1: Serilog.Sinks.ApplicationInsights
@@ -160,7 +160,7 @@
       #Notifications__SmsDefaultSender: +17012510519
       #Notifications__DefaultReplyTo: kutasina.elena@gmail.com
       #Notifications__DefaultSender: virto.start@virtoway.com
-      Notifications__DefaultSender: website@aras.nl
+      Notifications__DefaultSender: virto.start@virtoway.com
       #Notifications__Gateway: MicrosoftGraph
       Notifications__MicrosoftGraph__ApplicationId: 24ffedfb-a93a-4fea-a078-dcdcf233d995
       Notifications__MicrosoftGraph__TenantId: 70697aab-b16c-4648-ad2b-5cc5b193e9a5
