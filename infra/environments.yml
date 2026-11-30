@@ -1,7 +1,7 @@
-- name: vcptcore-qa1
+- name: vcptcore-subscription
   gitops: true
   production: false
-  servicePlan: P2
+  servicePlan: B1
   platform:
     headers:
       Cross-Origin-Resource-Policy: cross-origin
@@ -116,7 +116,7 @@
       FileUpload__Scopes__6__AllowedExtensions__3: .webp
       FileUpload__Scopes__6__AllowedExtensions__4: .pdf
       DOTNET_USE_POLLING_FILE_WATCHER: true
-      Reload: 31
+      Reload: 1
 
       Serilog__Using__0: Serilog.Sinks.Console
       Serilog__Using__1: Serilog.Sinks.ApplicationInsights
@@ -140,7 +140,7 @@
 
       #EnvironmentCompareSettings
 
-      EnvironmentsCompare__CurrentEnvironmentName: VCPTCORE-QA1
+      EnvironmentsCompare__CurrentEnvironmentName: vcptcore-subscription
       EnvironmentsCompare__ComparableEnvironments__0__Name: VCPTCORE-QA
       EnvironmentsCompare__ComparableEnvironments__0__Url: https://vcptcore-qa.govirto.com
       EnvironmentsCompare__ComparableEnvironments__1__Name: VCST
@@ -176,8 +176,8 @@
       VirtoCommerce__Stores__DefaultStore: B2B-store
       PushNotifications__ForceWebSockets: true
       PushNotifications__ScalabilityMode: RedisBackplane
-      PushNotifications__RedisBackplane__ChannelName: vcptcore-qa1-chanel
-      DistributedLock__KeyPrefix: vcptcore-qa1
+      PushNotifications__RedisBackplane__ChannelName: vcptcore-subscription-chanel
+      DistributedLock__KeyPrefix: vcptcore-subscription
       PushMessages__UseFirebaseCloudMessaging: true
       PushMessages__FcmSenderOptions__Type: service_account
       PushMessages__FcmSenderOptions__ProjectId: vcptcore-qa
@@ -204,15 +204,15 @@
       Search__PickupLocationFullTextSearchEnabled: true
 
       Search__DocumentScopes__0__DocumentType: Product
-      Search__DocumentScopes__0__Scope: vcptcore-qa1-platformvcptcore-scope11
+      Search__DocumentScopes__0__Scope: vcptcore-subscription-platformvcptcore-scope11
       Search__DocumentScopes__2__DocumentType: Category
-      Search__DocumentScopes__2__Scope: vcptcore-qa1-platformvcptcore-scope55
+      Search__DocumentScopes__2__Scope: vcptcore-subscription-platformvcptcore-scope55
       Search__DocumentScopes__3__DocumentType: Member
-      Search__DocumentScopes__3__Scope: vcptcore-qa1-platformvcptcore-scope33
+      Search__DocumentScopes__3__Scope: vcptcore-subscription-platformvcptcore-scope33
       Search__DocumentScopes__4__DocumentType: CustomerOrder
-      Search__DocumentScopes__4__Scope: vcptcore-qa1-platformvcptcore-scope44
+      Search__DocumentScopes__4__Scope: vcptcore-subscription-platformvcptcore-scope44
       Search__DocumentScopes__5__DocumentType: ContentFile
-      Search__DocumentScopes__5__Scope: vcptcore-qa1-platformvcptcore-scope66
+      Search__DocumentScopes__5__Scope: vcptcore-subscription-platformvcptcore-scope66
 
       #Search__ElasticSearch__EnableCompatibilityMode: true
       #Search__ElasticSearch__HealthCheckTimeout: 10
@@ -285,8 +285,8 @@
       AzureAd__DefaultUserRoles__1: Order manager
       PasswordLogin__Enabled: true
       PasswordLogin__Priority: 0
-      Content__FileSystem__PublicUrl: https://vcptcore-qa1.govirto.com/cms-content/
-      Assets__FileSystem__PublicUrl: https://vcptcore-qa1.govirto.com/cms-content/assets/
+      Content__FileSystem__PublicUrl: https://vcptcore-subscription.govirto.com/cms-content/
+      Assets__FileSystem__PublicUrl: https://vcptcore-subscription.govirto.com/cms-content/assets/
       #Assets__Provider: FileSystem
       Assets__Provider: AzureBlobStorage
       Assets__AzureBlobStorage__RootPath: catalog
@@ -322,7 +322,7 @@
       PasswordLogin__DetailedErrors: true
       Payments__AuthorizeNet__ApiLogin: 52B9X7vb4
       Tax__Avalara__AccountNumber: 2000188799
-      APPINSIGHTS_INSTRUMENTATIONKEY: bd723c64-aa55-4ae1-9891-50244a4719f0
+      APPINSIGHTS_INSTRUMENTATIONKEY: 5ae842af-c5d2-475c-a850-a91b9e5a4bb5
       #VirtoCommerce__ApplicationInsights__RoleName: This is QA role
       #VirtoCommerce__ApplicationInsights__RoleInstance: This is instance of QA
       Caching__CacheEnabled: true
@@ -382,7 +382,7 @@
       VirtoCommerce__ModuleSequenceBoost__0: VirtoCommerce.AuditLog
 
       #UnitOfMeasure default settings
-      Measures__DefaultSource: https://vcptcore-qa1.govirto.com/cms-content/assets/measures/VirtoCommerce.Catalog.json
+      Measures__DefaultSource: https://vcptcore-subscription.govirto.com/cms-content/assets/measures/VirtoCommerce.Catalog.json
 
     secretConfig:
       Payments__AuthorizeNet__TxnKey: authorizenet-txnkey-vs
@@ -399,7 +399,7 @@
       Notifications__Smtp__Password: smtppassword-sendgrid
       Search__ElasticAppSearch__PrivateApiKey: elasticappsearch
       Serilog__WriteTo__1__Args__connectionString: connectionstringaiqa
-      APPLICATIONINSIGHTS_CONNECTION_STRING: appinsights-connectionstring-vcptcore-qa1
+      APPLICATIONINSIGHTS_CONNECTION_STRING: appinsights-connectionstring-vcptcore-subscription
       EventBus__Connections__0__ConnectionOptionsSerialized: eventbusconnection
       #Assets__AzureBlobStorage__ConnectionString: azureblobconnectionstring
       PushMessages__FcmSenderOptions__PrivateKey: firebase-privatekey
@@ -413,7 +413,7 @@
       EnvironmentsCompare__ComparableEnvironments__1__ApiKey: environmentscompare-apikey
       EnvironmentsCompare__ComparableEnvironments__2__ApiKey: environmentscompare-apikey
       Notifications__MicrosoftGraph__SecretValue: msgraph-notifications-secretvalue
-      PushNotifications__HubUrl: pushnotifications-huburl-vcptcore-qa1
+      PushNotifications__HubUrl: pushnotifications-huburl-vcptcore-subscription
       PushMessages__FcmReceiverOptions__ApiKey: fcm-receiver-apikey
       Search__OpenSearch__Password: opensearch-password
       Search__AlgoliaSearch__ApiKey: algolia-apikey
@@ -432,21 +432,7 @@
 
 
   storefront:
-    headers:
-      Cross-Origin-Resource-Policy: cross-origin
-      Cache-Control: max-age=7200
     enabled: false
-    imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/storefront
-    imageTag: 6.43.0-alpha.1043-vcst-905-login-is-admin-0550785e
-    servicePlan: S1
-    config:
-      Reload: 21
-      DOTNET_USE_POLLING_FILE_WATCHER: true
-      SnapshotCollectorConfiguration__IsEnabled: false
-      VirtoCommerce__DefaultStore: B2B-store
-      VirtoCommerce__Endpoint__Password: store
-      CookieAuthenticationOptions__ExpireTimeSpan: 10:00:00
-      Swagger__UI__Enable: true
     themes:
       B2B-store: https://github.com/VirtoCommerce/vc-theme-b2b-vue/releases/download/2.2.0/vc-theme-b2b-vue-2.2.0.zip
   ingress: {}
@@ -463,7 +449,7 @@
         Reload: 20
     app2:
       enabled: false
-      servicePlan: P1
+      servicePlan: B1
       type: platform
       name: platfrom1
       imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
@@ -484,7 +470,7 @@
         #Notifications__Smtp__Password: smtppassword
         Search__ElasticAppSearch__PrivateApiKey: elasticappsearch
   routes:
-  - host: vcptcore-qa1-storefront.govirto.com
+  - host: vcptcore-subscription-storefront.govirto.com
     root: B2B-store
     paths:
     - path: /xapi
