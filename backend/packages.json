@@ -188,10 +188,6 @@
           "Version": "3.1008.0"
         },
         {
-          "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1021.0"
-        },
-        {
           "Id": "VirtoCommerce.Pricing",
           "Version": "3.1011.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.XOrder",
           "Version": "3.1020.0"
+        },
+        {
+          "Id": "VirtoCommerce.Notifications",
+          "Version": "3.1024.0"
         }
       ]
     },
