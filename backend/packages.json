@@ -56,6 +56,9 @@
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1055.0-pr-921-855d",
           "BlobName": "VirtoCommerce.Catalog_3.1055.0-pr-921-855d.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Notifications_3.1022.0-pr-212-b77b.zip"
         }
       ]
     },
@@ -224,10 +227,6 @@
         {
           "Id": "VirtoCommerce.NativePaymentMethods",
           "Version": "3.1005.0"
-        },
-        {
-          "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1021.0"
         },
         {
           "Id": "VirtoCommerce.OTP",
