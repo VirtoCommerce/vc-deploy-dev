@@ -286,10 +286,6 @@
           "BlobName": "VirtoCommerce.BulkActionsModule_3.1006.0-alpha.276.zip"
         },
         {
-          "Id": "VirtoCommerce.Quote",
-          "BlobName": "VirtoCommerce.Quote_3.1009.0-alpha.542.zip"
-        },
-        {
           "Id": "VirtoCommerce.OrderManagement",
           "BlobName": "VirtoCommerce.OrderManagement_3.1006.0-alpha.66.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.XOrder",
           "BlobName": "VirtoCommerce.XOrder_3.1020.0-alpha.159.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Quote",
+          "BlobName": "VirtoCommerce.Quote_3.1010.0-alpha.545.zip"
         }
       ]
     }
