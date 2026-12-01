@@ -39,8 +39,8 @@
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1049.0-alpha.318-vcst-6507",
-          "BlobName": "VirtoCommerce.XCart_3.1049.0-alpha.318-vcst-6507.zip"
+          "Version": "3.1049.0-pr-157-f22c",
+          "BlobName": "VirtoCommerce.XCart_3.1049.0-pr-157-f22c.zip"
         },
         {
           "Id": "VirtoCommerce.XOrder",
@@ -64,6 +64,18 @@
           "Id": "VirtoCommerce.AdminAngularJs",
           "Version": "3.1101.0-pr-9-374d",
           "BlobName": "VirtoCommerce.AdminAngularJs_3.1101.0-pr-9-374d.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.XCatalog_3.1028.0-pr-118-2b6e.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Orders_3.1024.0-pr-514-9ad9.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Xapi_3.1034.0-alpha.238-vcst-6824.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Cart_3.1017.0-alpha.832-vcst-6824.zip"
         }
       ]
     },
@@ -102,10 +114,6 @@
           "Version": "3.1035.0"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1023.0"
-        },
-        {
           "Id": "VirtoCommerce.SalesRep",
           "Version": "3.1029.0"
         },
@@ -116,14 +124,6 @@
         {
           "Id": "VirtoCommerce.XFrontend",
           "Version": "3.1011.0"
-        },
-        {
-          "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1033.0"
-        },
-        {
-          "Id": "VirtoCommerce.Cart",
-          "Version": "3.1016.0"
         },
         {
           "Id": "VirtoCommerce.PageBuilderModule",
@@ -420,10 +420,6 @@
         {
           "Id": "VirtoCommerce.MCP",
           "Version": "3.1004.0"
-        },
-        {
-          "Id": "VirtoCommerce.XCatalog",
-          "Version": "3.1027.0"
         },
         {
           "Id": "VirtoCommerce.SeqLog",
