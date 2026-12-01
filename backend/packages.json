@@ -28,29 +28,9 @@
           "BlobName": "VirtoCommerce.Subscription_3.1007.0-pr-129-5b98.zip"
         },
         {
-          "Id": "VirtoCommerce.ProductSubscription",
-          "Version": "3.1000.0-pr-1-f3de",
-          "BlobName": "VirtoCommerce.ProductSubscription_3.1000.0-pr-1-f3de.zip"
-        },
-        {
-          "Id": "VirtoCommerce.Payment",
-          "Version": "3.1012.0-alpha.334-vcst-6507",
-          "BlobName": "VirtoCommerce.Payment_3.1012.0-alpha.334-vcst-6507.zip"
-        },
-        {
           "Id": "VirtoCommerce.XCart",
           "Version": "3.1049.0-pr-157-f22c",
           "BlobName": "VirtoCommerce.XCart_3.1049.0-pr-157-f22c.zip"
-        },
-        {
-          "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1019.0-pr-56-73c7",
-          "BlobName": "VirtoCommerce.XOrder_3.1019.0-pr-56-73c7.zip"
-        },
-        {
-          "Id": "VirtoCommerce.AuthorizeNetPayment",
-          "Version": "3.1006.0-pr-16-ae7b",
-          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1006.0-pr-16-ae7b.zip"
         },
         {
           "Id": "VirtoCommerce.Catalog",
@@ -432,6 +412,18 @@
         {
           "Id": "VirtoCommerce.ElasticAppSearch",
           "Version": "3.1003.0"
+        },
+        {
+          "Id": "VirtoCommerce.Payment",
+          "Version": "3.1015.0"
+        },
+        {
+          "Id": "VirtoCommerce.XOrder",
+          "Version": "3.1020.0"
+        },
+        {
+          "Id": "VirtoCommerce.AuthorizeNetPayment",
+          "Version": "3.1005.0"
         }
       ]
     }
