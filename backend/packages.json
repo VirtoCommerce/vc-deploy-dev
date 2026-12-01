@@ -316,10 +316,6 @@
           "Version": "3.1004.0"
         },
         {
-          "Id": "VirtoCommerce.SalesRep",
-          "Version": "3.1029.0"
-        },
-        {
           "Id": "VirtoCommerce.Shipping",
           "Version": "3.1012.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1103.0"
+        },
+        {
+          "Id": "VirtoCommerce.SalesRep",
+          "Version": "3.1030.0"
         }
       ]
     },
