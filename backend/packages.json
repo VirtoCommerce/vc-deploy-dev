@@ -59,6 +59,11 @@
         },
         {
           "BlobName": "VirtoCommerce.Notifications_3.1022.0-pr-212-b77b.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminAngularJs",
+          "Version": "3.1101.0-pr-9-374d",
+          "BlobName": "VirtoCommerce.AdminAngularJs_3.1101.0-pr-9-374d.zip"
         }
       ]
     },
@@ -68,10 +73,6 @@
         "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
       ],
       "Modules": [
-        {
-          "Id": "VirtoCommerce.AdminAngularJs",
-          "Version": "3.1099.0"
-        },
         {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1102.0"
