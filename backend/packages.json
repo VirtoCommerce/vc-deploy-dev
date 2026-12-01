@@ -370,10 +370,6 @@
           "BlobName": "VirtoCommerce.Payment_3.1015.0-alpha.324.zip"
         },
         {
-          "Id": "VirtoCommerce.AdminShell",
-          "BlobName": "VirtoCommerce.AdminShell_3.1102.0-alpha.64.zip"
-        },
-        {
           "Id": "VirtoCommerce.AdminAngularJs",
           "BlobName": "VirtoCommerce.AdminAngularJs_3.1100.0-alpha.25.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Quote",
           "BlobName": "VirtoCommerce.Quote_3.1010.0-alpha.545.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "BlobName": "VirtoCommerce.AdminShell_3.1103.0-alpha.66.zip"
         }
       ]
     }
