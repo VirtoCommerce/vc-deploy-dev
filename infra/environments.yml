@@ -56,7 +56,7 @@
       APPINSIGHTS_INSTRUMENTATIONKEY: adc98546-3f8a-4462-a0b2-7c822b5565ba
     themes:
       # = theme/artifact.json (keep in sync: an infra deploy re-applies this value and would revert the theme)
-      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.3.0-akzonobel-3-3-0-colours-g937ec0d.zip
+      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.3.0-akzonobel-3-3-0-colours-ge5a88d2.zip
   customApps:
     app1:
       enabled: false
