@@ -326,7 +326,6 @@
       #VirtoCommerce__ApplicationInsights__RoleName: This is QA role
       #VirtoCommerce__ApplicationInsights__RoleInstance: This is instance of QA
       Caching__CacheEnabled: true
-      Authorization__ReturnPasswordHash: true
       Authorization__AllowApiAccessForCustomers: false
       PasswordLogin__DetailedErrors: true
       IdentityOptions__Password__RequiredLength: 3
