@@ -9,7 +9,10 @@
       "Name": "AzureBlob",
       "Container": "packages",
       "ServiceUri": "https://vc3prerelease.blob.core.windows.net",
-      "Modules": [  
+      "Modules": [
+        {
+          "BlobName": "VirtoCommerce.MFA_3.1008.0-pr-13-2fa0.zip"
+        }
       ]
     },
     {
@@ -18,10 +21,6 @@
         "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
       ],
       "Modules": [
-        {
-          "Id": "VirtoCommerce.MFA",
-          "Version": "3.1007.0"
-        },
         {
           "Id": "VirtoCommerce.OTP",
           "Version": "3.1003.0"
