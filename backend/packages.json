@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1107.0",
+  "PlatformVersion": "3.1108.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1107.0",
+  "PlatformImageTag": "3.1108.0-pr-3191-97ad-vcst-6608-login-on-behalf-97ad4b1b",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -51,6 +51,9 @@
         },
         {
           "BlobName": "VirtoCommerce.Cart_3.1017.0-alpha.832-vcst-6824.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Store_3.1017.0-pr-201-d1ff.zip"
         }
       ]
     },
@@ -267,10 +270,6 @@
         {
           "Id": "VirtoCommerce.SqlQueries",
           "Version": "3.1009.0"
-        },
-        {
-          "Id": "VirtoCommerce.Store",
-          "Version": "3.1015.0"
         },
         {
           "Id": "VirtoCommerce.Tax",
