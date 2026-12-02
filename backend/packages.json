@@ -214,10 +214,6 @@
           "BlobName": "VirtoCommerce.ProductComparison_3.1000.0-alpha.7.zip"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "BlobName": "VirtoCommerce.Orders_3.1022.0-alpha.1468.zip"
-        },
-        {
           "Id": "VirtoCommerce.ApplicationInsights",
           "BlobName": "VirtoCommerce.ApplicationInsights_3.1008.0-alpha.90.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "BlobName": "VirtoCommerce.AdminAngularJs_3.1101.0-alpha.28.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "BlobName": "VirtoCommerce.Orders_3.1024.0-alpha.1474.zip"
         }
       ]
     }
