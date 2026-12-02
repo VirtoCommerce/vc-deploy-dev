@@ -123,7 +123,6 @@
       ASPNETCORE_ENVIRONMENT: Production
       AppInsights__EnableDependencyTrackingTelemetryModule: false
       Swagger__UI__Enabled: true
-      Authorization__ReturnPasswordHash: true
       PushNotifications__ForceWebSockets: true
       PushNotifications__ScalabilityMode: RedisBackplane
       PushNotifications__RedisBackplane__ChannelName: vcptcore-regression-chanel
