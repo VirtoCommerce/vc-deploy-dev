@@ -220,7 +220,7 @@
     enabled: false
     themes:
       B2B-store: https://vc3prerelease.blob.core.windows.net/packages/vc-frontend-next-3.5.0-pr-31-e88f-e88fe33f.zip
-      B2B-loyalty: https://github.com/VirtoCommerce/vc-frontend-next/releases/download/3.3.0/vc-frontend-next-3.3.0.zip
+      B2B-loyalty: https://vc3prerelease.blob.core.windows.net/packages/vc-frontend-next-3.5.0-pr-31-e88f-e88fe33f.zip
     headers:
         Cross-Origin-Embedder-Policy: unsafe-none
         Cross-Origin-Resource-Policy: cross-origin
