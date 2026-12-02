@@ -232,10 +232,6 @@
           "Version": "3.1003.0"
         },
         {
-          "Id": "VirtoCommerce.PageBuilderModule",
-          "Version": "3.1041.0"
-        },
-        {
           "Id": "VirtoCommerce.Pages",
           "Version": "3.1013.0"
         },
@@ -302,6 +298,10 @@
         {
           "Id": "VirtoCommerce.ShipStation",
           "Version": "3.1001.0"
+        },
+        {
+          "Id": "VirtoCommerce.SiteBuilder",
+          "Version": "3.1003.0"
         },
         {
           "Id": "VirtoCommerce.Sitemaps",
