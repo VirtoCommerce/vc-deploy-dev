@@ -218,10 +218,6 @@
           "BlobName": "VirtoCommerce.ApplicationInsights_3.1008.0-alpha.90.zip"
         },
         {
-          "Id": "VirtoCommerce.Xapi",
-          "BlobName": "VirtoCommerce.Xapi_3.1034.0-pr-99-48e5.zip"
-        },
-        {
           "Id": "VirtoCommerce.XCatalog",
           "BlobName": "VirtoCommerce.XCatalog_3.1027.0-alpha.249.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Orders",
           "BlobName": "VirtoCommerce.Orders_3.1024.0-alpha.1474.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Xapi",
+          "BlobName": "VirtoCommerce.Xapi_3.1034.0-alpha.240.zip"
         }
       ]
     }
