@@ -306,10 +306,6 @@
           "BlobName": "VirtoCommerce.CustomerReviews_3.1012.0-alpha.316.zip"
         },
         {
-          "Id": "VirtoCommerce.MFA",
-          "BlobName": "VirtoCommerce.MFA_3.1007.0-alpha.27.zip"
-        },
-        {
           "Id": "VirtoCommerce.WebHooks",
           "BlobName": "VirtoCommerce.WebHooks_3.1007.0-alpha.376.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Xapi",
           "BlobName": "VirtoCommerce.Xapi_3.1034.0-alpha.240.zip"
+        },
+        {
+          "Id": "VirtoCommerce.MFA",
+          "BlobName": "VirtoCommerce.MFA_3.1008.0-alpha.31.zip"
         }
       ]
     }
