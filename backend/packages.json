@@ -290,10 +290,6 @@
           "BlobName": "VirtoCommerce.Return_3.1008.0-alpha.178.zip"
         },
         {
-          "Id": "VirtoCommerce.SqlQueries",
-          "BlobName": "VirtoCommerce.SqlQueries_3.1009.0-alpha.73.zip"
-        },
-        {
           "Id": "VirtoCommerce.BackupRestore",
           "BlobName": "VirtoCommerce.BackupRestore_3.1009.0-alpha.35.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.MFA",
           "BlobName": "VirtoCommerce.MFA_3.1008.0-alpha.31.zip"
+        },
+        {
+          "Id": "VirtoCommerce.SqlQueries",
+          "BlobName": "VirtoCommerce.SqlQueries_3.1010.0-alpha.77.zip"
         }
       ]
     }
