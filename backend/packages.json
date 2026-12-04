@@ -316,10 +316,6 @@
           "Version": "3.1049.0"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1035.0"
-        },
-        {
           "Id": "VirtoCommerce.Payment",
           "Version": "3.1015.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1104.0"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "Version": "3.1036.0"
         }
       ]
     },
