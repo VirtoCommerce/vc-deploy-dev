@@ -260,10 +260,6 @@
           "Version": "3.1002.0"
         },
         {
-          "Id": "VirtoCommerce.ImageTools",
-          "Version": "3.1010.0"
-        },
-        {
           "Id": "VirtoCommerce.CustomerReviews",
           "Version": "3.1012.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Pricing",
           "Version": "3.1012.0"
+        },
+        {
+          "Id": "VirtoCommerce.ImageTools",
+          "Version": "3.1011.0"
         }
       ]
     },
