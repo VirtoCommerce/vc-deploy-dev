@@ -354,10 +354,6 @@
           "BlobName": "VirtoCommerce.Quote_3.1010.0-alpha.545.zip"
         },
         {
-          "Id": "VirtoCommerce.AdminShell",
-          "BlobName": "VirtoCommerce.AdminShell_3.1103.0-alpha.67.zip"
-        },
-        {
           "Id": "VirtoCommerce.SalesRep",
           "BlobName": "VirtoCommerce.SalesRep_3.1031.0-alpha.92.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Catalog",
           "BlobName": "VirtoCommerce.Catalog_3.1056.0-alpha.2602.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "BlobName": "VirtoCommerce.AdminShell_3.1104.0-alpha.71.zip"
         }
       ]
     }
