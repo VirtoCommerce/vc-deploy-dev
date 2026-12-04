@@ -110,10 +110,6 @@
           "BlobName": "VirtoCommerce.CatalogPersonalization_3.1010.0-alpha.328.zip"
         },
         {
-          "Id": "VirtoCommerce.ImageTools",
-          "BlobName": "VirtoCommerce.ImageTools_3.1010.0-alpha.431.zip"
-        },
-        {
           "Id": "VirtoCommerce.EnvironmentsCompare",
           "BlobName": "VirtoCommerce.EnvironmentsCompare_3.1003.0-alpha.28.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.MFA",
           "BlobName": "VirtoCommerce.MFA_3.1009.0-alpha.34.zip"
+        },
+        {
+          "Id": "VirtoCommerce.ImageTools",
+          "BlobName": "VirtoCommerce.ImageTools_3.1011.0-alpha.440.zip"
         }
       ]
     }
