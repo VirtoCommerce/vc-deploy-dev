@@ -20,6 +20,9 @@
         },
         {
           "BlobName": "VirtoCommerce.Orders_3.1025.0-pr-516-4640.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.MFA_3.1008.0-pr-16-631a.zip"
         }
       ]
     },
@@ -84,10 +87,6 @@
         {
           "Id": "VirtoCommerce.OTP",
           "Version": "3.1003.0"
-        },
-        {
-          "Id": "VirtoCommerce.MFA",
-          "Version": "3.1007.0"
         },
         {
           "Id": "VirtoCommerce.BackgroundJobs",
