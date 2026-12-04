@@ -290,10 +290,6 @@
           "BlobName": "VirtoCommerce.MCP_3.1004.0-alpha.16.zip"
         },
         {
-          "Id": "VirtoCommerce.Tax",
-          "BlobName": "VirtoCommerce.Tax_3.1012.0-alpha.263.zip"
-        },
-        {
           "Id": "VirtoCommerce.Shipping",
           "BlobName": "VirtoCommerce.Shipping_3.1012.0-alpha.289.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.ImageTools",
           "BlobName": "VirtoCommerce.ImageTools_3.1011.0-alpha.440.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Tax",
+          "BlobName": "VirtoCommerce.Tax_3.1013.0-alpha.268.zip"
         }
       ]
     }
