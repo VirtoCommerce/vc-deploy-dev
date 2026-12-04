@@ -266,10 +266,6 @@
           "BlobName": "VirtoCommerce.Return_3.1008.0-alpha.178.zip"
         },
         {
-          "Id": "VirtoCommerce.BackupRestore",
-          "BlobName": "VirtoCommerce.BackupRestore_3.1009.0-alpha.35.zip"
-        },
-        {
           "Id": "VirtoCommerce.Passkeys",
           "BlobName": "VirtoCommerce.Passkeys_3.1002.0-alpha.13.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.BackInStock",
           "BlobName": "VirtoCommerce.BackInStock_3.1007.0-alpha.87.zip"
+        },
+        {
+          "Id": "VirtoCommerce.BackupRestore",
+          "BlobName": "VirtoCommerce.BackupRestore_3.1010.0-alpha.40.zip"
         }
       ]
     }
