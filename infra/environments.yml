@@ -5,7 +5,7 @@
   platform:
     dbProvider: AzureSQL Database
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
-    imageTag: 3.1109.0-ec98bfd
+    imageTag: 3.1109.0-d0979ca
     sqlReplica: false
     redis:
       service: redis-uat-vc03-redis-cluster.redis-cluster:6379
@@ -39,6 +39,9 @@
       MCP__Scopes__ucp__AllowSelfRegisteredClients: true
       # Behind the ingress the platform sees http; without this the OAuth issuer is http:// and no client accepts it (virtostart sets it too).
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
+      # --- New admin at the site root (added 2026-12-04). Both admin modules are installed; without this the AngularJS
+      # admin (priority 100) owns "/" and Admin Shell sits at /apps/admin-shell/. Needs platform 3.1093+.
+      VirtoCommerce__PlatformUI__RootApp: admin-shell
   storefront:
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/storefront
     imageTag: 6.0
