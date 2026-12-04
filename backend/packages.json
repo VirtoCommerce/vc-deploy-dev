@@ -17,6 +17,9 @@
         },
         {
           "BlobName": "VirtoCommerce.Catalog_3.1055.0-alpha.2598.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Orders_3.1025.0-pr-516-4640.zip"
         }
       ]
     },
@@ -141,10 +144,6 @@
         {
           "Id": "VirtoCommerce.CatalogPersonalization",
           "Version": "3.1010.0"
-        },
-        {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1023.0"
         },
         {
           "Id": "VirtoCommerce.ElasticAppSearch",
