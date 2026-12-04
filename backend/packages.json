@@ -350,10 +350,6 @@
           "BlobName": "VirtoCommerce.SalesRep_3.1031.0-alpha.92.zip"
         },
         {
-          "Id": "VirtoCommerce.AdminAngularJs",
-          "BlobName": "VirtoCommerce.AdminAngularJs_3.1101.0-alpha.28.zip"
-        },
-        {
           "Id": "VirtoCommerce.Orders",
           "BlobName": "VirtoCommerce.Orders_3.1024.0-alpha.1474.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Pricing",
           "BlobName": "VirtoCommerce.Pricing_3.1012.0-alpha.843.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminAngularJs",
+          "BlobName": "VirtoCommerce.AdminAngularJs_3.1102.0-alpha.31.zip"
         }
       ]
     }
