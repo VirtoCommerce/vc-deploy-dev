@@ -80,10 +80,6 @@
           "Version": "3.1004.0"
         },
         {
-          "Id": "VirtoCommerce.EventBus",
-          "Version": "3.1011.0"
-        },
-        {
           "Id": "VirtoCommerce.BuilderIO",
           "Version": "3.1006.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Store",
           "Version": "3.1017.0"
+        },
+        {
+          "Id": "VirtoCommerce.EventBus",
+          "Version": "3.1012.0"
         }
       ]
     },
