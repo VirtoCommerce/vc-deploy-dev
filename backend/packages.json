@@ -118,10 +118,6 @@
           "BlobName": "VirtoCommerce.EnvironmentsCompare_3.1003.0-alpha.28.zip"
         },
         {
-          "Id": "VirtoCommerce.EventBus",
-          "BlobName": "VirtoCommerce.EventBus_3.1011.0-alpha.213.zip"
-        },
-        {
           "Id": "VirtoCommerce.GoogleEcommerceAnalytics",
           "BlobName": "VirtoCommerce.GoogleEcommerceAnalytics_4.1007.0-alpha.253.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Store",
           "BlobName": "VirtoCommerce.Store_3.1017.0-alpha.828.zip"
+        },
+        {
+          "Id": "VirtoCommerce.EventBus",
+          "BlobName": "VirtoCommerce.EventBus_3.1012.0-alpha.221.zip"
         }
       ]
     }
