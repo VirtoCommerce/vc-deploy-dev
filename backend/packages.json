@@ -246,10 +246,6 @@
           "BlobName": "VirtoCommerce.Pricing_3.1011.0-alpha.838.zip"
         },
         {
-          "Id": "VirtoCommerce.Cart",
-          "BlobName": "VirtoCommerce.Cart_3.1016.0-alpha.830.zip"
-        },
-        {
           "Id": "VirtoCommerce.Search",
           "BlobName": "VirtoCommerce.Search_3.1016.0-alpha.880.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.EventBus",
           "BlobName": "VirtoCommerce.EventBus_3.1012.0-alpha.221.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Cart",
+          "BlobName": "VirtoCommerce.Cart_3.1017.0-alpha.835.zip"
         }
       ]
     }
