@@ -188,10 +188,6 @@
           "Version": "3.1013.0"
         },
         {
-          "Id": "VirtoCommerce.Marketing",
-          "Version": "3.1011.0"
-        },
-        {
           "Id": "VirtoCommerce.Search",
           "Version": "3.1016.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "Version": "3.1102.0"
+        },
+        {
+          "Id": "VirtoCommerce.Marketing",
+          "Version": "3.1012.0"
         }
       ]
     },
