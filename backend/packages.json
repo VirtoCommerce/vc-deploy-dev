@@ -48,10 +48,6 @@
           "Version": "3.1002.0"
         },
         {
-          "Id": "VirtoCommerce.AzureBlobAssets",
-          "Version": "3.1009.0"
-        },
-        {
           "Id": "VirtoCommerce.FileSystemAssets",
           "Version": "3.1006.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Quote",
           "Version": "3.1011.0"
+        },
+        {
+          "Id": "VirtoCommerce.AzureBlobAssets",
+          "Version": "3.1010.0"
         }
       ]
     },
