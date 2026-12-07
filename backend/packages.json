@@ -314,10 +314,6 @@
           "BlobName": "VirtoCommerce.Punchout_3.1002.0-pr-15-072c.zip"
         },
         {
-          "Id": "VirtoCommerce.ImageTools",
-          "BlobName": "VirtoCommerce.ImageTools_3.1011.0-alpha.440.zip"
-        },
-        {
           "Id": "VirtoCommerce.Tax",
           "BlobName": "VirtoCommerce.Tax_3.1013.0-alpha.268.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.BulkActionsModule",
           "BlobName": "VirtoCommerce.BulkActionsModule_3.1007.0-alpha.281.zip"
+        },
+        {
+          "Id": "VirtoCommerce.ImageTools",
+          "BlobName": "VirtoCommerce.ImageTools_3.1012.0-alpha.442.zip"
         }
       ]
     }
