@@ -62,10 +62,6 @@
           "BlobName": "VirtoCommerce.FileSystemAssets_3.1006.0-alpha.156.zip"
         },
         {
-          "Id": "VirtoCommerce.AzureBlobAssets",
-          "BlobName": "VirtoCommerce.AzureBlobAssets_3.1009.0-alpha.194.zip"
-        },
-        {
           "Id": "VirtoCommerce.LuceneSearch",
           "BlobName": "VirtoCommerce.LuceneSearch_3.1006.0-alpha.262.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Quote",
           "BlobName": "VirtoCommerce.Quote_3.1011.0-alpha.549.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AzureBlobAssets",
+          "BlobName": "VirtoCommerce.AzureBlobAssets_3.1010.0-alpha.206.zip"
         }
       ]
     }
