@@ -135,7 +135,7 @@
       Seo__SeoInfoResolver__5: Category
       Seo__SeoInfoResolver__6: CatalogProduct
 
-      #ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_ENVIRONMENT: Development
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
       VirtoCommerce__GraphQLPlayground__Enable: true
       VirtoCommerce__Swagger__Enable: true
