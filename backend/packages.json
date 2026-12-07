@@ -188,10 +188,6 @@
           "Version": "3.1004.0"
         },
         {
-          "Id": "VirtoCommerce.Contracts",
-          "Version": "3.1010.0"
-        },
-        {
           "Id": "VirtoCommerce.OrderManagement",
           "Version": "3.1006.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Content",
           "Version": "3.1010.0"
+        },
+        {
+          "Id": "VirtoCommerce.Contracts",
+          "Version": "3.1011.0"
         }
       ]
     },
