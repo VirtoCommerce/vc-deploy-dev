@@ -94,10 +94,6 @@
           "BlobName": "VirtoCommerce.BuilderIO_3.1006.0-alpha.155.zip"
         },
         {
-          "Id": "VirtoCommerce.Pages",
-          "BlobName": "VirtoCommerce.Pages_3.1013.0-alpha.92.zip"
-        },
-        {
           "Id": "VirtoCommerce.GoogleEcommerceAnalytics",
           "BlobName": "VirtoCommerce.GoogleEcommerceAnalytics_4.1007.0-alpha.253.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Inventory",
           "BlobName": "VirtoCommerce.Inventory_3.1013.0-alpha.564.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Pages",
+          "BlobName": "VirtoCommerce.Pages_3.1014.0-alpha.101.zip"
         }
       ]
     }
