@@ -242,10 +242,6 @@
           "BlobName": "VirtoCommerce.Return_3.1009.0-pr-36-13ab.zip"
         },
         {
-          "Id": "VirtoCommerce.AvalaraTax",
-          "BlobName": "VirtoCommerce.AvalaraTax_3.1007.0-alpha.379.zip"
-        },
-        {
           "Id": "VirtoCommerce.Shipping",
           "BlobName": "VirtoCommerce.Shipping_3.1012.0-alpha.289.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Export",
           "BlobName": "VirtoCommerce.Export_3.1008.0-alpha.312.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AvalaraTax",
+          "BlobName": "VirtoCommerce.AvalaraTax_3.1008.0-alpha.384.zip"
         }
       ]
     }
