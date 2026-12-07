@@ -176,10 +176,6 @@
           "Version": "3.1020.0"
         },
         {
-          "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1024.0"
-        },
-        {
           "Id": "VirtoCommerce.SalesRep",
           "Version": "3.1031.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.AzureBlobAssets",
           "Version": "3.1010.0"
+        },
+        {
+          "Id": "VirtoCommerce.Notifications",
+          "Version": "3.1025.0"
         }
       ]
     },
