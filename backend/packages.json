@@ -186,10 +186,6 @@
           "BlobName": "VirtoCommerce.OrderManagement_3.1006.0-alpha.66.zip"
         },
         {
-          "Id": "VirtoCommerce.Return",
-          "BlobName": "VirtoCommerce.Return_3.1009.0-pr-36-13ab.zip"
-        },
-        {
           "Id": "VirtoCommerce.TaskManagement",
           "BlobName": "VirtoCommerce.TaskManagement_3.1010.0-alpha.230.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Search",
           "BlobName": "VirtoCommerce.Search_3.1017.0-alpha.885.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Return",
+          "BlobName": "VirtoCommerce.Return_3.1009.0-alpha.183.zip"
         }
       ]
     }
