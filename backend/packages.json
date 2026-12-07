@@ -198,10 +198,6 @@
           "BlobName": "VirtoCommerce.SalesRep_3.1031.0-alpha.92.zip"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "BlobName": "VirtoCommerce.Orders_3.1025.0-pr-518-9951.zip"
-        },
-        {
           "Id": "VirtoCommerce.Xapi",
           "BlobName": "VirtoCommerce.Xapi_3.1035.0-pr-100-9a3f.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Assets",
           "BlobName": "VirtoCommerce.Assets_3.1013.0-alpha.231.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "BlobName": "VirtoCommerce.Orders_3.1025.0-alpha.1477.zip"
         }
       ]
     }
