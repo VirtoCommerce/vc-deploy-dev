@@ -198,10 +198,6 @@
           "BlobName": "VirtoCommerce.Xapi_3.1035.0-pr-100-9a3f.zip"
         },
         {
-          "Id": "VirtoCommerce.Store",
-          "BlobName": "VirtoCommerce.Store_3.1018.0-pr-206-e3d2.zip"
-        },
-        {
           "Id": "VirtoCommerce.EventBus",
           "BlobName": "VirtoCommerce.EventBus_3.1012.0-alpha.221.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Notifications",
           "BlobName": "VirtoCommerce.Notifications_3.1025.0-alpha.525.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Store",
+          "BlobName": "VirtoCommerce.Store_3.1018.0-alpha.831.zip"
         }
       ]
     }
