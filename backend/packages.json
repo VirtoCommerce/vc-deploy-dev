@@ -180,10 +180,6 @@
           "Version": "3.1006.0"
         },
         {
-          "Id": "VirtoCommerce.Return",
-          "Version": "3.1008.0"
-        },
-        {
           "Id": "VirtoCommerce.Punchout",
           "Version": "3.1001.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.CatalogPersonalization",
           "Version": "3.1011.0"
+        },
+        {
+          "Id": "VirtoCommerce.Return",
+          "Version": "3.1009.0"
         }
       ]
     },
