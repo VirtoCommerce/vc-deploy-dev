@@ -270,10 +270,6 @@
           "BlobName": "VirtoCommerce.CustomerReviews_3.1014.0-alpha.323.zip"
         },
         {
-          "Id": "VirtoCommerce.Export",
-          "BlobName": "VirtoCommerce.Export_3.1008.0-alpha.312.zip"
-        },
-        {
           "Id": "VirtoCommerce.AvalaraTax",
           "BlobName": "VirtoCommerce.AvalaraTax_3.1008.0-alpha.384.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.AzureBlobAssets",
           "BlobName": "VirtoCommerce.AzureBlobAssets_3.1010.0-alpha.206.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Export",
+          "BlobName": "VirtoCommerce.Export_3.1009.0-alpha.314.zip"
         }
       ]
     }
