@@ -150,10 +150,6 @@
           "BlobName": "VirtoCommerce.XRecommend_3.1004.0-alpha.78.zip"
         },
         {
-          "Id": "VirtoCommerce.ProductSnapshot",
-          "BlobName": "VirtoCommerce.ProductSnapshot_3.1006.0-alpha.37.zip"
-        },
-        {
           "Id": "VirtoCommerce.MarketingExperienceApi",
           "BlobName": "VirtoCommerce.MarketingExperienceApi_3.1006.0-alpha.115.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Shipping",
           "BlobName": "VirtoCommerce.Shipping_3.1013.0-alpha.294.zip"
+        },
+        {
+          "Id": "VirtoCommerce.ProductSnapshot",
+          "BlobName": "VirtoCommerce.ProductSnapshot_3.1008.0-alpha.46.zip"
         }
       ]
     }
