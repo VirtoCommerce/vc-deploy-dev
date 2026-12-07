@@ -184,10 +184,6 @@
           "Version": "3.1024.0"
         },
         {
-          "Id": "VirtoCommerce.Quote",
-          "Version": "3.1010.0"
-        },
-        {
           "Id": "VirtoCommerce.SalesRep",
           "Version": "3.1031.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1057.0"
+        },
+        {
+          "Id": "VirtoCommerce.Quote",
+          "Version": "3.1011.0"
         }
       ]
     },
