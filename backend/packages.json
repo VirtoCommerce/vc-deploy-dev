@@ -172,10 +172,6 @@
           "Version": "3.1012.0"
         },
         {
-          "Id": "VirtoCommerce.CatalogPersonalization",
-          "Version": "3.1010.0"
-        },
-        {
           "Id": "VirtoCommerce.PriceExportImport",
           "Version": "3.1004.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Search",
           "Version": "3.1017.0"
+        },
+        {
+          "Id": "VirtoCommerce.CatalogPersonalization",
+          "Version": "3.1011.0"
         }
       ]
     },
