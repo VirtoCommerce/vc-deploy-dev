@@ -222,10 +222,6 @@
           "BlobName": "VirtoCommerce.EventBus_3.1012.0-alpha.221.zip"
         },
         {
-          "Id": "VirtoCommerce.Catalog",
-          "BlobName": "VirtoCommerce.Catalog_3.1056.0-alpha.2602.zip"
-        },
-        {
           "Id": "VirtoCommerce.AdminShell",
           "BlobName": "VirtoCommerce.AdminShell_3.1104.0-alpha.71.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Core",
           "BlobName": "VirtoCommerce.Core_3.1015.0-alpha.1742.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Catalog",
+          "BlobName": "VirtoCommerce.Catalog_3.1057.0-alpha.2604.zip"
         }
       ]
     }
