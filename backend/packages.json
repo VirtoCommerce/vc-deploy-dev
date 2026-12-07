@@ -182,10 +182,6 @@
           "BlobName": "VirtoCommerce.Core_3.1015.0-pr-278-c304.zip"
         },
         {
-          "Id": "VirtoCommerce.Inventory",
-          "BlobName": "VirtoCommerce.Inventory_3.1012.0-alpha.559.zip"
-        },
-        {
           "Id": "VirtoCommerce.Search",
           "BlobName": "VirtoCommerce.Search_3.1016.0-alpha.880.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.PriceExportImport",
           "BlobName": "VirtoCommerce.PriceExportImport_3.1005.0-alpha.214.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Inventory",
+          "BlobName": "VirtoCommerce.Inventory_3.1013.0-alpha.564.zip"
         }
       ]
     }
