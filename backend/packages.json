@@ -344,10 +344,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.CustomerExportImport",
-          "Version": "3.1006.0"
-        },
-        {
           "Id": "VirtoCommerce.Content",
           "Version": "3.1010.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.CatalogPublishing",
           "Version": "3.1011.0"
+        },
+        {
+          "Id": "VirtoCommerce.CustomerExportImport",
+          "Version": "3.1006.0"
         }
       ]
     },
