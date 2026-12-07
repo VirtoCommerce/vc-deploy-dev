@@ -222,10 +222,6 @@
           "BlobName": "VirtoCommerce.CatalogCsvImportModule_3.1010.0-alpha.416.zip"
         },
         {
-          "Id": "VirtoCommerce.BulkActionsModule",
-          "BlobName": "VirtoCommerce.BulkActionsModule_3.1006.0-alpha.276.zip"
-        },
-        {
           "Id": "VirtoCommerce.OrderManagement",
           "BlobName": "VirtoCommerce.OrderManagement_3.1006.0-alpha.66.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.NativePaymentMethods",
           "BlobName": "VirtoCommerce.NativePaymentMethods_3.1006.0-alpha.148.zip"
+        },
+        {
+          "Id": "VirtoCommerce.BulkActionsModule",
+          "BlobName": "VirtoCommerce.BulkActionsModule_3.1007.0-alpha.281.zip"
         }
       ]
     }
