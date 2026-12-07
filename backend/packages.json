@@ -228,10 +228,6 @@
           "Version": "3.1010.0"
         },
         {
-          "Id": "VirtoCommerce.Payment",
-          "Version": "3.1015.0"
-        },
-        {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "Version": "3.1030.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.ProductSnapshot",
           "Version": "3.1008.0"
+        },
+        {
+          "Id": "VirtoCommerce.Payment",
+          "Version": "3.1016.0"
         }
       ]
     },
