@@ -310,10 +310,6 @@
           "BlobName": "VirtoCommerce.OrderManagement_3.1007.0-alpha.71.zip"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "BlobName": "VirtoCommerce.Customer_3.1037.0-alpha.1046.zip"
-        },
-        {
           "Id": "VirtoCommerce.Marketing",
           "BlobName": "VirtoCommerce.Marketing_3.1013.0-alpha.969.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Skyflow",
           "BlobName": "VirtoCommerce.Skyflow_3.1008.0-alpha.102.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "BlobName": "VirtoCommerce.Customer_3.1038.0-alpha.1048.zip"
         }
       ]
     }
