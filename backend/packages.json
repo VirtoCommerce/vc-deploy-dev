@@ -364,10 +364,6 @@
           "Version": "3.1010.0"
         },
         {
-          "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1025.0"
-        },
-        {
           "Id": "VirtoCommerce.OrderManagement",
           "Version": "3.1007.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.UCP",
           "Version": "3.1013.0"
+        },
+        {
+          "Id": "VirtoCommerce.Notifications",
+          "Version": "3.1026.0"
         }
       ]
     },
