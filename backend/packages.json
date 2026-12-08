@@ -242,10 +242,6 @@
           "BlobName": "VirtoCommerce.Sitemaps_3.1009.0-alpha.450.zip"
         },
         {
-          "Id": "VirtoCommerce.XCart",
-          "BlobName": "VirtoCommerce.XCart_3.1051.0-pr-160-fed3.zip"
-        },
-        {
           "Id": "VirtoCommerce.Passkeys",
           "BlobName": "VirtoCommerce.Passkeys_3.1003.0-alpha.18.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Xapi",
           "BlobName": "VirtoCommerce.Xapi_3.1035.0-alpha.243.zip"
+        },
+        {
+          "Id": "VirtoCommerce.XCart",
+          "BlobName": "VirtoCommerce.XCart_3.1051.0-alpha.323.zip"
         }
       ]
     }
