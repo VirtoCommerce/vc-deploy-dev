@@ -88,12 +88,6 @@
         },
         {
           "BlobName": "VirtoCommerce.NativePaymentMethods_3.1007.0-pr-24-640c.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.Punchout_3.1002.0-pr-15-072c.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.WebHooks_3.1009.0-pr-94-7bea.zip"
         }
       ]
     },
@@ -118,6 +112,10 @@
         {
           "Id": "VirtoCommerce.Passkeys",
           "Version": "3.1003.0"
+        },
+        {
+          "Id": "VirtoCommerce.Punchout",
+          "Version": "3.1001.0"
         },
         {
           "Id": "VirtoCommerce.ApplicationInsights",
@@ -282,6 +280,10 @@
         {
           "Id": "VirtoCommerce.Tax",
           "Version": "3.1013.0"
+        },
+        {
+          "Id": "VirtoCommerce.WebHooks",
+          "Version": "3.1008.0"
         },
         {
           "Id": "VirtoCommerce.WhiteLabeling",
