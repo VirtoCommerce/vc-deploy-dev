@@ -252,10 +252,6 @@
           "Version": "3.1007.0"
         },
         {
-          "Id": "VirtoCommerce.NativePaymentMethods",
-          "Version": "3.1006.0"
-        },
-        {
           "Id": "VirtoCommerce.ProductSnapshot",
           "Version": "3.1008.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.XOrder",
           "Version": "3.1021.0"
+        },
+        {
+          "Id": "VirtoCommerce.NativePaymentMethods",
+          "Version": "3.1007.0"
         }
       ]
     },
