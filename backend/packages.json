@@ -318,10 +318,6 @@
           "BlobName": "VirtoCommerce.Customer_3.1037.0-alpha.1046.zip"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "BlobName": "VirtoCommerce.Orders_3.1026.0-pr-518-87e2.zip"
-        },
-        {
           "Id": "VirtoCommerce.Marketing",
           "BlobName": "VirtoCommerce.Marketing_3.1013.0-alpha.969.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.AuthorizeNetPayment",
           "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1006.0-alpha.140.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "BlobName": "VirtoCommerce.Orders_3.1026.0-alpha.1479.zip"
         }
       ]
     }
