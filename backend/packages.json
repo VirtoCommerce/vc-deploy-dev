@@ -370,10 +370,6 @@
           "BlobName": "VirtoCommerce.Marketing_3.1013.0-alpha.969.zip"
         },
         {
-          "Id": "VirtoCommerce.Notifications",
-          "BlobName": "VirtoCommerce.Notifications_3.1026.0-pr-214-62ab.zip"
-        },
-        {
           "Id": "VirtoCommerce.Store",
           "BlobName": "VirtoCommerce.Store_3.1018.0-alpha.831.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.XOrder",
           "BlobName": "VirtoCommerce.XOrder_3.1021.0-alpha.163.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Notifications",
+          "BlobName": "VirtoCommerce.Notifications_3.1026.0-alpha.527.zip"
         }
       ]
     }
