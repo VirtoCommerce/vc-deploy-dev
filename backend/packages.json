@@ -162,10 +162,6 @@
           "BlobName": "VirtoCommerce.XCatalog_3.1027.0-alpha.249.zip"
         },
         {
-          "Id": "VirtoCommerce.OTP",
-          "BlobName": "VirtoCommerce.OTP_3.1004.0-pr-6-c9cb.zip"
-        },
-        {
           "Id": "VirtoCommerce.TaskManagement",
           "BlobName": "VirtoCommerce.TaskManagement_3.1010.0-alpha.230.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Core",
           "BlobName": "VirtoCommerce.Core_3.1016.0-alpha.1744.zip"
+        },
+        {
+          "Id": "VirtoCommerce.OTP",
+          "BlobName": "VirtoCommerce.OTP_3.1004.0-alpha.23.zip"
         }
       ]
     }
