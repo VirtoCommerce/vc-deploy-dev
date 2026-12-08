@@ -168,10 +168,6 @@
           "Version": "3.1031.0"
         },
         {
-          "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1034.0"
-        },
-        {
           "Id": "VirtoCommerce.EventBus",
           "Version": "3.1012.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.XCart",
           "Version": "3.1051.0"
+        },
+        {
+          "Id": "VirtoCommerce.Xapi",
+          "Version": "3.1035.0"
         }
       ]
     },
