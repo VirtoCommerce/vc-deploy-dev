@@ -348,10 +348,6 @@
           "Version": "3.1007.0"
         },
         {
-          "Id": "VirtoCommerce.Store",
-          "Version": "3.1018.0"
-        },
-        {
           "Id": "VirtoCommerce.Export",
           "Version": "3.1009.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Assets",
           "Version": "3.1014.0"
+        },
+        {
+          "Id": "VirtoCommerce.Store",
+          "Version": "3.1019.0"
         }
       ]
     },
