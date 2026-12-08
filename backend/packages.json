@@ -38,10 +38,6 @@
           "BlobName": "VirtoCommerce.OpenIdConnectModule_3.1002.0-alpha.45.zip"
         },
         {
-          "Id": "VirtoCommerce.Datatrans",
-          "BlobName": "VirtoCommerce.Datatrans_3.1003.0-pr-33-fef1.zip"
-        },
-        {
           "Id": "VirtoCommerce.CyberSourcePayment",
           "BlobName": "VirtoCommerce.CyberSourcePayment_3.1003.0-alpha.75.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Customer",
           "BlobName": "VirtoCommerce.Customer_3.1038.0-alpha.1048.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Datatrans",
+          "BlobName": "VirtoCommerce.Datatrans_3.1003.0-alpha.136.zip"
         }
       ]
     }
