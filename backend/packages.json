@@ -162,10 +162,6 @@
           "BlobName": "VirtoCommerce.EventBus_3.1012.0-alpha.221.zip"
         },
         {
-          "Id": "VirtoCommerce.AdminShell",
-          "BlobName": "VirtoCommerce.AdminShell_3.1104.0-alpha.71.zip"
-        },
-        {
           "Id": "VirtoCommerce.Punchout",
           "BlobName": "VirtoCommerce.Punchout_3.1002.0-pr-15-072c.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "BlobName": "VirtoCommerce.AdminAngularJs_3.1103.0-alpha.33.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "BlobName": "VirtoCommerce.AdminShell_3.1105.0-alpha.73.zip"
         }
       ]
     }
