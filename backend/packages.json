@@ -248,10 +248,6 @@
           "Version": "3.1008.0"
         },
         {
-          "Id": "VirtoCommerce.Payment",
-          "Version": "3.1016.0"
-        },
-        {
           "Id": "VirtoCommerce.Shipping",
           "Version": "3.1013.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Cart",
           "Version": "3.1019.0"
+        },
+        {
+          "Id": "VirtoCommerce.Payment",
+          "Version": "3.1017.0"
         }
       ]
     },
