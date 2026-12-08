@@ -200,10 +200,6 @@
           "Version": "3.1010.0"
         },
         {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1050.0"
-        },
-        {
           "Id": "VirtoCommerce.BackInStock",
           "Version": "3.1007.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.NativePaymentMethods",
           "Version": "3.1007.0"
+        },
+        {
+          "Id": "VirtoCommerce.XCart",
+          "Version": "3.1051.0"
         }
       ]
     },
