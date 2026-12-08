@@ -324,10 +324,6 @@
           "Version": "3.1013.0"
         },
         {
-          "Id": "VirtoCommerce.Cart",
-          "Version": "3.1018.0"
-        },
-        {
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1057.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Quote",
           "Version": "3.1012.0"
+        },
+        {
+          "Id": "VirtoCommerce.Cart",
+          "Version": "3.1019.0"
         }
       ]
     },
