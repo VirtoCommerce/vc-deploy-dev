@@ -399,7 +399,7 @@
       Payments__CyberSource__MerchantId: cybersource-merchantid
       Payments__CyberSource__MerchantKeyId: cybersource-merchantkeyid
       Payments__CyberSource__MerchantSecretKey: cybersource-merchantsecretkey
-      Payments__Datatrans__Secret: datatrance-secret
+      Payments__Datatrans__Secret: datatrans-secret
       Notifications__SendGrid__ApiKey: sendkey
       Notifications__Smtp__Password: smtppassword-sendgrid
       Search__ElasticAppSearch__PrivateApiKey: elasticappsearch
