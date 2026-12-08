@@ -12,6 +12,21 @@
       "Modules": [
         {
           "BlobName": "VirtoCommerce.Orders_3.1025.0-pr-516-4640.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.ProductSubscription_3.1000.0-pr-1-e68a.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.XCart_3.1050.0-pr-152-7908.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Payment_3.1016.0-pr-81-7937.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.XOrder_3.1020.0-pr-56-8568.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1006.0-pr-16-24cd.zip"
         }
       ]
     },
@@ -122,10 +137,6 @@
           "Version": "3.1026.0"
         },
         {
-          "Id": "VirtoCommerce.AuthorizeNetPayment",
-          "Version": "3.1005.0"
-        },
-        {
           "Id": "VirtoCommerce.Subscription",
           "Version": "3.1006.0"
         },
@@ -156,10 +167,6 @@
         {
           "Id": "VirtoCommerce.Assets",
           "Version": "3.1014.0"
-        },
-        {
-          "Id": "VirtoCommerce.Payment",
-          "Version": "3.1017.0"
         },
         {
           "Id": "VirtoCommerce.Shipping",
@@ -384,15 +391,7 @@
         {
           "Id": "VirtoCommerce.Cart",
           "Version": "3.1019.0"
-        },
-        {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1051.0"
-        },
-        {
-          "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1021.0"
-        } 
+        }
       ]
     }
   ]
