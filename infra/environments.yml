@@ -39,9 +39,9 @@
       MCP__Scopes__ucp__AllowSelfRegisteredClients: true
       # Behind the ingress the platform sees http; without this the OAuth issuer is http:// and no client accepts it (virtostart sets it too).
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
-      # --- Authorize.Net sandbox (added 2026-12-04, same pairing as vcptcore-aidemo: vcst-qa's sandbox login) ---
+      # --- Authorize.Net sandbox (added 2026-12-04; 2026-12-08 switched to the vcptcore-dev/-stable sandbox login: vcst-qa's rejects GBP, reason 39) ---
       # The TxnKey is in secretConfig below; the per-store method runs in Mode=test (jstest Accept.js).
-      Payments__AuthorizeNet__ApiLogin: 52B9X7vb4
+      Payments__AuthorizeNet__ApiLogin: 8hPT4p99R
     # --- Intent Search (VirtoCommerce.IntentSearch, added 2026-11-30, trial on platform 3.1107) ---
     # Values are NAMES of secrets in Key Vault "vcptcore", not the values. This repo is public:
     # the Weaviate cluster URL is kept out of it too. The module reads both sections.
@@ -52,8 +52,8 @@
       Categorization__WeaviateUrl: intentsearch-weaviate-url
       Categorization__WeaviateApiKey: intentsearch-weaviate-apikey
       Categorization__HuggingfaceToken: intentsearch-hf-token
-      # Authorize.Net sandbox: in project vcptcore this secret pairs with the ApiLogin above (authorizenet-txnkey pairs with another login).
-      Payments__AuthorizeNet__TxnKey: authorizenet-txnkey-vs
+      # Authorize.Net sandbox: in project vcptcore this secret pairs with the ApiLogin above (as on vcptcore-dev/-stable; -vs pairs with vcst-qa's login).
+      Payments__AuthorizeNet__TxnKey: authorizenet-txnkey
   storefront:
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/storefront
     imageTag: 6.0
