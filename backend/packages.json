@@ -300,10 +300,6 @@
           "Version": "3.1037.0"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1025.0"
-        },
-        {
           "Id": "VirtoCommerce.Marketing",
           "Version": "3.1013.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.OTP",
           "Version": "3.1004.0"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "Version": "3.1026.0"
         }
       ]
     },
