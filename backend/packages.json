@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1109.0",
+  "PlatformVersion": "3.1111.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1109.0",
+  "PlatformImageTag": "3.1111.0",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -46,7 +46,7 @@
         },
         {
           "Id": "VirtoCommerce.OTP",
-          "Version": "3.1003.0"
+          "Version": "3.1004.0"
         },
         {
           "Id": "VirtoCommerce.ProductComparison",
@@ -54,7 +54,7 @@
         },
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1030.0"
+          "Version": "3.1031.0"
         },
         {
           "Id": "VirtoCommerce.Punchout",
@@ -94,7 +94,7 @@
         },
         {
           "Id": "VirtoCommerce.Datatrans",
-          "Version": "3.1002.0"
+          "Version": "3.1003.0"
         },
         {
           "Id": "VirtoCommerce.CyberSourcePayment",
@@ -154,7 +154,7 @@
         },
         {
           "Id": "VirtoCommerce.Core",
-          "Version": "3.1015.0"
+          "Version": "3.1016.0"
         },
         {
           "Id": "VirtoCommerce.Seo",
@@ -242,11 +242,11 @@
         },
         {
           "Id": "VirtoCommerce.Customer",
-          "Version": "3.1037.0"
+          "Version": "3.1038.0"
         },
         {
           "Id": "VirtoCommerce.AdminAngularJs",
-          "Version": "3.1102.0"
+          "Version": "3.1103.0"
         },
         {
           "Id": "VirtoCommerce.PriceExportImport",
@@ -302,11 +302,11 @@
         },
         {
           "Id": "VirtoCommerce.MCP",
-          "Version": "3.1005.0"
+          "Version": "3.1006.0"
         },
         {
           "Id": "VirtoCommerce.AdminShell",
-          "Version": "3.1104.0"
+          "Version": "3.1105.0"
         },
         {
           "Id": "VirtoCommerce.XRecommend",
@@ -382,7 +382,7 @@
         },
         {
           "Id": "VirtoCommerce.Skyflow",
-          "Version": "3.1007.0"
+          "Version": "3.1008.0"
         },      
         {
           "Id": "VirtoCommerce.Passkeys",
