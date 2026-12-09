@@ -276,10 +276,6 @@
           "Version": "3.1013.0"
         },
         {
-          "Id": "VirtoCommerce.Catalog",
-          "Version": "3.1057.0"
-        },
-        {
           "Id": "VirtoCommerce.AzureBlobAssets",
           "Version": "3.1010.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Store",
           "Version": "3.1020.0"
+        },
+        {
+          "Id": "VirtoCommerce.Catalog",
+          "Version": "3.1058.0"
         }
       ]
     },
