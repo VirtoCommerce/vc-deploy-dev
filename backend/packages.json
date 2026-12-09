@@ -352,10 +352,6 @@
           "Version": "3.1031.0"
         },
         {
-          "Id": "VirtoCommerce.AuthorizeNetPayment",
-          "Version": "3.1006.0"
-        },
-        {
           "Id": "VirtoCommerce.Customer",
           "Version": "3.1038.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1058.0"
+        },
+        {
+          "Id": "VirtoCommerce.AuthorizeNetPayment",
+          "Version": "3.1007.0"
         }
       ]
     },
