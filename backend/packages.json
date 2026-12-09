@@ -340,10 +340,6 @@
           "Version": "3.1008.0"
         },
         {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1031.0"
-        },
-        {
           "Id": "VirtoCommerce.Customer",
           "Version": "3.1038.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Pricing",
           "Version": "3.1014.0"
+        },
+        {
+          "Id": "VirtoCommerce.ProfileExperienceApiModule",
+          "Version": "3.1032.0"
         }
       ]
     },
