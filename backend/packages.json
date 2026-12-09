@@ -320,10 +320,6 @@
           "Version": "3.1014.0"
         },
         {
-          "Id": "VirtoCommerce.Store",
-          "Version": "3.1019.0"
-        },
-        {
           "Id": "VirtoCommerce.Return",
           "Version": "3.1010.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.MCP",
           "Version": "3.1006.0"
+        },
+        {
+          "Id": "VirtoCommerce.Store",
+          "Version": "3.1020.0"
         }
       ]
     },
