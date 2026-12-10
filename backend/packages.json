@@ -32,6 +32,9 @@
         },
         {
           "BlobName": "VirtoCommerce.Orders_3.1027.0-pr-516-e98f.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.MFA_3.1011.0-pr-19-863a.zip"
         }
       ]
     },
@@ -244,10 +247,6 @@
         {
           "Id": "VirtoCommerce.Marketing",
           "Version": "3.1013.0"
-        },
-        {
-          "Id": "VirtoCommerce.MFA",
-          "Version": "3.1010.0"
         },
         {
           "Id": "VirtoCommerce.OrderManagement",
