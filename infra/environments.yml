@@ -116,7 +116,7 @@
       FileUpload__Scopes__6__AllowedExtensions__3: .webp
       FileUpload__Scopes__6__AllowedExtensions__4: .pdf
       DOTNET_USE_POLLING_FILE_WATCHER: true
-      Reload: 31
+      Reload: 33
 
       Serilog__Using__0: Serilog.Sinks.Console
       Serilog__Using__1: Serilog.Sinks.ApplicationInsights
@@ -152,7 +152,7 @@
       #Notifications_settings
 
       #Notifications__Gateway: SendGrid
-      Notifications__Gateway: Smtp
+      Notifications__Gateway: SendGrid
       #Notifications__Smtp__ForceSslTls: false
       #Notifications__Smtp__SmtpServer: smtp.sendgrid.net
       #Notifications__Smtp__Login: apikey
@@ -160,7 +160,7 @@
       #Notifications__SmsDefaultSender: +17012510519
       #Notifications__DefaultReplyTo: kutasina.elena@gmail.com
       #Notifications__DefaultSender: virto.start@virtoway.com
-      Notifications__DefaultSender: website@aras.nl
+      Notifications__DefaultSender: virto.start@virtoway.com
       #Notifications__Gateway: MicrosoftGraph
       Notifications__MicrosoftGraph__ApplicationId: 24ffedfb-a93a-4fea-a078-dcdcf233d995
       Notifications__MicrosoftGraph__TenantId: 70697aab-b16c-4648-ad2b-5cc5b193e9a5
@@ -326,7 +326,6 @@
       #VirtoCommerce__ApplicationInsights__RoleName: This is QA role
       #VirtoCommerce__ApplicationInsights__RoleInstance: This is instance of QA
       Caching__CacheEnabled: true
-      Authorization__ReturnPasswordHash: true
       Authorization__AllowApiAccessForCustomers: false
       PasswordLogin__DetailedErrors: true
       IdentityOptions__Password__RequiredLength: 3
@@ -363,6 +362,11 @@
       Payments__Skyflow__tableName: credit_cards
       Payments__Skyflow__TargetPaymentMethod: AuthorizeNetPaymentMethod
       Payments__Skyflow__TargetConnectionRoute: gfb5ce07e91340efac348a2df035c513/xml/v1/request.api
+      Payments__AuthorizeNet__AllowedProxyEndpoints__0: https://ebfc9bee4242.gateway.skyflowapis.com/v1/gateway/outboundRoutes/gfb5ce07e91340efac348a2df035c513/
+      Payments__AuthorizeNet__AllowedProxyHttpClientNames__0: Skyflow
+      # Datatrans settings (as on vcst-qa)
+      Payments__Datatrans__MerchantId: 1110020617
+      Payments__Datatrans__UseSandbox: true
 
       # CyberSource
       Payments__CyberSource__ValidateSignatureRetryCount: 5
@@ -395,6 +399,7 @@
       Payments__CyberSource__MerchantId: cybersource-merchantid
       Payments__CyberSource__MerchantKeyId: cybersource-merchantkeyid
       Payments__CyberSource__MerchantSecretKey: cybersource-merchantsecretkey
+      Payments__Datatrans__Secret: datatrans-secret
       Notifications__SendGrid__ApiKey: sendkey
       Notifications__Smtp__Password: smtppassword-sendgrid
       Search__ElasticAppSearch__PrivateApiKey: elasticappsearch
