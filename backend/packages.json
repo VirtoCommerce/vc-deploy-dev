@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1107.0",
+  "PlatformVersion": "3.1112.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1107.0",
+  "PlatformImageTag": "3.1112.0",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -29,28 +29,28 @@
         },
         {
           "Id": "VirtoCommerce.ProductSubscription",
-          "Version": "3.1000.0-pr-1-a1a9",
-          "BlobName": "VirtoCommerce.ProductSubscription_3.1000.0-pr-1-a1a9.zip"
+          "Version": "3.1000.0-pr-1-443c",
+          "BlobName": "VirtoCommerce.ProductSubscription_3.1000.0-pr-1-443c.zip"
         },
         {
           "Id": "VirtoCommerce.Payment",
-          "Version": "3.1016.0-pr-81-7937",
-          "BlobName": "VirtoCommerce.Payment_3.1016.0-pr-81-7937.zip"
+          "Version": "3.1018.0-pr-81-e250",
+          "BlobName": "VirtoCommerce.Payment_3.1018.0-pr-81-e250.zip"
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1050.0-pr-152-7908",
-          "BlobName": "VirtoCommerce.XCart_3.1050.0-pr-152-7908.zip"
+          "Version": "3.1052.0-pr-152-d472",
+          "BlobName": "VirtoCommerce.XCart_3.1052.0-pr-152-d472.zip"
         },
         {
           "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1020.0-pr-56-8568",
-          "BlobName": "VirtoCommerce.XOrder_3.1020.0-pr-56-8568.zip"
+          "Version": "3.1022.0-pr-56-d826",
+          "BlobName": "VirtoCommerce.XOrder_3.1022.0-pr-56-d826.zip"
         },
         {
           "Id": "VirtoCommerce.AuthorizeNetPayment",
-          "Version": "3.1006.0-pr-16-24cd",
-          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1006.0-pr-16-24cd.zip"
+          "Version": "3.1008.0-pr-16-4903",
+          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1008.0-pr-16-4903.zip"
         },
         {
           "Id": "VirtoCommerce.Catalog",
