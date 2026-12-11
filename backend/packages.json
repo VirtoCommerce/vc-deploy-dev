@@ -352,10 +352,6 @@
           "Version": "3.1105.0"
         },
         {
-          "Id": "VirtoCommerce.AdminAngularJs",
-          "Version": "3.1103.0"
-        },
-        {
           "Id": "VirtoCommerce.MCP",
           "Version": "3.1006.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "Version": "3.1032.0"
+        },
+        {
+          "Id": "VirtoCommerce.AdminAngularJs",
+          "Version": "3.1104.0"
         }
       ]
     },
