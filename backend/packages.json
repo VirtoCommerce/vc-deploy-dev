@@ -362,10 +362,6 @@
           "BlobName": "VirtoCommerce.Datatrans_3.1003.0-alpha.136.zip"
         },
         {
-          "Id": "VirtoCommerce.AdminShell",
-          "BlobName": "VirtoCommerce.AdminShell_3.1105.0-alpha.73.zip"
-        },
-        {
           "Id": "VirtoCommerce.MCP",
           "BlobName": "VirtoCommerce.MCP_3.1006.0-alpha.24.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "BlobName": "VirtoCommerce.AdminAngularJs_3.1104.0-alpha.35.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "BlobName": "VirtoCommerce.AdminShell_3.1106.0-alpha.75.zip"
         }
       ]
     }
