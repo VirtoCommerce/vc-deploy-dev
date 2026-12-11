@@ -17,12 +17,6 @@
         },
         {
           "BlobName": "VirtoCommerce.MFA_3.1011.0-pr-20-2dfc.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.AdminAngularJs_3.1104.0-pr-14-309f.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.AdminShell_3.1106.0-pr-28-cc50.zip"
         }
       ]
     },
@@ -32,6 +26,14 @@
         "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
       ],
       "Modules": [
+        {
+          "Id": "VirtoCommerce.AdminAngularJs",
+          "Version": "3.1104.0"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "Version": "3.1106.0"
+        },
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "Version": "3.1032.0"
