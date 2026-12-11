@@ -1,19 +1,15 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1111.0",
+  "PlatformVersion": "3.1112.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1111.0",
+  "PlatformImageTag": "3.1112.0",
   "PlatformAssetUrl": "",
   "Sources": [
     {
       "Name": "AzureBlob",
       "Container": "packages",
       "ServiceUri": "https://vc3prerelease.blob.core.windows.net",
-      "Modules": [
-        {
-          "BlobName": "VirtoCommerce.SiteBuilder_3.1004.0-pr-29-aa87.zip"
-        }
-      ]
+      "Modules": []
     },
     {
       "Name": "GithubReleases",
@@ -376,6 +372,10 @@
         {
           "Id": "VirtoCommerce.CatalogCsvImportModule",
           "Version": "3.1011.0"
+        },
+        {
+          "Id": "VirtoCommerce.SiteBuilder",
+          "Version": "3.1004.0"
         }
       ]
     }
