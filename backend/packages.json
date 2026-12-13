@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1112.0",
+  "PlatformVersion": "3.1114.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1112.0",
+  "PlatformImageTag": "3.1114.0-pr-3175-9ad6-vcst-7036-9ad654e6",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -35,6 +35,9 @@
         },
         {
           "BlobName": "VirtoCommerce.MFA_3.1011.0-pr-19-863a.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.BackgroundJobs_3.1056.0-pr-10-7715.zip"
         }
       ]
     },
@@ -139,10 +142,6 @@
         {
           "Id": "VirtoCommerce.ApplicationInsights",
           "Version": "3.1008.0"
-        },
-        {
-          "Id": "VirtoCommerce.BackgroundJobs",
-          "Version": "3.1055.0"
         },
         {
           "Id": "VirtoCommerce.SalesRep",
