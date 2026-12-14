@@ -177,7 +177,6 @@
       PushNotifications__ForceWebSockets: true
       PushNotifications__ScalabilityMode: RedisBackplane
       PushNotifications__RedisBackplane__ChannelName: vcptcore-qa1-chanel
-      PushNotifications__RetentionPeriod: "00:10:00"
       DistributedLock__KeyPrefix: vcptcore-qa1
       PushMessages__UseFirebaseCloudMessaging: true
       PushMessages__FcmSenderOptions__Type: service_account
