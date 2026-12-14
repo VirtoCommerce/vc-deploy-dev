@@ -12,6 +12,7 @@
     sqlReplica: false
 
     config:
+      VirtoCommerce__BackgroundJobs__Provider: RabbitMQ
     
       
       # VCST-6507 Subscribe & Save: the mock stored-card payment method (no real charges) for testing subscriptions,
