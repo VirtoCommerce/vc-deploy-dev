@@ -13,6 +13,9 @@
 
     config:
       VirtoCommerce__BackgroundJobs__Provider: RabbitMQ
+      # VCST-6934 (temporary): own RabbitMQ queue. Every vcptcore-* stand shares the broker vhost 'vcptcore', and vcptcore-qa
+      # also runs RabbitMQ, so both consumed queue 'default' and took each other's jobs.
+      VirtoCommerce__BackgroundJobs__DefaultQueue: vcptcore-qa1
     
       
       # VCST-6507 Subscribe & Save: the mock stored-card payment method (no real charges) for testing subscriptions,
