@@ -55,6 +55,9 @@
       VirtoCommerce__Stores__DefaultStore: B2B-store    
       Tax__Avalara__AccountNumber: 2000188799
       Authorization__EnablePersistentStorageTokenValidation: true
+      # Admin MCP sign-in: the platform's own /admin/mcp is a resource it issues tokens for.
+      Authorization__Resources__0: https://vcst-aifactoryilya.govirto.com/admin/mcp
+      MCP__PublicOrigin: https://vcst-aifactoryilya.govirto.com
     secretConfig:
       Notifications__SendGrid__ApiKey: sendgrid-apikey
   storefront:
