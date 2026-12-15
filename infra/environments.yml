@@ -320,6 +320,7 @@
       IdentityOptions__Password__RequireLowercase: false
       IdentityOptions__Password__requiredUniqueChars: 2
       IdentityOptions__Password__PasswordChangeByAdminEnabled: true
+      IdentityOptions__Password__ResetPasswordBaseUrl: https://vcptcore-qa.govirto.com/
       IdentityOptions__Lockout__AutoAccountsLockoutJobEnabled: true
       IdentityOptions__Lockout__LockoutMaximumDaysFromLastLogin: 365
       IdentityOptions__Lockout__CronAutoAccountsLockoutJob: 0 0 4 * * *
