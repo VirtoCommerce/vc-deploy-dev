@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1115.0",
+  "PlatformVersion": "3.1116.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1115.0",
+  "PlatformImageTag": "3.1116.0-pr-3205-ca8d-vcst-7307-reset-link-ca8dad23",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -14,6 +14,21 @@
       "Modules": [
         {
           "BlobName": "VirtoCommerce.AI_3.1001.0.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1033.0-pr-170-35ac.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Export_3.1010.0-pr-125-68b6.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Customer_3.1039.0-pr-332-26f5.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Notifications_3.1027.0-pr-215-7539.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.WebHooks_3.1009.0-pr-94-2c8e.zip"
         }
       ]
     },
@@ -36,20 +51,12 @@
           "Version": "3.1107.0"
         },
         {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1032.0"
-        },
-        {
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1058.0"
         },
         {
           "Id": "VirtoCommerce.Orders",
           "Version": "3.1026.0"
-        },
-        {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1038.0"
         },
         {
           "Id": "VirtoCommerce.GDPR",
@@ -196,16 +203,8 @@
           "Version": "3.1010.0"
         },
         {
-          "Id": "VirtoCommerce.WebHooks",
-          "Version": "3.1008.0"
-        },
-        {
           "Id": "VirtoCommerce.ElasticSearch8",
           "Version": "3.1013.0"
-        },
-        {
-          "Id": "VirtoCommerce.Export",
-          "Version": "3.1009.0"
         },
         {
           "Id": "VirtoCommerce.BulkActionsModule",
@@ -310,10 +309,6 @@
         {
           "Id": "VirtoCommerce.SystemOperations",
           "Version": "3.1003.0"
-        },
-        {
-          "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1026.0"
         },
         {
           "Id": "VirtoCommerce.CustomerReviews",
