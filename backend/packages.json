@@ -1,15 +1,19 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1111.0",
+  "PlatformVersion": "3.1112.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1111.0",
+  "PlatformImageTag": "3.1112.0",
   "PlatformAssetUrl": "",
   "Sources": [
     {
       "Name": "AzureBlob",
       "Container": "packages",
       "ServiceUri": "https://vc3prerelease.blob.core.windows.net",
-      "Modules": []
+      "Modules": [
+        {
+          "BlobName": "VirtoCommerce.XCart_3.1052.0-pr-162-792c.zip"
+        }
+      ]
     },
     {
       "Name": "GithubReleases",
@@ -304,10 +308,6 @@
         {
           "Id": "VirtoCommerce.NativePaymentMethods",
           "Version": "3.1007.0"
-        },
-        {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1051.0"
         },
         {
           "Id": "VirtoCommerce.Xapi",
