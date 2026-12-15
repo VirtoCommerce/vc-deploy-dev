@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1101.0",
+  "PlatformVersion": "3.1113.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1101.0",
+  "PlatformImageTag": "3.1113.0",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -10,7 +10,7 @@
       "Modules": [
         {
           "Id": "VirtoCommerce.VirtoOZManagement",
-          "BlobName": "VirtoCommerce.VirtoOZManagement_3.1000.0-pr-5-34e2.zip"
+          "BlobName": "VirtoCommerce.VirtoOZManagement_3.1000.0-pr-5-f39f.zip"
         }
       ],
       "Container": "packages",
@@ -36,11 +36,11 @@
         },
         {
           "Id": "VirtoCommerce.AdminShell",
-          "Version": "3.1101.0"
+          "Version": "3.1107.0"
         },
         {
           "Id": "VirtoCommerce.WebHooks",
-          "Version": "3.1007.0"
+          "Version": "3.1008.0"
         }
       ]
     }
