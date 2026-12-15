@@ -80,10 +80,6 @@
           "Version": "3.1003.0"
         },
         {
-          "Id": "VirtoCommerce.BackgroundJobs",
-          "Version": "3.1055.0"
-        },
-        {
           "Id": "VirtoCommerce.PageBuilderModule",
           "Version": "3.1041.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.MFA",
           "Version": "3.1012.0"
+        },
+        {
+          "Id": "VirtoCommerce.BackgroundJobs",
+          "Version": "3.1056.0"
         }
       ]
     },
