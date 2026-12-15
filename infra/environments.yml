@@ -1,4 +1,4 @@
-- name: vcst-qa
+- name: vcst-aifactoryilya
   gitops: true
   production: false
   servicePlan: B2
@@ -10,40 +10,14 @@
       X-Response-Time: \$\request_time
     imageRepository: virtopaasregistrymain.azurecr.io/vcst/platform
     sqlReplica: false
-    dbName: vcst-qa-platform_restored
     config:
       # Increment to force environment reload
       reload: 26
       # Application Insights settings
-      APPLICATIONINSIGHTS_CONNECTION_STRING: "InstrumentationKey=ef0125aa-1c8e-42d3-964f-d0a11256309d;IngestionEndpoint=https://eastus-3.in.applicationinsights.azure.com/;LiveEndpoint=https://eastus.livediagnostics.monitor.azure.com/;ApplicationId=7d07a5e2-1346-45b8-8b3c-2117c72a3f7b"
+      APPLICATIONINSIGHTS_CONNECTION_STRING: "InstrumentationKey=340eda7f-4be2-434f-81cb-ee39bb4657cd;IngestionEndpoint=https://eastus-8.in.applicationinsights.azure.com/;LiveEndpoint=https://eastus.livediagnostics.monitor.azure.com/;ApplicationId=a3e70554-53e8-46f3-a080-ec5d3fe42dd4"
       # Forward headers to Nginx
       ASPNETCORE_ENVIRONMENT: Development
-      ASPNETCORE_FORWARDEDHEADERS_ENABLED: true      
-      # Enable Azure Active Directory login in platform UI
-      Authorization__AllowApiAccessForCustomers: true
-      # Sign-in for OAuth clients: the storefront's page on every host but the platform host, which uses the
-      # platform's own login page for /admin/mcp and the onx MCP adapter. A list entry, so that the host is a value:
-      # Virto Cloud drops variables whose names contain dots.
-      Authorization__OAuthLoginPath: /oauth/authorize
-      Authorization__OAuthLoginPaths__0__Host: vcst-qa.govirto.com
-      Authorization__Resources__0: https://vcst-qa-storefront.govirto.com/ucp/mcp
-      Authorization__Resources__1: https://vcst-qa-mcp-onx.govirto.com/mcp
-      Authorization__Resources__2: https://vcst-qa.govirto.com/admin/mcp
-      MCP__PublicOrigin: https://vcst-qa.govirto.com
-      AzureAd__Enabled: true
-      AzureAd__ApplicationId: 86d04c35-143d-4d3c-aea2-8608e2186282
-      AzureAd__TenantId: bc03e660-5e3a-45c4-bf5c-b75489f78923
-      AzureAd__ValidateIssuer: MultitenantAzureAD
-      AzureAd__DefaultUserType: Manager
-      GoogleSSO__Enabled: true
-      GoogleSSO__AuthenticationType: GoogleSSO
-      GoogleSSO__AuthenticationCaption: Google sign-in
-      GoogleSSO__DefaultUserType: Customer
-      GoogleSSO__UsePreferredUsername: false
-
-      # VCI-1493: Workload Identity Federation (AKS -> GCP) for the GA4 Data API (Sales Rep customer insights, VCST-5337)
-      GOOGLE_WORKLOAD_IDENTITY_AUDIENCE: https://iam.googleapis.com/projects/1067195343364/locations/global/workloadIdentityPools/virto-aks/providers/vcst
-      GOOGLE_WORKLOAD_IDENTITY_SERVICE_ACCOUNT: ga-reporting@storefrontcoreapp.iam.gserviceaccount.com
+      ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
       #Default Store
       VirtoCommerce__Stores__DefaultStore: B2B-store
       # Allows to see theme in Content menu in platform UI
@@ -56,104 +30,10 @@
       Content__PathMappings__themes__1: _storeId
       # Because cms-content is network share
       DOTNET_USE_POLLING_FILE_WATCHER: true
-      # VCST-5886 Punchout cXML (vc-module-punchout) - test configurations, one per SharedSecret (mirrors vcptcore-qa1 #6693).
-      # 0: B2B-store, all checks on (SenderDomain + AllowedReturnUrls), default lifetimes.
-      Punchout__Configurations__0__Id: vcst-punchout-0
-      Punchout__Configurations__0__StoreId: B2B-store
-      Punchout__Configurations__0__SenderDomain: NetworkId
-      Punchout__Configurations__0__AllowedReturnUrls__0: https://punchoutcommerce.com/*
-      Punchout__Configurations__0__TokenLifeTime: "00:15:00"
-      Punchout__Configurations__0__SessionLifeTime: "04:00:00"
-      # 1: second store (QA-STORE), no SenderDomain / AllowedReturnUrls (checks skipped), short lifetimes for expiry tests.
-      Punchout__Configurations__1__Id: vcst-punchout-1
-      Punchout__Configurations__1__StoreId: QA-STORE
-      Punchout__Configurations__1__TokenLifeTime: "00:02:00"
-      Punchout__Configurations__1__SessionLifeTime: "00:10:00"
-      # 2: StoreId points to a store that does not exist (negative case).
-      Punchout__Configurations__2__Id: vcst-punchout-2
-      Punchout__Configurations__2__StoreId: AGENT-TEST-no-such-store
-      # Id and StoreId are required and Id + SharedSecret must be unique (validated at startup since vc-module-punchout PR #2) - an invalid entry stops the platform.
-      # 3: B2B-store with default methods (VCST-5888 OrderRequest T1 methods, T4), mirrors vcptcore-qa1 #7011; reuses punchout-3-sharedsecret.
-      Punchout__Configurations__3__Id: vcst-punchout-defaults
-      Punchout__Configurations__3__StoreId: B2B-store
-      Punchout__Configurations__3__SenderDomain: NetworkId
-      Punchout__Configurations__3__DefaultShipmentMethodCode: FixedRate
-      Punchout__Configurations__3__DefaultPaymentMethodCode: DefaultManualPaymentMethod
-      # File Uploader settings
-      FileUpload__RootPath: attachments
-      FileUpload__Scopes__0__Scope: quote-attachments
-      FileUpload__Scopes__0__MaxFileSize: 10485760
-      FileUpload__Scopes__0__MinFileSize: 1
-      FileUpload__Scopes__0__AllowedExtensions__0: .csv
-      FileUpload__Scopes__0__AllowedExtensions__1: .docx
-      FileUpload__Scopes__0__AllowedExtensions__2: .jpg
-      FileUpload__Scopes__0__AllowedExtensions__3: .pdf
-      FileUpload__Scopes__0__AllowedExtensions__4: .png
-      FileUpload__Scopes__0__AllowedExtensions__5: .txt
-      FileUpload__Scopes__0__AllowedExtensions__6: .xlsx
-      FileUpload__Scopes__1__Scope: review-images
-      FileUpload__Scopes__1__MaxFileSize: 10000000
-      FileUpload__Scopes__1__AllowedExtensions__0: .jpg
-      FileUpload__Scopes__1__AllowedExtensions__1: .png
-      FileUpload__Scopes__1__AllowAnonymousUpload: false
-      FileUpload__Scopes__2__Scope: organization-logos
-      FileUpload__Scopes__2__MaxFileSize: 5000000
-      FileUpload__Scopes__2__MinFileSize: 1
-      FileUpload__Scopes__2__AllowedExtensions__0: .jpg
-      FileUpload__Scopes__2__AllowedExtensions__1: .png
-      FileUpload__Scopes__2__AllowAnonymousUpload: false
-      FileUpload__Scopes__3__Scope: product-configuration
-      FileUpload__Scopes__3__MaxFileSize: 10000000
-      FileUpload__Scopes__3__MinFileSize: 1
-      FileUpload__Scopes__3__AllowedExtensions__0: .doc
-      FileUpload__Scopes__3__AllowedExtensions__1: .rtf
-      FileUpload__Scopes__3__AllowedExtensions__2: .docx
-      FileUpload__Scopes__3__AllowedExtensions__3: .txt
-      FileUpload__Scopes__3__AllowedExtensions__4: .pdf
-      FileUpload__Scopes__3__AllowedExtensions__5: .xls
-      FileUpload__Scopes__3__AllowedExtensions__6: .xlsx
-      FileUpload__Scopes__3__AllowedExtensions__7: .jpg
-      FileUpload__Scopes__3__AllowedExtensions__8: .png
-      FileUpload__Scopes__3__AllowedExtensions__9: .odt
-      FileUpload__Scopes__3__AllowAnonymousUpload: true
-      FileUpload__Scopes__4__Scope: sales-rep-documents
-      FileUpload__Scopes__4__MaxFileSize: 52428800
-      FileUpload__Scopes__4__MinFileSize: 1
-      FileUpload__Scopes__4__AllowAnonymousUpload: false
-      FileUpload__Scopes__4__AllowedExtensions__0: .pdf
-      FileUpload__Scopes__4__AllowedExtensions__1: .doc
-      FileUpload__Scopes__4__AllowedExtensions__2: .docx
-      FileUpload__Scopes__4__AllowedExtensions__3: .xls
-      FileUpload__Scopes__4__AllowedExtensions__4: .xlsx
-      FileUpload__Scopes__4__AllowedExtensions__5: .ppt
-      FileUpload__Scopes__4__AllowedExtensions__6: .pptx
-      FileUpload__Scopes__4__AllowedExtensions__7: .txt
-      FileUpload__Scopes__4__AllowedExtensions__8: .csv
-      FileUpload__Scopes__4__AllowedExtensions__9: .zip
-      FileUpload__Scopes__4__AllowedExtensions__10: .png
-      FileUpload__Scopes__4__AllowedExtensions__11: .jpg
-      FileUpload__Scopes__4__AllowedExtensions__12: .jpeg
-      FileUpload__Scopes__4__AllowedExtensions__13: .gif
-      FileUpload__Scopes__4__AllowedExtensions__14: .webp
-      FileUpload__Scopes__5__Scope: return-attachments
-      FileUpload__Scopes__5__MaxFileSize: 5242880
-      FileUpload__Scopes__5__MinFileSize: 1
-      FileUpload__Scopes__5__AllowAnonymousUpload: false
-      FileUpload__Scopes__5__AllowedExtensions__0: .jpg
-      FileUpload__Scopes__5__AllowedExtensions__1: .jpeg
-      FileUpload__Scopes__5__AllowedExtensions__2: .png
-      FileUpload__Scopes__5__AllowedExtensions__3: .webp
-      FileUpload__Scopes__5__AllowedExtensions__4: .pdf
+      
       # Send notifications via email
       Notifications__DefaultSender: virto.start@virtoway.com
-      Notifications__Gateway: SendGrid
-      Notifications__SmsDefaultSender: +17012510519
-      # Sync push notifications between platform instances
-      PushNotifications__ForceWebSockets: true
-      #PushNotifications__ScalabilityMode: RedisBackplane
-      PushNotifications__RedisBackplane__ChannelName: vcst-qa-chanel
-      DistributedLock__KeyPrefix: vcst-qa
-      
+      Notifications__Gateway: SendGrid     
       # Return detailed error information if login failed
       PasswordLogin__DetailedErrors: true
       IdentityOptions__Password__RequiredLength: 8
@@ -167,128 +47,16 @@
       
       IdentityOptions__User__MaxPasswordAge: 100
       IdentityOptions__User__RemindPasswordExpiryInDay: 7
-
-      SecurityHeaders__FrameAncestors: localhost:8080 vcst-qa.govirto.com
-      SecurityHeaders__FrameOptions: localhost:8080 vcst-qa.govirto.com
       
-      # Authorize.Net settings
-      Payments__AuthorizeNet__ApiLogin: 52B9X7vb4
-      # Skyflow settings
-      Payments__Skyflow__tokenURI: https://manage.skyflowapis.com/v1/auth/sa/oauth/token
-      Payments__Skyflow__vaultURI: https://ebfc9bee4242.vault.skyflowapis.com
-      Payments__Skyflow__gatewayURI: https://ebfc9bee4242.gateway.skyflowapis.com
-      Payments__Skyflow__vaultId: c1aeec61ad7c46c2b724f004a7658b2f
-      Payments__Skyflow__tableName: credit_cards
-      Payments__Skyflow__TargetPaymentMethod: AuthorizeNetPaymentMethod
-      Payments__Skyflow__TargetConnectionRoute: gfb5ce07e91340efac348a2df035c513/xml/v1/request.api
-      # Authorize.Net card-proxy allow-list (authorizenetpayment >= 3.1006.0, VCST-7207): empty means every Skyflow card payment is refused
-      Payments__AuthorizeNet__AllowedProxyEndpoints__0: https://ebfc9bee4242.gateway.skyflowapis.com/v1/gateway/outboundRoutes/gfb5ce07e91340efac348a2df035c513/xml/v1/request.api
-      Payments__AuthorizeNet__AllowedProxyHttpClientNames__0: Skyflow
-      # CyberSource
-      Payments__CyberSource__ValidateSignatureRetryCount: 5
-      #DataTrance
-      Payments__Datatrans__MerchantId: 1110020617
-      Payments__Datatrans__UseSandbox: true
-      # Sync push notifications between platform instances
-      PushNotifications__ForceWebSockets: true
-      #PushNotifications__ScalabilityMode: RedisBackplane
-      PushNotifications__RedisBackplane__ChannelName: vcst-qa-chanel
-      # Shippment
-      #Shipping__IsPickupEnabled: true
-      # Firebase settings
-      PushMessages__UseFirebaseCloudMessaging: true
-      PushMessages__FcmSenderOptions__Type: service_account
-      PushMessages__FcmSenderOptions__ProjectId: vcst-qa
-      PushMessages__FcmSenderOptions__PrivateKeyId: 2d6bed5b992d4f7d52ec9e432e929083bb0d86fa 
-      PushMessages__FcmSenderOptions__ClientEmail: firebase-adminsdk-1vh96@vcst-qa.iam.gserviceaccount.com
-      PushMessages__FcmSenderOptions__ClientId: 111108068739348332191
-      PushMessages__FcmSenderOptions__AuthUri: https://accounts.google.com/o/oauth2/auth
-      PushMessages__FcmSenderOptions__TokenUri: https://oauth2.googleapis.com/token
-      PushMessages__FcmSenderOptions__AuthProviderX509CertUrl: https://www.googleapis.com/oauth2/v1/certs
-      PushMessages__FcmSenderOptions__ClientX509CertUrl: https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-1vh96%40vcst-qa.iam.gserviceaccount.com
-      PushMessages__FcmSenderOptions__UniverseDomain: googleapis.com
-      PushMessages__FcmReceiverOptions__AuthDomain: vcst-qa.firebaseapp.com
-      PushMessages__FcmReceiverOptions__ProjectId: vcst-qa
-      PushMessages__FcmReceiverOptions__StorageBucket: vcst-qa.appspot.com
-      PushMessages__FcmReceiverOptions__MessagingSenderId: 1021404404978
-      PushMessages__FcmReceiverOptions__AppId: 1:1021404404978:web:89ab011d054397a04d046b
-      PushMessages__FcmReceiverOptions__VapidKey: BB1Pzs7sBeDkuQWO_cNzo3OhCEruXypVhFsKZaTN4FBL1JhC4fgsgsQSM-vusa99uYVpMcroJzhydyRfMkCQLHc
-
-      Seo__SeoInfoResolver__0: Pages
-      Seo__SeoInfoResolver__1: ContentFile      
-      Seo__SeoInfoResolver__2: Catalog
-      Seo__SeoInfoResolver__3: Brand
-      Seo__SeoInfoResolver__4: Category
-      Seo__SeoInfoResolver__5: CatalogProduct
-
-      # Elastic App Search settings
-      Search__ElasticAppSearch__Endpoint: https://enterprise-search-test.govirto.com
-      Search__ElasticAppSearch__EnableHttpCompression: true
-      # Elastic Search settings
-      Search__ElasticSearch__Server: https://elasticsearch-vc03.govirto.com
-      Search__ElasticSearch__EnableCompatibilityMode: true
-      # ElasticSearch8
-      #Search__ElasticSearch8__Server: https://c8f1b4afcf244fffbf101368e10315ad.eastus2.azure.elastic-cloud.com:443
-      #Search__ElasticSearch8__User: elastic
       # VirtoCommerce Search settings    
       Search__Provider: ElasticSearch8
-      #Search__Provider: ElasticAppSearch
       
-      #Search__Provider: OpenSearch
-      #Search__OpenSearch__Server: https://opensearch-uat.govirto.com/
-      #Search__OpenSearch__User: admin
-      #Search__OpenSearch__EnableHttpCompression: true
-
-      Search__PickupLocationFullTextSearchEnabled: true
-      Search__ContentFullTextSearchEnabled: true
-
-      VirtoCommerce__BackgroundJobs__Provider: RabbitMQ
-      
-      # Prevent Hangfire duplication key error
-      VirtoCommerce__Hangfire__SqlServerStorageOptions__TryAutoDetectSchemaDependentOptions: true
-      VirtoCommerce__Hangfire__SqlServerStorageOptions__UseIgnoreDupKeyOption: true
-      VirtoCommerce__Hangfire__SqlServerStorageOptions__DisableGlobalLocks: false
-      VirtoCommerce__Hangfire__AutomaticRetryAttribute__Attempts: 0
-      # Network share path where to upload files
-      VirtoCommerce__LocalUploadFolderPath: wwwroot/cms-content
-      # Sample data used if db is empty
-      VirtoCommerce__SampleDataUrl: https://vc3prerelease.blob.core.windows.net/packages/clothing-and-electronics_3_0_2.zip
       # Default Store for resolving by domain
       VirtoCommerce__Stores__DefaultStore: B2B-store    
-      # Temporary settings below
-      #Authorization__AccessTokenLifeTime: 00:30:00
-      #Authorization__RefreshTokenLifeTime: 0:30:00
-      # Avalara Tax
       Tax__Avalara__AccountNumber: 2000188799
       Authorization__EnablePersistentStorageTokenValidation: true
     secretConfig:
-      Search__ElasticSearch8__Key: elastic8
-      PushMessages__FcmSenderOptions__PrivateKey: fcm-private-key-new
       Notifications__SendGrid__ApiKey: sendgrid-apikey
-      Payments__AuthorizeNet__TxnKey: authorizenet-txnkey
-      Payments__AuthorizeNet__SHA2Hash: authorizenet-sha2hash
-      Payments__Skyflow__PaymentFormAccount__clientID: skyflow-paymentformaccount-clientid
-      Payments__Skyflow__PaymentFormAccount__keyID: skyflow-paymentformaccount-keyid
-      Payments__Skyflow__PaymentFormAccount__privateKey: skyflow-paymentform-privatekey
-      Payments__Skyflow__IntegrationsAccount__clientID: skyflow-integrationsaccount-clientid
-      Payments__Skyflow__IntegrationsAccount__keyID: skyflow-integrationsaccount-keyid
-      Payments__Skyflow__IntegrationsAccount__privateKey: skyflow-integrationsaccount-privatekey
-      Payments__CyberSource__MerchantId: cybersource-merchantid
-      Payments__CyberSource__MerchantKeyId: cybersource-qa-merchantkeyid
-      Payments__CyberSource__MerchantSecretKey: cybersource-qa-merchantsecretkey  
-      Payments__Datatrans__Secret: datatrance-secret
-      GoogleSSO__ApplicationId: googlesso-aplicationid
-      GoogleSSO__Secret: googlesso-secret
-      PushNotifications__HubUrl: pushnotifications-huburl-vcst-qa
-      Punchout__Configurations__0__SharedSecret: punchout-0-sharedsecret
-      Punchout__Configurations__1__SharedSecret: punchout-1-sharedsecret
-      Punchout__Configurations__2__SharedSecret: punchout-2-sharedsecret
-      Punchout__Configurations__3__SharedSecret: punchout-3-sharedsecret
-      PushMessages__FcmReceiverOptions__ApiKey: fcm-receiver-apikey-vcst-qa
-      Tax__Avalara__LicenseKey: avalara-licensekey
-      Videos__GoogleApiKey: google-videos-apikey
-      Videos__VimeoAccessToken: vimeo-accesstoken
-      #Search__OpenSearch__Password: opensearch-password
   storefront:
     headers:
       Cross-Origin-Embedder-Policy: unsafe-none
@@ -299,36 +67,14 @@
       B2B-store: https://vc3prerelease.blob.core.windows.net/packages/vc-theme-b2b-vue-2.58.0-pr-2440-3e39-3e394e24.zip
   customApps:
     app1:
-      name: storybook
-      enabled: true
-      imageRepository: ghcr.io/virtocommerce/vc-theme-b2b-vue-storybook
-      servicePlan: F1
-      type: standalone
-      probePath: /
-      ingressPath: /
+      enabled: false
     app2:
-      name: mcp-onx
-      enabled: true
-      imageRepository: ghcr.io/virtocommerce/vc-mcp-onx
-      imageTag: 1.0.0-alpha.30
-      servicePlan: B1
-      type: standalone
-      probePath: /health
-      ingressPath: /
-      config:
-        ADAPTER_API_URL: https://vcst-qa.govirto.com
-        ADAPTER_WORKSPACE: B2B-store
-        ADAPTER_DEBUG_MODE: true
-        # Callers authenticate with their own platform account, so there is no
-        # service credential here: the token they present is forwarded to the
-        # platform and their own permissions apply.
-        AUTH_ISSUER: https://vcst-qa.govirto.com
-        MCP_PUBLIC_URL: https://vcst-qa-mcp-onx.govirto.com
+      enabled: false
   frontend:
   - name: B2B-store
     prerender: true
   routes:
-  - host: vcst-qa-storefront.govirto.com
+  - host: vcst-aifactoryilya-storefront.govirto.com
     root: B2B-store
     paths:
     - path: /xapi
@@ -337,42 +83,19 @@
       route: platform
     - path: /connect/token
       route: platform
-    - path: /connect/authorize
-      route: platform
-    - path: /connect/session
-      route: platform
-    - path: /.well-known/openid-configuration
-      route: platform
-    - path: /.well-known/oauth-authorization-server
-      route: platform
-    - path: /.well-known/oauth-protected-resource
-      route: platform
-    - path: /.well-known/jwks
-      route: platform
     - path: /graphql
       route: platform
     - path: /revoke/token
       route: platform
     - path: /api/files
       route: platform
-    - path: /api/otp
-      route: platform
-    - path: /api/mfa
-      route: platform
     - path: /externalsignin
       route: platform
     - path: /signin-oidc
       route: platform
     - path: /signin-google
-      route: platform 
-    - path: /ucp
-      route: platform
-    - path: /.well-known/ucp
-      route: platform
-    - path: /modules
       route: platform
   protectedParameters:
     - platform.image.tag
     - themes.B2B-store
-    - custom.app1.image.tag
   version: 3.231
