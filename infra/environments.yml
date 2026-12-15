@@ -5,7 +5,7 @@
   platform:
     dbProvider: AzureSQL Database
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
-    imageTag: 3.1115.0-92aa51b
+    imageTag: 3.1115.0-3b28cde
     sqlReplica: false
     redis:
       service: redis-uat-vc03-redis-cluster.redis-cluster:6379
@@ -42,6 +42,11 @@
       # Admin UI at the site root (vc-environment). Unset, the AngularJS admin (priority 100) owns "/" and
       # Admin Shell sits at /apps/admin-shell/. Needs platform 3.1093+.
       VirtoCommerce__PlatformUI__RootApp: admin-shell
+      # --- Virto Marketplace (added 2026-12-15, services-GPO demo) ---
+      # Default offer = the main product itself (as on vcmp-qa / vcmp-demo); without it every seller offer
+      # is a separate buyable variation of an abstract product. VendorPortalUrl goes into vendor invitations.
+      Marketplace__UseDefaultOffer: true
+      Marketplace__VendorPortalUrl: https://vcptcore-gpo.govirto.com/apps/vendor-portal/#/
   storefront:
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/storefront
     imageTag: 6.0
