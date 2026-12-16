@@ -112,8 +112,8 @@
       
       #notifications_settings
       
-      #Notifications__Gateway: SendGrid
-      Notifications__Gateway: Smtp
+      Notifications__Gateway: SendGrid
+      #Notifications__Gateway: Smtp
       Notifications__Smtp__ForceSslTls: false
       Notifications__Smtp__SmtpServer: smtp.sendgrid.net
       Notifications__Smtp__Login: apikey
@@ -122,9 +122,9 @@
       Notifications__DefaultReplyTo: kutasina.elena@gmail.com
       Notifications__DefaultSender: virto.start@virtoway.com
       #Notifications__DefaultSender: website@aras.nl
-      Notifications__Gateway: MicrosoftGraph
-      Notifications__MicrosoftGraph__ApplicationId: 24ffedfb-a93a-4fea-a078-dcdcf233d995
-      Notifications__MicrosoftGraph__TenantId: 70697aab-b16c-4648-ad2b-5cc5b193e9a5
+      #Notifications__Gateway: MicrosoftGraph
+      #Notifications__MicrosoftGraph__ApplicationId: 24ffedfb-a93a-4fea-a078-dcdcf233d995
+      #Notifications__MicrosoftGraph__TenantId: 70697aab-b16c-4648-ad2b-5cc5b193e9a5
       #Notifications__Smtp__EnableSsl: False
 
       Seo__SeoInfoResolver__0: Pages
@@ -404,7 +404,7 @@
       Search__ElasticSearch8__Key: elastic-search-8
       PushNotifications__HubUrl: pushnotifications-huburl-vcptcore-qa
       ConnectionStrings__AzureAppConfigurationConnectionString: azure-app-configuration-connection-string
-      Notifications__MicrosoftGraph__SecretValue: msgraph-notifications-secretvalue
+      #Notifications__MicrosoftGraph__SecretValue: msgraph-notifications-secretvalue
       PushMessages__FcmReceiverOptions__ApiKey: fcm-receiver-apikey
       Search__OpenSearch__Password: opensearch-password
       Search__ElasticSearch9__Key: elasticsearch9-key
