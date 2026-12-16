@@ -5,7 +5,7 @@
   platform:
     dbProvider: AzureSQL Database
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
-    imageTag: 3.1115.0-a82eab5
+    imageTag: 3.1115.0-8d0f677
     sqlReplica: false
     redis:
       service: redis-uat-vc03-redis-cluster.redis-cluster:6379
@@ -34,6 +34,10 @@
       UCP__HandoffUrlTemplate: "https://front-vcptcore-gpo.govirto.com/checkout?ucp_session={token}"
       # The MCP endpoint as an OAuth-protected resource, so the agent's OAuth client can be scoped to it (RFC 8707).
       Authorization__Resources__0: https://front-vcptcore-gpo.govirto.com/ucp/mcp
+      # The admin MCP endpoint (module VirtoCommerce.MCP, Site Builder tools) as a second OAuth-protected resource,
+      # and the public origin its metadata advertises; without them a connector to /admin/mcp cannot get a token.
+      Authorization__Resources__1: https://vcptcore-gpo.govirto.com/admin/mcp
+      MCP__PublicOrigin: https://vcptcore-gpo.govirto.com
       Authorization__OAuthLoginPath: /oauth/authorize
       Authorization__OAuthLoginPaths__0__Host: vcptcore-gpo.govirto.com
       MCP__Scopes__ucp__AllowSelfRegisteredClients: true
