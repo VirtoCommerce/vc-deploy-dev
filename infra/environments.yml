@@ -114,8 +114,11 @@
       #Search__ElasticSearch8__User: "elastic"
       Content__FileSystem__PublicUrl: https://vcptcore-regression.govirto.com/cms-content/
       Assets__FileSystem__PublicUrl: https://vcptcore-regression.govirto.com/cms-content/assets/
-      Assets__Provider: FileSystem
-      #Assets__Provider: AzureBlobStorage
+      #Assets__Provider: FileSystem
+      Assets__Provider: AzureBlobStorage
+      Assets__AzureBlobStorage__RootPath: catalog
+      Assets__AzureBlobStorage__PublicUrl: https://qa-cdn-test.example.com
+      Assets__AzureBlobStorage__AllowBlobPublicAccess: true
       #Content__Provider: AzureBlobStorage
       Content__Provider: FileSystem
       Content__AzureBlobStorage__RootPath: cms
@@ -176,7 +179,7 @@
       Payments__AuthorizeNet__SHA2Hash: authorizenet-sha2hash
       Payments__AuthorizeNet__TxnKey: authorizenet-txnkey
       Tax__Avalara__LicenseKey: avalara-licensekey
-      #Assets__AzureBlobStorage__ConnectionString: qademovc3-blob-connectionstring
+      Assets__AzureBlobStorage__ConnectionString: qademovc3-blob-connectionstring
       #Content__AzureBlobStorage__ConnectionString: qademovc3-blob-connectionstring
       #Search__AzureSearch__Key: azureseearchkey
       #Search__ElasticSearch8__Key: elasticsearch8-key-regress
