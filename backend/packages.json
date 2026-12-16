@@ -16,7 +16,7 @@
           "BlobName": "VirtoCommerce.AI_3.1001.0.zip"
         },
         {
-          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1033.0-pr-170-35ac.zip"
+          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1033.0-pr-170-35e1.zip"
         },
         {
           "BlobName": "VirtoCommerce.Export_3.1010.0-pr-125-68b6.zip"
@@ -29,6 +29,9 @@
         },
         {
           "BlobName": "VirtoCommerce.WebHooks_3.1009.0-pr-94-2c8e.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Datatrans_3.1004.0-pr-34-76a4.zip"
         }
       ]
     },
@@ -173,10 +176,6 @@
         {
           "Id": "VirtoCommerce.OrderManagement",
           "Version": "3.1007.0"
-        },
-        {
-          "Id": "VirtoCommerce.Datatrans",
-          "Version": "3.1003.0"
         },
         {
           "Id": "VirtoCommerce.CyberSourcePayment",
