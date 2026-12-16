@@ -22,7 +22,7 @@
       AzureAd__Priority: 0
       PasswordLogin__Priority: 1
     secretConfig:
-      APPLICATIONINSIGHTS_CONNECTION_STRING: vcpt-virtooz-appinsights-connection-string
+      APPLICATIONINSIGHTS_CONNECTION_STRING: vcpt-virtoozqa-appinsights-connection-string
   storefront:
     enabled: false
   customApps:
