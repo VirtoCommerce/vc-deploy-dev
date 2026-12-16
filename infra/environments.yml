@@ -271,7 +271,7 @@
       #Assets__Provider: FileSystem
       Assets__Provider: AzureBlobStorage
       Assets__AzureBlobStorage__RootPath: catalog
-      Assets__AzureBlobStorage__PublicUrl: https://qa-cdn-test.example.com
+      #Assets__AzureBlobStorage__PublicUrl: https://qa-cdn-test.example.com
       #Assets__AzureBlobStorage__CdnUrl: https://qa-cdn-test.example.com/static
       Assets__AzureBlobStorage__AllowBlobPublicAccess: true
       #Content__Provider: FileSystem

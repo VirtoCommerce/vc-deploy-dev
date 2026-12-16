@@ -32,9 +32,6 @@
         },
         {
           "BlobName": "VirtoCommerce.Datatrans_3.1004.0-pr-34-76a4.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.AzureBlobAssets_3.1011.0-pr-43-679a.zip"
         }
       ]
     },
@@ -123,6 +120,10 @@
         {
           "Id": "VirtoCommerce.XCart",
           "Version": "3.1051.0"
+        },
+        {
+          "Id": "VirtoCommerce.AzureBlobAssets",
+          "Version": "3.1011.0"
         },
         {
           "Id": "VirtoCommerce.Content",
