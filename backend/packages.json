@@ -328,10 +328,6 @@
           "Version": "3.1008.0"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1038.0"
-        },
-        {
           "Id": "VirtoCommerce.Datatrans",
           "Version": "3.1003.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Export",
           "Version": "3.1010.0"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "Version": "3.1039.0"
         }
       ]
     },
