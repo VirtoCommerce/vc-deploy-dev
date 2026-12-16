@@ -256,10 +256,6 @@
           "Version": "3.1013.0"
         },
         {
-          "Id": "VirtoCommerce.AzureBlobAssets",
-          "Version": "3.1010.0"
-        },
-        {
           "Id": "VirtoCommerce.OrderManagement",
           "Version": "3.1007.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.WebHooks",
           "Version": "3.1009.0"
+        },
+        {
+          "Id": "VirtoCommerce.AzureBlobAssets",
+          "Version": "3.1011.0"
         }
       ]
     },
