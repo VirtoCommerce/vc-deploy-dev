@@ -12,6 +12,12 @@
       "Modules": [
         {
           "BlobName": "VirtoCommerce.XCart_3.1052.0-pr-162-792c.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.XOrder_3.1022.0-pr-63-4ca9.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Orders_3.1027.0-pr-519-eb16.zip"
         }
       ]
     },
@@ -302,10 +308,6 @@
           "Version": "3.1026.0"
         },
         {
-          "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1021.0"
-        },
-        {
           "Id": "VirtoCommerce.NativePaymentMethods",
           "Version": "3.1007.0"
         },
@@ -340,10 +342,6 @@
         {
           "Id": "VirtoCommerce.OTP",
           "Version": "3.1004.0"
-        },
-        {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1026.0"
         },
         {
           "Id": "VirtoCommerce.Skyflow",
