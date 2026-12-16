@@ -35,6 +35,21 @@
         },
         {
           "BlobName": "VirtoCommerce.Marketing_3.1014.0-pr-300-b45f.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.XCatalog_3.1028.0-pr-118-d7f2.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Xapi_3.1036.0-alpha.248-vcst-6824.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Cart_3.1020.0-alpha.845-vcst-6824.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.XCart_3.1052.0-pr-157-31ec.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Orders_3.1027.0-pr-514-7d61.zip"
         }
       ]
     },
@@ -59,10 +74,6 @@
         {
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1058.0"
-        },
-        {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1026.0"
         },
         {
           "Id": "VirtoCommerce.GDPR",
@@ -113,16 +124,8 @@
           "Version": "3.1055.0"
         },
         {
-          "Id": "VirtoCommerce.Cart",
-          "Version": "3.1019.0"
-        },
-        {
           "Id": "VirtoCommerce.FileExperienceApi",
           "Version": "3.1010.0"
-        },
-        {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1051.0"
         },
         {
           "Id": "VirtoCommerce.AzureBlobAssets",
@@ -353,10 +356,6 @@
           "Version": "3.1010.0"
         },
         {
-          "Id": "VirtoCommerce.XCatalog",
-          "Version": "3.1027.0"
-        },
-        {
           "Id": "VirtoCommerce.XPickup",
           "Version": "3.1010.0"
         },
@@ -375,10 +374,6 @@
         {
           "Id": "VirtoCommerce.Core",
           "Version": "3.1016.0"
-        },
-        {
-          "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1035.0"
         },
         {
           "Id": "VirtoCommerce.Assets",
