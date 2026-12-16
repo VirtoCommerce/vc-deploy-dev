@@ -30,7 +30,7 @@
       name: virtooz
       enabled: true
       imageRepository: virtopaasregistrymain.azurecr.io/vcmp/virto-oz
-      imageTag: 2.1.0-pr-25-rnd-167-subscription-and-tenant-registry-d7331ba6
+      imageTag: 2.1.0-pr-25-rnd-167-subscription-and-tenant-registry-0d05cfed
       servicePlan: B1
       type: standalone
       hostname: virtooz-qa.govirto.com
