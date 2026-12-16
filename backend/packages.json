@@ -152,10 +152,6 @@
           "Version": "3.1013.0"
         },
         {
-          "Id": "VirtoCommerce.WebHooks",
-          "Version": "3.1008.0"
-        },
-        {
           "Id": "VirtoCommerce.SqlQueries",
           "Version": "3.1011.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Customer",
           "Version": "3.1039.0"
+        },
+        {
+          "Id": "VirtoCommerce.WebHooks",
+          "Version": "3.1009.0"
         }
       ]
     },
