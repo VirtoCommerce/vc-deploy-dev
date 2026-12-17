@@ -356,10 +356,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1036.0"
-        },
-        {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "Version": "3.1033.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Orders",
           "Version": "3.1027.0"
+        },
+        {
+          "Id": "VirtoCommerce.Xapi",
+          "Version": "3.1037.0"
         }
       ]
     },
