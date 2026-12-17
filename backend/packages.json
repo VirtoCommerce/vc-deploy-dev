@@ -264,10 +264,6 @@
           "Version": "3.1007.0"
         },
         {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1051.0"
-        },
-        {
           "Id": "VirtoCommerce.Assets",
           "Version": "3.1014.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Xapi",
           "Version": "3.1037.0"
+        },
+        {
+          "Id": "VirtoCommerce.XCart",
+          "Version": "3.1052.0"
         }
       ]
     },
