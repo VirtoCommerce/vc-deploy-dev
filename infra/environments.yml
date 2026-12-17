@@ -49,6 +49,9 @@
         VIRTO_OZ_MCP__AUTH__STORAGE__HOST: virtooz.eastus.redis.azure.net
         VIRTO_OZ_MCP__AUTH__STORAGE__PORT: 10000
         VIRTO_OZ_MCP__AUTH__STORAGE__TYPE: redis
+        VIRTO_OZ_TENANT_SOURCE__TYPE: api
+        VIRTO_OZ_TENANT_SOURCE__URL: https://vcpt-virtoozdev.govirto.com
+        VIRTO_OZ_TENANT_SOURCE__CLIENT_ID: fc7e5187-2273-4a94-889e-4192dae50922
       secretConfig:
         ANTHROPIC_API_KEY: vcpt-virtoozdev-anthropic-api-key
         OPENAI_API_KEY: vcpt-virtoozdev-openai-api-key
@@ -58,6 +61,8 @@
         VIRTO_OZ_MCP__AUTH__SIGNING_KEY: vcpt-virtoozdev-mcp-auth-signing-key
         VIRTO_OZ_MCP__AUTH__STORAGE__AUTH__PASSWORD: vcpt-virtooz-mcp-auth-storage-auth-password
         VIRTO_OZ_MCP__AUTH__STORAGE__ENCRYPTION_KEY: vcpt-virtoozdev-mcp-auth-storage-encryption-key
+        VIRTO_OZ_TENANT_SOURCE__CLIENT_SECRET: vcpt-virtoozdev-tenant-source-client-secret
+        VIRTO_OZ_TENANT_SOURCE__WEBHOOK_SECRET: vcpt-virtoozdev-tenant-source-webhook-secret
     app2:
       enabled: false
   protectedParameters:
