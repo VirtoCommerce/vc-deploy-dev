@@ -28,12 +28,6 @@
           "BlobName": "VirtoCommerce.Subscription_3.1007.0-pr-129-5b98.zip"
         },
         {
-          "BlobName": "VirtoCommerce.XCatalog_3.1028.0-pr-118-d7f2.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.Orders_3.1027.0-pr-514-7d61.zip"
-        },
-        {
           "BlobName": "VirtoCommerce.MFA_3.1011.0-pr-19-863a.zip"
         },
         {
@@ -41,15 +35,6 @@
         },
         {
           "BlobName": "VirtoCommerce.AdminShell_3.1109.0-pr-31-071a.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.Xapi_3.1036.0-alpha.248-vcst-6824.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.XCart_3.1052.0-pr-157-31ec.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.Cart_3.1020.0-alpha.845-vcst-6824.zip"
         }
       ]
     },
@@ -59,6 +44,26 @@
         "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
       ],
       "Modules": [
+        {
+          "Id": "VirtoCommerce.Cart",
+          "Version": "3.1019.0"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "Version": "3.1026.0"
+        },
+        {
+          "Id": "VirtoCommerce.XCart",
+          "Version": "3.1051.0"
+        },
+        {
+          "Id": "VirtoCommerce.XCatalog",
+          "Version": "3.1027.0"
+        },
+        {
+          "Id": "VirtoCommerce.Xapi",
+          "Version": "3.1036.0"
+        },
         {
           "Id": "VirtoCommerce.Assets",
           "Version": "3.1014.0"
