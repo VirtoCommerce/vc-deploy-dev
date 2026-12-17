@@ -193,7 +193,7 @@
       Authorization__Resources__1: https://virtostart-demo-admin.govirto.com/admin/mcp
       MCP__PublicOrigin: https://virtostart-demo-admin.govirto.com
 
-      Reload: 2026-11-02
+      Reload: 2026-12-17
     secretConfig:
       AI__OpenAI__ApiKey: openai-api-key
       Notifications__SendGrid__ApiKey: sendkey
