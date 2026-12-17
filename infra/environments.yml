@@ -38,6 +38,14 @@
       # and the public origin its metadata advertises; without them a connector to /admin/mcp cannot get a token.
       Authorization__Resources__1: https://vcptcore-gpo.govirto.com/admin/mcp
       MCP__PublicOrigin: https://vcptcore-gpo.govirto.com
+      # Admin sign-in with Microsoft Entra ID (module VirtoCommerce.AzureAD), the shared multitenant app other
+      # vcptcore-* stands use; tenant = virtoworks only, so only Virto accounts can sign in. No secret (id_token flow).
+      AzureAd__Enabled: true
+      AzureAd__Priority: 1
+      AzureAd__ApplicationId: 86d04c35-143d-4d3c-aea2-8608e2186282
+      AzureAd__TenantId: bc03e660-5e3a-45c4-bf5c-b75489f78923
+      AzureAd__ValidateIssuer: MultitenantAzureAD
+      AzureAd__DefaultUserType: Manager
       Authorization__OAuthLoginPath: /oauth/authorize
       Authorization__OAuthLoginPaths__0__Host: vcptcore-gpo.govirto.com
       MCP__Scopes__ucp__AllowSelfRegisteredClients: true
