@@ -11,10 +11,6 @@
         {
           "Id": "VirtoCommerce.VirtoOZManagement",
           "BlobName": "VirtoCommerce.VirtoOZManagement_3.1000.0-pr-5-f39f.zip"
-        },
-        {
-          "Id": "VirtoCommerce.AdminShell",
-          "BlobName": "VirtoCommerce.AdminShell_3.1109.0-pr-32-144b.zip"
         }
       ],
       "Container": "packages",
@@ -37,6 +33,10 @@
         {
           "Id": "VirtoCommerce.BackgroundJobs",
           "Version": "3.1052.3"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "Version": "3.1107.0"
         },
         {
           "Id": "VirtoCommerce.WebHooks",
