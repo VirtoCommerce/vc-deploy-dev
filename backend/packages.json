@@ -9,7 +9,16 @@
       "Name": "AzureBlob",
       "Container": "packages",
       "ServiceUri": "https://vc3prerelease.blob.core.windows.net",
-      "Modules": []
+      "Modules": [
+        {
+          "Id": "VirtoCommerce.Orders",
+          "BlobName": "VirtoCommerce.Orders_3.1028.0-pr-521-f077.zip"
+        },
+        {
+          "Id": "VirtoCommerce.XOrder",
+          "BlobName": "VirtoCommerce.XOrder_3.1022.0-pr-63-ca9a.zip"
+        }
+      ]
     },
     {
       "Name": "GithubReleases",
@@ -238,10 +247,6 @@
           "Version": "3.1010.0"
         },
         {
-          "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1021.0"
-        },
-        {
           "Id": "VirtoCommerce.XRecommend",
           "Version": "3.1004.0"
         },
@@ -320,10 +325,6 @@
         {
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1058.0"
-        },
-        {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1026.0"
         },
         {
           "Id": "VirtoCommerce.Pricing",
