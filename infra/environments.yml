@@ -201,12 +201,12 @@
       Payments__CyberSource__MerchantId: cybersource-merchantid
       Payments__CyberSource__MerchantKeyId: cybersource-merchantkeyid
       Payments__CyberSource__MerchantSecretKey: cybersource-merchantsecretkey
-      Payments__Skyflow__PaymentFormAccount__clientID: skyflow-paymentformaccount-clientid
-      Payments__Skyflow__PaymentFormAccount__keyID: skyflow-paymentformaccount-keyid
-      Payments__Skyflow__PaymentFormAccount__privateKey: skyflow-paymentformaccount-privatekey
-      Payments__Skyflow__IntegrationsAccount__clientID: skyflow-integrationsaccount-clientid
-      Payments__Skyflow__IntegrationsAccount__keyID: skyflow-integrationsaccount-keyid
-      Payments__Skyflow__IntegrationsAccount__privateKey: skyflow-integrationsaccount-privatekey
+      Payments__Skyflow__PaymentFormAccount__clientID: skyflow-paymentformaccount-clientid-new
+      Payments__Skyflow__PaymentFormAccount__keyID: skyflow-paymentformaccount-keyid-new
+      Payments__Skyflow__PaymentFormAccount__privateKey: skyflow-paymentformaccount-privatekey-new
+      Payments__Skyflow__IntegrationsAccount__clientID: skyflow-integrationsaccount-clientid-new
+      Payments__Skyflow__IntegrationsAccount__keyID: skyflow-integrationsaccount-keyid-new
+      Payments__Skyflow__IntegrationsAccount__privateKey: skyflow-integrationsaccount-privatekey-new
       PushMessages__FcmSenderOptions__PrivateKey: fcm-private-key-virtostart
       Search__ElasticAppSearch__PrivateApiKey: elasticappsearchprivateapikey
       Search__ElasticSearch8__Key: elasticsearch8key
