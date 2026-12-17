@@ -274,10 +274,6 @@
           "BlobName": "VirtoCommerce.OrderManagement_3.1007.0-alpha.71.zip"
         },
         {
-          "Id": "VirtoCommerce.Marketing",
-          "BlobName": "VirtoCommerce.Marketing_3.1013.0-alpha.969.zip"
-        },
-        {
           "Id": "VirtoCommerce.UCP",
           "BlobName": "VirtoCommerce.UCP_3.1013.0-alpha.46.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Notifications",
           "BlobName": "VirtoCommerce.Notifications_3.1027.0-alpha.529.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Marketing",
+          "BlobName": "VirtoCommerce.Marketing_3.1014.0-alpha.971.zip"
         }
       ]
     }
