@@ -1,14 +1,15 @@
-- name: vcst-aifactoryilya
+- name: vcptcore-aifactoryilyaorders
   gitops: true
   production: false
   servicePlan: B1
   platform:
+    dbProvider: AzureSQL Database
     headers:
       Cross-Origin-Resource-Policy: cross-origin
       Cross-Origin-Opener-Policy: unsafe-none
       Cross-Origin-Embedder-Policy: unsafe-none
       X-Response-Time: \$\request_time
-    imageRepository: virtopaasregistrymain.azurecr.io/vcst/platform
+    imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
     sqlReplica: false
     config:
       # Increment to force environment reload
@@ -33,7 +34,6 @@
       
       # Send notifications via email
       Notifications__DefaultSender: virto.start@virtoway.com
-      Notifications__Gateway: SendGrid     
       # Return detailed error information if login failed
       PasswordLogin__DetailedErrors: true
       IdentityOptions__Password__RequiredLength: 8
@@ -56,12 +56,10 @@
       Tax__Avalara__AccountNumber: 2000188799
       Authorization__EnablePersistentStorageTokenValidation: true
       # Admin MCP sign-in: the platform's own /admin/mcp is a resource it issues tokens for.
-      Authorization__Resources__0: https://vcst-aifactoryilya.govirto.com/admin/mcp
-      MCP__PublicOrigin: https://vcst-aifactoryilya.govirto.com
+      Authorization__Resources__0: https://vcptcore-aifactoryilyaorders.govirto.com/admin/mcp
+      MCP__PublicOrigin: https://vcptcore-aifactoryilyaorders.govirto.com
       # Redis is shared between environments: keep this one's locks (indexation and others) apart.
-      DistributedLock__KeyPrefix: vcst-aifactoryilya
-    secretConfig:
-      Notifications__SendGrid__ApiKey: sendgrid-apikey
+      DistributedLock__KeyPrefix: vcptcore-aifactoryilyaorders
   storefront:
     headers:
       Cross-Origin-Embedder-Policy: unsafe-none
@@ -69,18 +67,18 @@
       X-Response-Time: \$\request_time
     enabled: false
     themes:
-      B2B-store: https://vc3prerelease.blob.core.windows.net/packages/vc-theme-b2b-vue-2.58.0-pr-2440-3e39-3e394e24.zip
+      FE: https://vc3prerelease.blob.core.windows.net/packages/vc-theme-b2b-vue-2.65.0-pr-2789-87a3-87a39d0f.zip
   customApps:
     app1:
       enabled: false
     app2:
       enabled: false
   frontend:
-  - name: B2B-store
+  - name: FE
     prerender: true
   routes:
-  - host: vcst-aifactoryilya-storefront.govirto.com
-    root: B2B-store
+  - host: front-vcptcore-aifactoryilyaorders.govirto.com
+    root: FE
     paths:
     - path: /xapi
       route: platform
@@ -102,5 +100,5 @@
       route: platform
   protectedParameters:
     - platform.image.tag
-    - themes.B2B-store
+    - themes.FE
   version: 3.231

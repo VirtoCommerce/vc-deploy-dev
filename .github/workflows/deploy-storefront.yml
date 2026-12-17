@@ -6,19 +6,17 @@ on:
     paths:
       - 'storefront/**'
     branches: 
-      - 'vcst-*'
+      - 'vcptcore-*'
 
 jobs:
-  gitops:
-    runs-on: ubuntu-latest
+  gitops-publish-storefront:
+    runs-on: ubuntu-20.04
     env:
-      DOCKER_LOGIN: vcst-token
-      DOCKER_PASSWORD: ${{ secrets.VCST_ACR_DOCKER_PASSWORD }}
+      DOCKER_LOGIN: vcptcore-token
+      DOCKER_PASSWORD: ${{ secrets.VCPTCORE_ACR_DOCKER_PASSWORD }}
       CONTAINER_REGISTRY: virtopaasregistrymain.azurecr.io
-      IMAGE_REPOSITORY: virtopaasregistrymain.azurecr.io/vcst/storefront
+      IMAGE_REPOSITORY: virtopaasregistrymain.azurecr.io/vcptcore/storefront
       ARGO_APP_NAME: ${{ github.ref_name }}
-      STOREFRONT_REPO: ''
-      STOREFRONT_TAG: ''
 
     steps:
     - uses: actions/checkout@v6
@@ -27,7 +25,7 @@ jobs:
       uses: VirtoCommerce/.github/actions/setup-vcbuild@stable
     
     - name: Get storefront version
-      id: storefront-version
+      id: platform-version
       run: |
         echo "STOREFRONT_TAG=$(cat ./storefront/image.json | jq -r '.Tag')" >> $GITHUB_ENV
         echo "STOREFRONT_REPO=$(cat ./storefront/image.json | jq -r '.Repository')" >> $GITHUB_ENV
@@ -39,7 +37,7 @@ jobs:
         username: ${{ env.DOCKER_LOGIN }}
         password: ${{ env.DOCKER_PASSWORD }}
 
-    - name: Publish storefront image to the Virto Cloud
+    - name: Publish platform image to the Virto Cloud
       run: |
         docker pull ${{ env.STOREFRONT_REPO }}:${{ env.STOREFRONT_TAG }}
         docker tag ${{ env.STOREFRONT_REPO }}:${{ env.STOREFRONT_TAG }} ${{ env.IMAGE_REPOSITORY }}:${{ env.STOREFRONT_TAG }}
@@ -47,6 +45,6 @@ jobs:
 
     - name: Update app
       run: |
-        vc-build CloudEnvSetParameter -EnvironmentName ${{ env.ARGO_APP_NAME }} -CloudToken ${{ secrets.VCST_PLATFORM_TOKEN }} -HelmParameters storefront.image.tag=$TAG
+        vc-build CloudEnvSetParameter -EnvironmentName ${{ env.ARGO_APP_NAME }} -CloudToken ${{ secrets.VCPTCORE_PLATFORM_TOKEN }} -HelmParameters storefront.image.tag=$TAG
       env:
         TAG: ${{ env.STOREFRONT_TAG }}

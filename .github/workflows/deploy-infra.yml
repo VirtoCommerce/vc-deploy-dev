@@ -6,11 +6,11 @@ on:
     paths:
       - 'infra/**'
     branches: 
-      - 'vcst-*'
+      - 'vcptcore-*'
 
 jobs:
   gitops:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
 
     steps:
       - uses: actions/checkout@v6
@@ -20,8 +20,8 @@ jobs:
 
       - name: Update app
         run: |
-          vc-build CloudEnvUpdate -CloudToken ${{ secrets.VCST_PLATFORM_TOKEN }} -ArgoConfigFile $ENV_FILE -CloudUrl https://portal.virtocommerce.cloud
+          vc-build CloudEnvUpdate -CloudToken ${{ secrets.VCPTCORE_PLATFORM_TOKEN }} -ArgoConfigFile $ENV_FILE -CloudUrl https://portal.virtocommerce.cloud
         env:
           ENV_FILE: './infra/environments.yml'
-          ARGO_SERVER: https://argo.virtocommerce.cloud
-          TOKEN: ${{ secrets.VCST_TOKEN }}
+          ARGO_SERVER: https://argocd.govirto.com
+          TOKEN: ${{ secrets.VCPTCORE_TOKEN }}

@@ -6,26 +6,23 @@ on:
     paths:
       - 'backend/**'
     branches: 
-      - 'vcst-*'
+      - 'vcptcore-*'
 
 jobs:
   gitops:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     env:
-      
-      DOCKER_LOGIN: vcst-token
-      DOCKER_PASSWORD: ${{ secrets.VCST_ACR_DOCKER_PASSWORD }}
+      DOCKER_LOGIN: vcptcore-token
+      DOCKER_PASSWORD: ${{ secrets.VCPTCORE_ACR_DOCKER_PASSWORD }}
       DOCKERFILE_PATH: ./backend
       CONTAINER_REGISTRY: virtopaasregistrymain.azurecr.io
-      IMAGE_REPOSITORY: virtopaasregistrymain.azurecr.io/vcst/platform
-      PLATFORM_IMAGE_NAME: vcst-platform
+      IMAGE_REPOSITORY: virtopaasregistrymain.azurecr.io/vcptcore/platform
+      PLATFORM_IMAGE_NAME: vcptcore-platform
       ARGO_APP_NAME: ${{ github.ref_name }}
-      PLATFORM_IMAGE: ''
-      PLATFORM_TAG: ''
 
     steps:
     - uses: actions/checkout@v6
-    
+
     - name: Install vc-build
       uses: VirtoCommerce/.github/actions/setup-vcbuild@stable
 
@@ -68,6 +65,6 @@ jobs:
 
     - name: Update app
       run: |
-        vc-build CloudEnvSetParameter -EnvironmentName ${{ env.ARGO_APP_NAME }} -CloudToken ${{ secrets.VCST_PLATFORM_TOKEN }} -HelmParameters platform.image.tag=$TAG
+        vc-build CloudEnvSetParameter -EnvironmentName ${{ env.ARGO_APP_NAME }} -CloudToken ${{ secrets.VCPTCORE_PLATFORM_TOKEN }} -HelmParameters platform.image.tag=$TAG
       env:
         TAG: ${{ steps.vars.outputs.paas_tag }}
