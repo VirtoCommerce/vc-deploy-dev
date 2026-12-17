@@ -340,10 +340,6 @@
           "Version": "3.1014.0"
         },
         {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1032.0"
-        },
-        {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1107.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Xapi",
           "Version": "3.1036.0"
+        },
+        {
+          "Id": "VirtoCommerce.ProfileExperienceApiModule",
+          "Version": "3.1033.0"
         }
       ]
     },
