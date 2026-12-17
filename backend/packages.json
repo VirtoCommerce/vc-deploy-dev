@@ -264,10 +264,6 @@
           "Version": "3.1013.0"
         },
         {
-          "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1026.0"
-        },
-        {
           "Id": "VirtoCommerce.XOrder",
           "Version": "3.1021.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "Version": "3.1033.0"
+        },
+        {
+          "Id": "VirtoCommerce.Notifications",
+          "Version": "3.1027.0"
         }
       ]
     },
