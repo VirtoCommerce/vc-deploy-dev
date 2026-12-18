@@ -374,10 +374,6 @@
           "BlobName": "VirtoCommerce.Marketing_3.1014.0-alpha.971.zip"
         },
         {
-          "Id": "VirtoCommerce.XCatalog",
-          "BlobName": "VirtoCommerce.XCatalog_3.1028.0-alpha.254.zip"
-        },
-        {
           "Id": "VirtoCommerce.Cart",
           "BlobName": "VirtoCommerce.Cart_3.1020.0-alpha.841.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1034.0-alpha.422.zip"
+        },
+        {
+          "Id": "VirtoCommerce.XCatalog",
+          "BlobName": "VirtoCommerce.XCatalog_3.1029.0-alpha.256.zip"
         }
       ]
     }
