@@ -71,6 +71,11 @@
       Payments__AuthorizeNet__ApiLogin: 8hPT4p99R
       ASPNETCORE_ENVIRONMENT: Development
       Crud__MaxResultWindow: 10000
+      VirtoCommerce__GraphQLComplexityValidation__Enable: true
+      VirtoCommerce__GraphQLComplexityValidation__MaxDepth: 15
+      VirtoCommerce__GraphQLComplexityValidation__MaxComplexity: 50000
+      VirtoCommerce__GraphQLComplexityValidation__ListImpactMultiplier: 5
+      VirtoCommerce__GraphQLComplexityValidation__IgnoreIntrospection: true
       DefaultMainMenuState__items__0__path: browse/marketing
       DefaultMainMenuState__items__0__isFavorite: true
       DefaultMainMenuState__items__0__order: 1
