@@ -84,10 +84,6 @@
           "Version": "3.1041.0"
         },
         {
-          "Id": "VirtoCommerce.XRecommend",
-          "Version": "3.1004.0"
-        },
-        {
           "Id": "VirtoCommerce.FileExperienceApi",
           "Version": "3.1010.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.XCatalog",
           "Version": "3.1029.0"
+        },
+        {
+          "Id": "VirtoCommerce.XRecommend",
+          "Version": "3.1005.0"
         }
       ]
     },
