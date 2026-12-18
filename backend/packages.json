@@ -366,10 +366,6 @@
           "BlobName": "VirtoCommerce.AzureBlobAssets_3.1011.0-alpha.208.zip"
         },
         {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1033.0-alpha.420.zip"
-        },
-        {
           "Id": "VirtoCommerce.Notifications",
           "BlobName": "VirtoCommerce.Notifications_3.1027.0-alpha.529.zip"
         },
@@ -396,6 +392,10 @@
         {
           "Id": "VirtoCommerce.Xapi",
           "BlobName": "VirtoCommerce.Xapi_3.1038.0-alpha.249.zip"
+        },
+        {
+          "Id": "VirtoCommerce.ProfileExperienceApiModule",
+          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1034.0-alpha.422.zip"
         }
       ]
     }
