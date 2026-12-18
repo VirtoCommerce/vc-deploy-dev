@@ -67,6 +67,8 @@
         TENANTS__VCPTCORE_AIDEMO__PLATFORM__URL: https://vcptcore-aidemo.govirto.com
         TENANTS__VCPTCORE_AIDEMO__PLATFORM__AUTH__CLIENT_ID: be54ae66-0ab1-4574-8f8f-d1b30845932c
         VIRTO_OZ_CHECKPOINTER__TYPE: postgres
+        # Temporary: tenants registering in prod Management before the VirtoOZ release; remove with TENANTS__*
+        VIRTO_OZ_CSP_FRAME_ANCESTORS: '["https://vcmp-dev.govirto.com","https://vcmp-qa.govirto.com"]'
         VIRTO_OZ_LLM__SUBAGENT__TIMEOUT: 300
         VIRTO_OZ_MCP__AUTH__BASE_URL: https://virtooz.govirto.com
         VIRTO_OZ_MCP__AUTH__STORAGE__AUTH__TYPE: entra_id
