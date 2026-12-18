@@ -17,10 +17,6 @@
           "BlobName": "VirtoCommerce.AI_3.1001.0.zip"
         },
         {
-          "Id": "VirtoCommerce.AIDocumentProcessing",
-          "BlobName": "VirtoCommerce.AIDocumentProcessing_3.901.0.zip"
-        },
-        {
           "Id": "VirtoCommerce.StateMachine",
           "BlobName": "VirtoCommerce.StateMachine_3.1003.0-alpha.145.zip"
         },
@@ -394,7 +390,7 @@
         },
         {
           "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1031.0"
+          "Version": "3.1038.0"
         },
         {
           "Id": "VirtoCommerce.XFrontend",
@@ -402,11 +398,11 @@
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1048.0"
+          "Version": "3.1052.0"
         },
         {
           "Id": "VirtoCommerce.XCatalog",
-          "Version": "3.1026.0"
+          "Version": "3.1029.0"
         },
         {
           "Id": "VirtoCommerce.CustomerReviews",
