@@ -38,6 +38,9 @@
         },
         {
           "BlobName": "VirtoCommerce.SqlQueries_3.1012.0-pr-40-4d9f.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Orders_3.1027.0-pr-516-6934.zip"
         }
       ]
     },
@@ -62,10 +65,6 @@
         {
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1058.0"
-        },
-        {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1026.0"
         },
         {
           "Id": "VirtoCommerce.GDPR",
