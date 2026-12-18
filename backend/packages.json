@@ -348,10 +348,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1033.0"
-        },
-        {
           "Id": "VirtoCommerce.Notifications",
           "Version": "3.1027.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.XRecommend",
           "Version": "3.1005.0"
+        },
+        {
+          "Id": "VirtoCommerce.ProfileExperienceApiModule",
+          "Version": "3.1034.0"
         }
       ]
     },
