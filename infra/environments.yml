@@ -48,6 +48,8 @@
       FileUpload__Scopes__1__AllowedExtensions__2: .jpg
       FileUpload__Scopes__1__AllowedExtensions__3: .png
       FileUpload__Scopes__1__AllowedExtensions__4: .webp
+      # MCP: origin advertised in the OAuth metadata and expected in token audiences (required outside Development)
+      MCP__PublicOrigin: https://vcst-ai.govirto.com
       # Send notifications via email or sms
       Notifications__DefaultSender: azure_25da07ed75daacae20578a7a7dc58541@azure.com
       Notifications__Gateway: SendGrid
@@ -66,9 +68,9 @@
       Search__ElasticSearch8__Server: https://elasticsearch-vc03.govirto.com
       # VirtoCommerce Search settings
       Search__Provider: ElasticSearch8
-      # VirtoOZ
-      VirtoCommerce__AI__ChatbotUrl: https://vcmp-dev-virto-oz.govirto.com
-      VirtoCommerce__AI__Title: Virto OZ
+      # VirtoOZ QA
+      VirtoCommerce__AI__VirtoOzUrl: https://virtooz-qa.govirto.com
+      VirtoCommerce__AI__VirtoOzManagementUrl: https://vcpt-virtoozqa.govirto.com
       # Prevent Hangfire duplication key error
       VirtoCommerce__Hangfire__SqlServerStorageOptions__TryAutoDetectSchemaDependentOptions: true
       VirtoCommerce__Hangfire__SqlServerStorageOptions__UseIgnoreDupKeyOption: true
