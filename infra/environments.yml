@@ -4,7 +4,7 @@
   gitops: true
   servicePlan: B1
   platform:
-    dbProvider: Azure Database for PostgreSQL
+    dbProvider: AzureSQL Database
     headers:
       Cross-Origin-Resource-Policy: cross-origin
       Cross-Origin-Opener-Policy: unsafe-none
