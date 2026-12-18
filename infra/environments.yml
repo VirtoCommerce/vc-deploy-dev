@@ -50,25 +50,7 @@
         LANGFUSE_BASE_URL: "https://us.cloud.langfuse.com"
         OTEL_EXPERIMENTAL_RESOURCE_DETECTORS: otel
         RESTARTED_AT: 2026-07-08T01:30
-        TENANTS__VCMP_DEMO__ID: "vcmp_demo"
-        TENANTS__VCMP_DEMO__NAME: "Marketplace Demo"
-        TENANTS__VCMP_DEMO__PLATFORM__URL: https://vcmp-demo.govirto.com
-        TENANTS__VCMP_DEMO__PLATFORM__AUTH__CLIENT_ID: a1524a47-09c0-432d-aa20-87a84a29d6ef
-        TENANTS__VCPTCORE_QA__ID: "vcptcore_qa"
-        TENANTS__VCPTCORE_QA__NAME: "Platform QA"
-        TENANTS__VCPTCORE_QA__PLATFORM__URL: https://vcptcore-qa.govirto.com
-        TENANTS__VCPTCORE_QA__PLATFORM__AUTH__CLIENT_ID: b75a178a-fe5d-48ce-bf06-cc679247ccb5
-        TENANTS__VCCOM_DEV__ID: "vccom-dev"
-        TENANTS__VCCOM_DEV__NAME: "VirtoCommerce.com Dev"
-        TENANTS__VCCOM_DEV__PLATFORM__URL: https://vccom-dev.govirto.com
-        TENANTS__VCCOM_DEV__PLATFORM__AUTH__CLIENT_ID: e66ab452-1250-4515-95f0-b971b146d534
-        TENANTS__VCPTCORE_AIDEMO__ID: "vcptcore_aidemo"
-        TENANTS__VCPTCORE_AIDEMO__NAME: "Platform AI Demo"
-        TENANTS__VCPTCORE_AIDEMO__PLATFORM__URL: https://vcptcore-aidemo.govirto.com
-        TENANTS__VCPTCORE_AIDEMO__PLATFORM__AUTH__CLIENT_ID: be54ae66-0ab1-4574-8f8f-d1b30845932c
         VIRTO_OZ_CHECKPOINTER__TYPE: postgres
-        # Temporary: tenants registering in prod Management before the VirtoOZ release; remove with TENANTS__*
-        VIRTO_OZ_CSP_FRAME_ANCESTORS: '["https://vcmp-dev.govirto.com","https://vcmp-qa.govirto.com"]'
         VIRTO_OZ_LLM__SUBAGENT__TIMEOUT: 300
         VIRTO_OZ_MCP__AUTH__BASE_URL: https://virtooz.govirto.com
         VIRTO_OZ_MCP__AUTH__STORAGE__AUTH__TYPE: entra_id
@@ -83,10 +65,6 @@
         OPENAI_API_KEY: vcpt-virtooz-vcmp-demo-openai-api-key
         APPLICATIONINSIGHTS_CONNECTION_STRING: vcpt-virtooz-appinsights-connection-string
         LANGFUSE_SECRET_KEY: vcpt-virtooz-langfuse-secret-key
-        TENANTS__VCMP_DEMO__PLATFORM__AUTH__CLIENT_SECRET: vcpt-virtooz-vcmp-demo-client-secret        
-        TENANTS__VCPTCORE_QA__PLATFORM__AUTH__CLIENT_SECRET: vcpt-virtooz-vcptcore-qa-client-secret
-        TENANTS__VCCOM_DEV__PLATFORM__AUTH__CLIENT_SECRET: vcpt-virtooz-vccom-dev-client-secret
-        TENANTS__VCPTCORE_AIDEMO__PLATFORM__AUTH__CLIENT_SECRET: vcpt-virtooz-vcptcore-aidemo-client-secret
         VIRTO_OZ_CHECKPOINTER__CONNECTION_STRING: vcpt-virtooz-checkpointer-connection-string
         VIRTO_OZ_MCP__AUTH__SIGNING_KEY: vcpt-virtooz-mcp-auth-signing-key
         #VIRTO_OZ_MCP__AUTH__STORAGE__AUTH__PASSWORD: vcpt-virtooz-mcp-auth-storage-auth-password
