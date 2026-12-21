@@ -162,10 +162,6 @@
           "BlobName": "VirtoCommerce.WebHooks_3.1009.0-pr-94-808f.zip"
         },
         {
-          "Id": "VirtoCommerce.SqlQueries",
-          "BlobName": "VirtoCommerce.SqlQueries_3.1012.0-pr-41-15e9.zip"
-        },
-        {
           "Id": "VirtoCommerce.BackInStock",
           "BlobName": "VirtoCommerce.BackInStock_3.1007.0-alpha.87.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.XOrder",
           "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.165.zip"
+        },
+        {
+          "Id": "VirtoCommerce.SqlQueries",
+          "BlobName": "VirtoCommerce.SqlQueries_3.1012.0-alpha.82.zip"
         }
       ]
     }
