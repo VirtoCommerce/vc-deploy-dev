@@ -348,10 +348,6 @@
           "Version": "3.1020.0"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1027.0"
-        },
-        {
           "Id": "VirtoCommerce.Xapi",
           "Version": "3.1038.0"
         },
@@ -381,6 +377,10 @@
         },
         {
           "Id": "VirtoCommerce.Notifications",
+          "Version": "3.1028.0"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
           "Version": "3.1028.0"
         }
       ]
