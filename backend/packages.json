@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1117.0",
+  "PlatformVersion": "3.1118.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1117.0",
+  "PlatformImageTag": "3.1118.0-pr-3217-58e6-vcst-7333-platform-58e67eb8",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -19,6 +19,30 @@
         },
         {
           "BlobName": "VirtoCommerce.AdminShell_3.1109.0-pr-31-5f8f.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Customer_3.1040.0-pr-333-1a72.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Notifications_3.1028.0-pr-216-23f3.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1035.0-pr-173-84e5.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.SqlQueries_3.1012.0-pr-41-15e9.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Content_3.1011.0-pr-235-a94b.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.AvalaraTax_3.1009.0-pr-89-23b5.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Export_3.1011.0-pr-126-8137.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Orders_3.1028.0-pr-520-556d.zip"
         }
       ]
     },
@@ -39,10 +63,6 @@
         {
           "Id": "VirtoCommerce.MFA",
           "Version": "3.1012.0"
-        },
-        {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1027.0"
         },
         {
           "Id": "VirtoCommerce.StateMachine",
@@ -77,10 +97,6 @@
           "Version": "3.1016.0"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1039.0"
-        },
-        {
           "Id": "VirtoCommerce.Datatrans",
           "Version": "3.1003.0"
         },
@@ -89,20 +105,12 @@
           "Version": "3.1007.0"
         },
         {
-          "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1027.0"
-        },
-        {
           "Id": "VirtoCommerce.OTP",
           "Version": "3.1004.0"
         },
         {
           "Id": "VirtoCommerce.Payment",
           "Version": "3.1017.0"
-        },
-        {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1034.0"
         },
         {
           "Id": "VirtoCommerce.Quote",
@@ -165,10 +173,6 @@
           "Version": "3.1002.0"
         },
         {
-          "Id": "VirtoCommerce.AvalaraTax",
-          "Version": "3.1008.0"
-        },
-        {
           "Id": "VirtoCommerce.AzureSearch",
           "Version": "3.1009.0"
         },
@@ -197,10 +201,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.Content",
-          "Version": "3.1010.0"
-        },
-        {
           "Id": "VirtoCommerce.Contracts",
           "Version": "3.1011.0"
         },
@@ -219,10 +219,6 @@
         {
           "Id": "VirtoCommerce.EnvironmentsCompare",
           "Version": "3.1005.0"
-        },
-        {
-          "Id": "VirtoCommerce.Export",
-          "Version": "3.1010.0"
         },
         {
           "Id": "VirtoCommerce.GDPR",
@@ -287,10 +283,6 @@
         {
           "Id": "VirtoCommerce.Sitemaps",
           "Version": "3.1009.0"
-        },
-        {
-          "Id": "VirtoCommerce.SqlQueries",
-          "Version": "3.1011.0"
         },
         {
           "Id": "VirtoCommerce.Tax",
