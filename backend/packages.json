@@ -328,10 +328,6 @@
           "Version": "3.1059.0"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1039.0"
-        },
-        {
           "Id": "VirtoCommerce.WebHooks",
           "Version": "3.1009.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Orders",
           "Version": "3.1028.0"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "Version": "3.1040.0"
         }
       ]
     },
