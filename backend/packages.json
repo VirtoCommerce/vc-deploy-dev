@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1118.0",
+  "PlatformVersion": "3.1119.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1118.0-pr-3217-58e6-vcst-7333-platform-58e67eb8",
+  "PlatformImageTag": "3.1119.0-pr-3217-e141-vcst-7333-platform-e14198ae",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -38,7 +38,7 @@
           "BlobName": "VirtoCommerce.SqlQueries_3.1012.0-pr-41-15e9.zip"
         },
         {
-          "BlobName": "VirtoCommerce.Content_3.1011.0-pr-235-a94b.zip"
+          "BlobName": "VirtoCommerce.Content_3.1011.0-pr-235-8313.zip"
         },
         {
           "BlobName": "VirtoCommerce.AvalaraTax_3.1009.0-pr-89-23b5.zip"
@@ -164,6 +164,10 @@
         {
           "Id": "VirtoCommerce.Search",
           "Version": "3.1017.0"
+        },
+        {
+          "Id": "VirtoCommerce.SiteBuilder",
+          "Version": "3.1005.0"
         },
         {
           "Id": "VirtoCommerce.XFrontend",
