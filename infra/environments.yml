@@ -172,6 +172,12 @@
       ASPNETCORE_ENVIRONMENT: Production
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
       VirtoCommerce__GraphQLPlayground__Enable: true
+      # VCST-7333: GraphQL complexity validation with the documented values (vc-docs#148)
+      VirtoCommerce__GraphQLComplexityValidation__Enable: true
+      VirtoCommerce__GraphQLComplexityValidation__MaxDepth: 15
+      VirtoCommerce__GraphQLComplexityValidation__MaxComplexity: 1000000
+      VirtoCommerce__GraphQLComplexityValidation__ListImpactMultiplier: 5
+      VirtoCommerce__GraphQLComplexityValidation__IgnoreIntrospection: true
       VirtoCommerce__Swagger__Enable: true
       VirtoCommerce__Stores__DefaultStore: B2B-store
       PushNotifications__ForceWebSockets: true
