@@ -53,7 +53,8 @@
         VIRTO_OZ_CHECKPOINTER__TYPE: postgres
         VIRTO_OZ_LLM__SUBAGENT__TIMEOUT: 300
         VIRTO_OZ_MCP__AUTH__BASE_URL: https://virtooz.govirto.com
-        VIRTO_OZ_MCP__AUTH__STORAGE__AUTH__TYPE: entra_id
+        # Temporary: back to entra_id once the pod has a managed/workload identity with a Redis access policy
+        VIRTO_OZ_MCP__AUTH__STORAGE__AUTH__TYPE: password
         VIRTO_OZ_MCP__AUTH__STORAGE__HOST: virtooz.eastus.redis.azure.net
         VIRTO_OZ_MCP__AUTH__STORAGE__PORT: 10000
         VIRTO_OZ_MCP__AUTH__STORAGE__TYPE: redis
@@ -67,7 +68,7 @@
         LANGFUSE_SECRET_KEY: vcpt-virtooz-langfuse-secret-key
         VIRTO_OZ_CHECKPOINTER__CONNECTION_STRING: vcpt-virtooz-checkpointer-connection-string
         VIRTO_OZ_MCP__AUTH__SIGNING_KEY: vcpt-virtooz-mcp-auth-signing-key
-        #VIRTO_OZ_MCP__AUTH__STORAGE__AUTH__PASSWORD: vcpt-virtooz-mcp-auth-storage-auth-password
+        VIRTO_OZ_MCP__AUTH__STORAGE__AUTH__PASSWORD: vcpt-virtooz-mcp-auth-storage-auth-password
         VIRTO_OZ_MCP__AUTH__STORAGE__ENCRYPTION_KEY: vcpt-virtooz-mcp-auth-storage-encryption-key
         VIRTO_OZ_TENANT_SOURCE__CLIENT_SECRET: vcpt-virtooz-tenant-source-client-secret
         VIRTO_OZ_TENANT_SOURCE__WEBHOOK_SECRET: vcpt-virtooz-tenant-source-webhook-secret
