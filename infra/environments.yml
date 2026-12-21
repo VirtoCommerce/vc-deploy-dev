@@ -34,6 +34,10 @@
       UCP__HandoffUrlTemplate: "https://front-vcptcore-heishopmx.govirto.com/checkout?ucp_session={token}"
       # The MCP endpoint as an OAuth-protected resource, so the agent's OAuth client can be scoped to it (RFC 8707).
       Authorization__Resources__0: https://front-vcptcore-heishopmx.govirto.com/ucp/mcp
+      # --- Back-office MCP /admin/mcp (added 2026-12-21): Resources lets the platform issue a token for the endpoint,
+      # PublicOrigin lets the endpoint accept it (refused without it outside Development). Login host = __0__Host below.
+      Authorization__Resources__1: https://vcptcore-heishopmx.govirto.com/admin/mcp
+      MCP__PublicOrigin: https://vcptcore-heishopmx.govirto.com
       Authorization__OAuthLoginPath: /oauth/authorize
       Authorization__OAuthLoginPaths__0__Host: vcptcore-heishopmx.govirto.com
       MCP__Scopes__ucp__AllowSelfRegisteredClients: true
