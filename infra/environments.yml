@@ -5,7 +5,7 @@
   platform:
     dbProvider: AzureSQL Database
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
-    imageTag: 3.1116.0-9a8fb73
+    imageTag: 3.1116.0-86ad9a1
     sqlReplica: false
     redis:
       service: redis-uat-vc03-redis-cluster.redis-cluster:6379
@@ -52,7 +52,7 @@
     config:
       APPINSIGHTS_INSTRUMENTATIONKEY: adc98546-3f8a-4462-a0b2-7c822b5565ba
     themes:
-      FE: https://github.com/VirtoCommerce/vc-frontend-next/releases/download/3.5.0/vc-frontend-next-3.5.0.zip
+      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.5.0-heishopmx-3-5-0-g84dc58c.zip
   customApps:
     app1:
       enabled: false
