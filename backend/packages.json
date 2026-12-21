@@ -328,10 +328,6 @@
           "Version": "3.1059.0"
         },
         {
-          "Id": "VirtoCommerce.Export",
-          "Version": "3.1010.0"
-        },
-        {
           "Id": "VirtoCommerce.Customer",
           "Version": "3.1039.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.SqlQueries",
           "Version": "3.1012.0"
+        },
+        {
+          "Id": "VirtoCommerce.Export",
+          "Version": "3.1011.0"
         }
       ]
     },
