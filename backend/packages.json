@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1116.0",
+  "PlatformVersion": "3.1117.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1116.0-pr-3205-ca8d-vcst-7307-reset-link-ca8dad23",
+  "PlatformImageTag": "3.1117.0-pr-3212-3f9d-vcst-expired-lockout-detection-3f9d9ff9",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
