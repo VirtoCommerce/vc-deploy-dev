@@ -270,10 +270,6 @@
           "BlobName": "VirtoCommerce.UCP_3.1013.0-alpha.46.zip"
         },
         {
-          "Id": "VirtoCommerce.XOrder",
-          "BlobName": "VirtoCommerce.XOrder_3.1021.0-alpha.163.zip"
-        },
-        {
           "Id": "VirtoCommerce.NativePaymentMethods",
           "BlobName": "VirtoCommerce.NativePaymentMethods_3.1007.0-alpha.150.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.SecurityPosture",
           "BlobName": "VirtoCommerce.SecurityPosture_3.1000.0-pr-1-d0b2.zip"
+        },
+        {
+          "Id": "VirtoCommerce.XOrder",
+          "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.165.zip"
         }
       ]
     }
