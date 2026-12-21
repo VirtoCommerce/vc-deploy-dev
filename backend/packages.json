@@ -342,10 +342,6 @@
           "BlobName": "VirtoCommerce.Catalog_3.1059.0-alpha.2608.zip"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "BlobName": "VirtoCommerce.Customer_3.1039.0-pr-333-2dbc.zip"
-        },
-        {
           "Id": "VirtoCommerce.AzureBlobAssets",
           "BlobName": "VirtoCommerce.AzureBlobAssets_3.1011.0-alpha.208.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Notifications",
           "BlobName": "VirtoCommerce.Notifications_3.1028.0-alpha.531.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "BlobName": "VirtoCommerce.Customer_3.1040.0-alpha.1052.zip"
         }
       ]
     }
