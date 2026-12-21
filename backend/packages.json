@@ -382,10 +382,6 @@
           "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.165.zip"
         },
         {
-          "Id": "VirtoCommerce.SqlQueries",
-          "BlobName": "VirtoCommerce.SqlQueries_3.1012.0-alpha.82.zip"
-        },
-        {
           "Id": "VirtoCommerce.Orders",
           "BlobName": "VirtoCommerce.Orders_3.1028.0-alpha.1483.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Customer",
           "BlobName": "VirtoCommerce.Customer_3.1040.0-alpha.1052.zip"
+        },
+        {
+          "Id": "VirtoCommerce.SqlQueries",
+          "BlobName": "VirtoCommerce.SqlQueries_3.1013.0-alpha.84.zip"
         }
       ]
     }
