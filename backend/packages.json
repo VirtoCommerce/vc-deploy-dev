@@ -21,6 +21,10 @@
           "BlobName": "VirtoCommerce.StateMachine_3.1003.0-alpha.145.zip"
         },
         {
+          "Id": "VirtoCommerce.Loyalty",
+          "BlobName": "VirtoCommerce.Loyalty_3.1015.0-pr-25-ccf6.zip"
+        },
+        {
           "Id": "VirtoCommerce.ModuleFederation",
           "BlobName": "VirtoCommerce.ModuleFederation_3.1000.0.zip"
         },
@@ -115,10 +119,6 @@
         {
           "Id": "VirtoCommerce.Cart",
           "Version": "3.1020.0"
-        },
-        {
-          "Id": "VirtoCommerce.Loyalty",
-          "Version": "3.1014.0"
         },
         {
           "Id": "VirtoCommerce.ElasticSearch",
