@@ -18,6 +18,11 @@
           "Version": "3.1002.0"
         },
         {
+          "Id": "VirtoCommerce.AuditLog",
+          "BlobName": "VirtoCommerce.AuditLog_3.1009.0.zip",
+          "Version": "3.1009.0"
+        },
+        {
           "BlobName": "VirtoCommerce.AdminShell_3.1109.0-pr-31-5f8f.zip"
         },
         {
@@ -139,10 +144,6 @@
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "Version": "3.1106.0"
-        },
-        {
-          "Id": "VirtoCommerce.AuditLog",
-          "Version": "3.1009.0"
         },
         {
           "Id": "VirtoCommerce.Passkeys",
