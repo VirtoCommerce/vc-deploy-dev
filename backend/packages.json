@@ -17,6 +17,10 @@
         {
           "Id": "VirtoCommerce.XOrder",
           "BlobName": "VirtoCommerce.XOrder_3.1022.0-pr-63-525d.zip"
+        },
+        {
+          "Id": "VirtoCommerce.SiteBuilder",
+          "BlobName": "VirtoCommerce.SiteBuilder_3.1006.0-pr-36-8556.zip"
         }
       ]
     },
@@ -373,10 +377,6 @@
         {
           "Id": "VirtoCommerce.CatalogCsvImportModule",
           "Version": "3.1011.0"
-        },
-        {
-          "Id": "VirtoCommerce.SiteBuilder",
-          "Version": "3.1004.0"
         }
       ]
     }
