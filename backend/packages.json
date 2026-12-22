@@ -80,10 +80,6 @@
           "Version": "3.1003.0"
         },
         {
-          "Id": "VirtoCommerce.PageBuilderModule",
-          "Version": "3.1041.0"
-        },
-        {
           "Id": "VirtoCommerce.FileExperienceApi",
           "Version": "3.1010.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Customer",
           "Version": "3.1041.0"
+        },
+        {
+          "Id": "VirtoCommerce.PageBuilderModule",
+          "Version": "3.1042.0"
         }
       ]
     },
