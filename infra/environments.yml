@@ -210,6 +210,8 @@
           route: platform
         - path: /api/files
           route: platform
+        - path: /api/site-builder/theme/css
+          route: platform
         - path: /externalsignin
           route: platform
         - path: /signin-oidc
