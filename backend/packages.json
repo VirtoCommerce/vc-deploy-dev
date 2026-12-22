@@ -350,10 +350,6 @@
           "BlobName": "VirtoCommerce.SecurityPosture_3.1000.0-pr-1-d0b2.zip"
         },
         {
-          "Id": "VirtoCommerce.XOrder",
-          "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.165.zip"
-        },
-        {
           "Id": "VirtoCommerce.Export",
           "BlobName": "VirtoCommerce.Export_3.1011.0-alpha.318.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Orders",
           "BlobName": "VirtoCommerce.Orders_3.1029.0-alpha.1486.zip"
+        },
+        {
+          "Id": "VirtoCommerce.XOrder",
+          "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.166.zip"
         }
       ]
     }
