@@ -102,10 +102,6 @@
           "BlobName": "VirtoCommerce.SystemOperations_3.1003.0-alpha.31.zip"
         },
         {
-          "Id": "VirtoCommerce.PageBuilderModule",
-          "BlobName": "VirtoCommerce.PageBuilderModule_3.1041.0-alpha.898.zip"
-        },
-        {
           "Id": "VirtoCommerce.XCMS",
           "BlobName": "VirtoCommerce.XCMS_3.1010.0-alpha.100.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Assets",
           "BlobName": "VirtoCommerce.Assets_3.1015.0-alpha.235.zip"
+        },
+        {
+          "Id": "VirtoCommerce.PageBuilderModule",
+          "BlobName": "VirtoCommerce.PageBuilderModule_3.1042.0-alpha.907.zip"
         }
       ]
     }
