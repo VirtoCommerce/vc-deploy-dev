@@ -11,13 +11,13 @@
       "ServiceUri": "https://vc3prerelease.blob.core.windows.net",
       "Modules": [
         {
-          "BlobName": "VirtoCommerce.XCart_3.1052.0-pr-162-792c.zip"
+          "BlobName": "VirtoCommerce.XCart_3.1055.0-pr-164-57e3.zip"
         },
         {
-          "BlobName": "VirtoCommerce.XOrder_3.1022.0-pr-65-4e28.zip"
+          "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.209-vcst-7362-purchased-products-status-facet.zip"
         },
         {
-          "BlobName": "VirtoCommerce.Orders_3.1028.0-pr-522-6489.zip"
+          "BlobName": "VirtoCommerce.Orders_3.1029.0-pr-522-de7a.zip"
         }
       ]
     },
@@ -309,7 +309,7 @@
         },
         {
           "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1037.0"
+          "Version": "3.1038.0"
         },
         {
           "Id": "VirtoCommerce.Assets",
