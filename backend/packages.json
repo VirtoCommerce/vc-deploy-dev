@@ -258,10 +258,6 @@
           "BlobName": "VirtoCommerce.NativePaymentMethods_3.1007.0-alpha.150.zip"
         },
         {
-          "Id": "VirtoCommerce.Assets",
-          "BlobName": "VirtoCommerce.Assets_3.1014.0-alpha.233.zip"
-        },
-        {
           "Id": "VirtoCommerce.Return",
           "BlobName": "VirtoCommerce.Return_3.1010.0-alpha.185.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Customer",
           "BlobName": "VirtoCommerce.Customer_3.1041.0-alpha.1054.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Assets",
+          "BlobName": "VirtoCommerce.Assets_3.1015.0-alpha.235.zip"
         }
       ]
     }
