@@ -354,10 +354,6 @@
           "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.165.zip"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "BlobName": "VirtoCommerce.Orders_3.1028.0-alpha.1483.zip"
-        },
-        {
           "Id": "VirtoCommerce.Export",
           "BlobName": "VirtoCommerce.Export_3.1011.0-alpha.318.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.XCart",
           "BlobName": "VirtoCommerce.XCart_3.1055.0-alpha.332.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "BlobName": "VirtoCommerce.Orders_3.1029.0-alpha.1485.zip"
         }
       ]
     }
