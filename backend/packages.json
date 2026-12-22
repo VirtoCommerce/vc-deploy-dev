@@ -29,9 +29,6 @@
         },
         {
           "BlobName": "VirtoCommerce.AdminShell_3.1109.0-pr-33-3d61.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.Passkeys_3.1004.0-pr-8-b31a.zip"
         }
       ]
     },
@@ -112,6 +109,10 @@
         {
           "Id": "VirtoCommerce.XFrontend",
           "Version": "3.1011.0"
+        },
+        {
+          "Id": "VirtoCommerce.Passkeys",
+          "Version": "3.1004.0"
         },
         {
           "Id": "VirtoCommerce.OTP",
