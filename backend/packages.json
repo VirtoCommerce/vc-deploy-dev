@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1117.0",
+  "PlatformVersion": "3.1119.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1117.0-pr-3212-3f9d-vcst-expired-lockout-detection-3f9d9ff9",
+  "PlatformImageTag": "3.1119.0-pr-3213-8452-vcst-7360-845283a1",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -41,6 +41,15 @@
         },
         {
           "BlobName": "VirtoCommerce.Orders_3.1027.0-pr-516-6934.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Store_3.1021.0-pr-208-065f.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.AdminAngularJs_3.1107.0-pr-17-896c.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.AdminShell_3.1109.0-pr-33-3d61.zip"
         }
       ]
     },
@@ -53,14 +62,6 @@
         {
           "Id": "VirtoCommerce.MFA",
           "Version": "3.1012.0"
-        },
-        {
-          "Id": "VirtoCommerce.AdminAngularJs",
-          "Version": "3.1106.0"
-        },
-        {
-          "Id": "VirtoCommerce.AdminShell",
-          "Version": "3.1107.0"
         },
         {
           "Id": "VirtoCommerce.Catalog",
@@ -293,10 +294,6 @@
         {
           "Id": "VirtoCommerce.Shipping",
           "Version": "3.1013.0"
-        },
-        {
-          "Id": "VirtoCommerce.Store",
-          "Version": "3.1020.0"
         },
         {
           "Id": "VirtoCommerce.Tax",
