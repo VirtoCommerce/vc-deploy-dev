@@ -186,10 +186,6 @@
           "BlobName": "VirtoCommerce.GDPR_3.1007.0-alpha.199.zip"
         },
         {
-          "Id": "VirtoCommerce.Sitemaps",
-          "BlobName": "VirtoCommerce.Sitemaps_3.1009.0-alpha.450.zip"
-        },
-        {
           "Id": "VirtoCommerce.Passkeys",
           "BlobName": "VirtoCommerce.Passkeys_3.1003.0-alpha.18.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1035.0-alpha.425.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Sitemaps",
+          "BlobName": "VirtoCommerce.Sitemaps_3.1010.0-alpha.452.zip"
         }
       ]
     }
