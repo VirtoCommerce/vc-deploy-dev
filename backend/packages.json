@@ -174,10 +174,6 @@
           "BlobName": "VirtoCommerce.GDPR_3.1007.0-alpha.199.zip"
         },
         {
-          "Id": "VirtoCommerce.DynamicAssociationsModule",
-          "BlobName": "VirtoCommerce.DynamicAssociationsModule_3.1006.0-alpha.232.zip"
-        },
-        {
           "Id": "VirtoCommerce.ProductSnapshot",
           "BlobName": "VirtoCommerce.ProductSnapshot_3.1008.0-alpha.46.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.BulkActionsModule",
           "BlobName": "VirtoCommerce.BulkActionsModule_3.1008.0-alpha.283.zip"
+        },
+        {
+          "Id": "VirtoCommerce.DynamicAssociationsModule",
+          "BlobName": "VirtoCommerce.DynamicAssociationsModule_3.1007.0-alpha.234.zip"
         }
       ]
     }
