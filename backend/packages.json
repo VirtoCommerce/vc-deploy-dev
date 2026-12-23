@@ -9,7 +9,17 @@
       "Name": "AzureBlob",
       "Container": "packages",
       "ServiceUri": "https://vc3prerelease.blob.core.windows.net",
-      "Modules": []
+      "Modules": [
+        {
+          "BlobName": "VirtoCommerce.XOrder_3.1022.0-pr-63-1a1f.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Orders_3.1028.0-pr-521-6ba6.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.XCart_3.1055.0-pr-164-57e3.zip"
+        }
+      ]
     },
     {
       "Name": "GithubReleases",
@@ -298,16 +308,8 @@
           "Version": "3.1027.0"
         },
         {
-          "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1021.0"
-        },
-        {
           "Id": "VirtoCommerce.NativePaymentMethods",
           "Version": "3.1007.0"
-        },
-        {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1054.0"
         },
         {
           "Id": "VirtoCommerce.Xapi",
@@ -340,10 +342,6 @@
         {
           "Id": "VirtoCommerce.OTP",
           "Version": "3.1004.0"
-        },
-        {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1027.0"
         },
         {
           "Id": "VirtoCommerce.Skyflow",
