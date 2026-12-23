@@ -112,11 +112,12 @@
       
       #notifications_settings
       
-      Notifications__Gateway: SendGrid
-      #Notifications__Gateway: Smtp
+      #Notifications__Gateway: SendGrid
+      # SMTP to an Ethereal test inbox: every e-mail is captured there and none reaches a real recipient
+      Notifications__Gateway: Smtp
       Notifications__Smtp__ForceSslTls: false
-      Notifications__Smtp__SmtpServer: smtp.sendgrid.net
-      Notifications__Smtp__Login: apikey
+      Notifications__Smtp__SmtpServer: smtp.ethereal.email
+      Notifications__Smtp__Login: delta.schultz53@ethereal.email
       Notifications__Smtp__Port: 587
       Notifications__SmsDefaultSender: +17012510519
       Notifications__DefaultReplyTo: kutasina.elena@gmail.com
@@ -397,7 +398,8 @@
       Payments__CyberSource__MerchantKeyId: cybersource-merchantkeyid
       Payments__CyberSource__MerchantSecretKey: cybersource-merchantsecretkey
       Notifications__SendGrid__ApiKey: sendkey
-      Notifications__Smtp__Password: smtppassword-sendgrid
+      #Notifications__Smtp__Password: smtppassword-sendgrid
+      Notifications__Smtp__Password: smtppassword-ethereal
       Search__ElasticAppSearch__PrivateApiKey: elasticappsearch
       Serilog__WriteTo__1__Args__connectionString: connectionstringaiqa
       APPLICATIONINSIGHTS_CONNECTION_STRING: appinsights-connectionstring-vcptcore-qa
