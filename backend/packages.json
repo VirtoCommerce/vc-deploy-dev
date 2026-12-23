@@ -150,10 +150,6 @@
           "BlobName": "VirtoCommerce.Punchout_3.1002.0-pr-15-072c.zip"
         },
         {
-          "Id": "VirtoCommerce.WebHooks",
-          "BlobName": "VirtoCommerce.WebHooks_3.1009.0-pr-94-808f.zip"
-        },
-        {
           "Id": "VirtoCommerce.BackInStock",
           "BlobName": "VirtoCommerce.BackInStock_3.1007.0-alpha.87.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.CatalogCsvImportModule",
           "BlobName": "VirtoCommerce.CatalogCsvImportModule_3.1012.0-alpha.423.zip"
+        },
+        {
+          "Id": "VirtoCommerce.WebHooks",
+          "BlobName": "VirtoCommerce.WebHooks_3.1010.0-alpha.385.zip"
         }
       ]
     }
