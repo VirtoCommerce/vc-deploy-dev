@@ -216,10 +216,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.CustomerExportImport",
-          "Version": "3.1006.0"
-        },
-        {
           "Id": "VirtoCommerce.OrderManagement",
           "Version": "3.1007.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1110.0"
+        },
+        {
+          "Id": "VirtoCommerce.CustomerExportImport",
+          "Version": "3.1007.0"
         }
       ]
     },
