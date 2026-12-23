@@ -174,10 +174,6 @@
           "BlobName": "VirtoCommerce.Contracts_3.1011.0-alpha.201.zip"
         },
         {
-          "Id": "VirtoCommerce.PriceExportImport",
-          "BlobName": "VirtoCommerce.PriceExportImport_3.1005.0-alpha.214.zip"
-        },
-        {
           "Id": "VirtoCommerce.Search",
           "BlobName": "VirtoCommerce.Search_3.1017.0-alpha.885.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.WhiteLabeling",
           "BlobName": "VirtoCommerce.WhiteLabeling_3.1010.0-alpha.118.zip"
+        },
+        {
+          "Id": "VirtoCommerce.PriceExportImport",
+          "BlobName": "VirtoCommerce.PriceExportImport_3.1006.0-alpha.216.zip"
         }
       ]
     }
