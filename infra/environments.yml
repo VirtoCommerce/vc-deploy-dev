@@ -47,8 +47,6 @@
         OTEL_EXPERIMENTAL_RESOURCE_DETECTORS: otel
         RESTARTED_AT: 2026-07-10T14:03
         VIRTO_OZ_CHECKPOINTER__TYPE: postgres
-        # Temporary (RND-228 QA): a default model that doesn't exist must keep the new pod not ready
-        VIRTO_OZ_LLM__PREVIEW__MODEL: claude-does-not-exist
         VIRTO_OZ_LLM__SUBAGENT__TIMEOUT: 300
         VIRTO_OZ_MCP__AUTH__BASE_URL: https://virtooz-qa.govirto.com
         # Temporary: password until VCI-1632 gives this app an Entra ID login to Redis
