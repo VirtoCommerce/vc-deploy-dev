@@ -242,10 +242,6 @@
           "BlobName": "VirtoCommerce.Quote_3.1012.0-alpha.551.zip"
         },
         {
-          "Id": "VirtoCommerce.Core",
-          "BlobName": "VirtoCommerce.Core_3.1016.0-alpha.1744.zip"
-        },
-        {
           "Id": "VirtoCommerce.OTP",
           "BlobName": "VirtoCommerce.OTP_3.1004.0-alpha.23.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.ImageTools",
           "BlobName": "VirtoCommerce.ImageTools_3.1013.0-alpha.444.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Core",
+          "BlobName": "VirtoCommerce.Core_3.1017.0-alpha.1746.zip"
         }
       ]
     }
