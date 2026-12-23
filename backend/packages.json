@@ -298,16 +298,8 @@
           "Version": "3.1027.0"
         },
         {
-          "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1021.0"
-        },
-        {
           "Id": "VirtoCommerce.NativePaymentMethods",
           "Version": "3.1007.0"
-        },
-        {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1054.0"
         },
         {
           "Id": "VirtoCommerce.Xapi",
@@ -340,10 +332,6 @@
         {
           "Id": "VirtoCommerce.OTP",
           "Version": "3.1004.0"
-        },
-        {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1027.0"
         },
         {
           "Id": "VirtoCommerce.Skyflow",
@@ -392,6 +380,18 @@
         {
           "Id": "VirtoCommerce.Pricing",
           "Version": "3.1014.0"
+        },
+        {
+          "Id": "VirtoCommerce.XOrder",
+          "Version": "3.1022.0"
+        },
+        {
+          "Id": "VirtoCommerce.XCart",
+          "Version": "3.1055.0"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "Version": "3.1029.0"
         }
       ]
     }
