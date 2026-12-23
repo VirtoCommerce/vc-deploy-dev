@@ -166,10 +166,6 @@
           "BlobName": "VirtoCommerce.Contracts_3.1011.0-alpha.201.zip"
         },
         {
-          "Id": "VirtoCommerce.Search",
-          "BlobName": "VirtoCommerce.Search_3.1017.0-alpha.885.zip"
-        },
-        {
           "Id": "VirtoCommerce.UCP",
           "BlobName": "VirtoCommerce.UCP_3.1013.0-alpha.46.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.BackupRestore",
           "BlobName": "VirtoCommerce.BackupRestore_3.1011.0-alpha.42.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Search",
+          "BlobName": "VirtoCommerce.Search_3.1018.0-alpha.887.zip"
         }
       ]
     }
