@@ -43,7 +43,8 @@
       servicePlan: B1
       type: standalone
       hostname: virtooz.govirto.com
-      probePath: /
+      # Not ready until the dependency checks pass once (RND-228): a broken dependency fails the rollout
+      probePath: /health/ready
       ingressPath: /
       config:
         LANGFUSE_PUBLIC_KEY: "pk-lf-0e66d160-0871-4cf6-91b8-db0fbf3b03b3"
