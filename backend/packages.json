@@ -130,10 +130,6 @@
           "BlobName": "VirtoCommerce.ApplicationInsights_3.1008.0-alpha.90.zip"
         },
         {
-          "Id": "VirtoCommerce.TaskManagement",
-          "BlobName": "VirtoCommerce.TaskManagement_3.1010.0-alpha.230.zip"
-        },
-        {
           "Id": "VirtoCommerce.EventBus",
           "BlobName": "VirtoCommerce.EventBus_3.1012.0-alpha.221.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.MCP",
           "BlobName": "VirtoCommerce.MCP_3.1007.0-alpha.26.zip"
+        },
+        {
+          "Id": "VirtoCommerce.TaskManagement",
+          "BlobName": "VirtoCommerce.TaskManagement_3.1011.0-alpha.235.zip"
         }
       ]
     }
