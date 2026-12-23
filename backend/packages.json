@@ -310,10 +310,6 @@
           "BlobName": "VirtoCommerce.AzureBlobAssets_3.1011.0-alpha.208.zip"
         },
         {
-          "Id": "VirtoCommerce.Marketing",
-          "BlobName": "VirtoCommerce.Marketing_3.1014.0-alpha.971.zip"
-        },
-        {
           "Id": "VirtoCommerce.Cart",
           "BlobName": "VirtoCommerce.Cart_3.1020.0-alpha.841.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Orders",
           "BlobName": "VirtoCommerce.Orders_3.1031.0-alpha.1490.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Marketing",
+          "BlobName": "VirtoCommerce.Marketing_3.1015.0-alpha.973.zip"
         }
       ]
     }
