@@ -43,20 +43,21 @@
       # Firebase settings
       PushMessages__UseFirebaseCloudMessaging: true
       PushMessages__FcmSenderOptions__Type: service_account
-      PushMessages__FcmSenderOptions__ProjectId: vcptcore-regression
-      PushMessages__FcmSenderOptions__PrivateKeyId: 6c840a109694b0079895383d48fa691c8a22a0bc 
-      PushMessages__FcmSenderOptions__ClientEmail: firebase-adminsdk-bm1d1@vcptcore-regression.iam.gserviceaccount.com
-      PushMessages__FcmSenderOptions__ClientId: 106306822411154397590
+      PushMessages__FcmSenderOptions__ProjectId: vcptcore-84a82
+      PushMessages__FcmSenderOptions__PrivateKeyId: eee047f24dde08bbeea2f1a785ad1625827a0a78
+      PushMessages__FcmSenderOptions__ClientEmail: firebase-adminsdk-fbsvc@vcptcore-84a82.iam.gserviceaccount.com
+      PushMessages__FcmSenderOptions__ClientId: 114374241486681203157
       PushMessages__FcmSenderOptions__AuthUri: https://accounts.google.com/o/oauth2/auth
       PushMessages__FcmSenderOptions__TokenUri: https://oauth2.googleapis.com/token
       PushMessages__FcmSenderOptions__AuthProviderX509CertUrl: https://www.googleapis.com/oauth2/v1/certs
-      PushMessages__FcmSenderOptions__ClientX509CertUrl: https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-bm1d1%40vcptcore-regression.iam.gserviceaccount.com
-      PushMessages__FcmReceiverOptions__AuthDomain: vcptcore-regression.firebaseapp.com
-      PushMessages__FcmReceiverOptions__ProjectId: vcptcore-regression
-      PushMessages__FcmReceiverOptions__StorageBucket: vcptcore-regression.appspot.com
-      PushMessages__FcmReceiverOptions__MessagingSenderId: 379069655005
-      PushMessages__FcmReceiverOptions__AppId: 1:379069655005:web:5c9a2ac08af1ce3abdf834
-      PushMessages__FcmReceiverOptions__VapidKey: BE3yPNuSnvEyqQjRWr79YMYEImQjPrk-L7I7vl8nkmf7lEU8POS1vYUmWKVlmIXBJ-PZWrbN4hOUAqmvnDoZsBU
+      PushMessages__FcmSenderOptions__ClientX509CertUrl: https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40vcptcore-84a82.iam.gserviceaccount.com
+      PushMessages__FcmSenderOptions__UniverseDomain: googleapis.com
+      PushMessages__FcmReceiverOptions__AuthDomain: vcptcore-84a82.firebaseapp.com
+      PushMessages__FcmReceiverOptions__ProjectId: vcptcore-84a82
+      PushMessages__FcmReceiverOptions__StorageBucket: vcptcore-84a82.firebasestorage.app
+      PushMessages__FcmReceiverOptions__MessagingSenderId: 1013840557084
+      PushMessages__FcmReceiverOptions__AppId: 1:1013840557084:web:a406a7aa1f62e8f0901bd9
+      PushMessages__FcmReceiverOptions__VapidKey: BMlv2JPo2D8Gkiq8dGTvRVvocsb8sP1kuVSq9fOBXmocUmlJgh1MDMANoqlmIuCCDlb05qUuRwaWx90jbbnokFw
       # UCP: store, currency and storefront URLs for AI-assistant checkout handoff
       UCP__DefaultStoreId: B2B-store
       UCP__DefaultCurrency: USD
@@ -167,11 +168,11 @@
       Notifications__SendGrid__ApiKey: sendkey
       Search__ElasticAppSearch__PrivateApiKey: elasticappsearch
       Notifications__Smtp__Password: smtppasswordyandex
-      PushMessages__FcmSenderOptions__PrivateKey: fcm-private-key-regress
+      PushMessages__FcmSenderOptions__PrivateKey: fcm-private-key-vcptcore
       Payments__CyberSource__MerchantId: cybersource-merchantid
       Payments__CyberSource__MerchantKeyId: cybersource-merchantkeyid
       Payments__CyberSource__MerchantSecretKey: cybersource-merchantsecretkey
-      PushMessages__FcmReceiverOptions__ApiKey: fcm-receiver-apikey-regress
+      PushMessages__FcmReceiverOptions__ApiKey: fcm-receiver-apikey-vcptcore
       PushNotifications__HubUrl: pushnotifications-huburl-vcptcore-regression
       Payments__AuthorizeNet__SHA2Hash: authorizenet-sha2hash
       Payments__AuthorizeNet__TxnKey: authorizenet-txnkey
