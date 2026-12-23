@@ -18,10 +18,6 @@
       ],
       "Modules": [
         {
-          "Id": "VirtoCommerce.ElasticSearch",
-          "Version": "3.806.0"
-        },
-        {
           "Id": "VirtoCommerce.OpenTelemetry",
           "Version": "3.1002.0"
         },
@@ -64,10 +60,6 @@
         {
           "Id": "VirtoCommerce.Sanity",
           "Version": "3.1004.0"
-        },
-        {
-          "Id": "VirtoCommerce.Datatrans",
-          "Version": "3.1003.0"
         },
         {
           "Id": "VirtoCommerce.OpenSearch",
@@ -243,7 +235,7 @@
         },
         {
           "Id": "VirtoCommerce.Orders",
-          "Version": "3.1028.0"
+          "Version": "3.1029.0"
         },
         {
           "Id": "VirtoCommerce.Catalog",
@@ -255,7 +247,7 @@
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1054.0"
+          "Version": "3.1055.0"
         },
         {
           "Id": "VirtoCommerce.Customer",
@@ -319,7 +311,7 @@
         },
         {
           "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1021.0"
+          "Version": "3.1022.0"
         },
         {
           "Id": "VirtoCommerce.XRecommend",
@@ -358,8 +350,44 @@
           "Version": "3.1010.0"
         },
         {
-          "Id": "VirtoCommerce.PageBuilderModule",
-          "Version": "3.1042.0"
+          "Id": "VirtoCommerce.AdminAngularJs",
+          "Version": "3.1106.0"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "Version": "3.1109.0"
+        },
+        {
+          "Id": "VirtoCommerce.Loyalty",
+          "Version": "3.1014.0"
+        },
+        {
+          "Id": "VirtoCommerce.MFA",
+          "Version": "3.1012.0"
+        },
+        {
+          "Id": "VirtoCommerce.OTP",
+          "Version": "3.1004.0"
+        },
+        {
+          "Id": "VirtoCommerce.Passkeys",
+          "Version": "3.1004.0"
+        },
+        {
+          "Id": "VirtoCommerce.PowerBiReports",
+          "Version": "3.1001.0"
+        },
+        {
+          "Id": "VirtoCommerce.ProductComparison",
+          "Version": "3.1000.0"
+        },
+        {
+          "Id": "VirtoCommerce.SalesRep",
+          "Version": "3.1031.0"
+        },
+        {
+          "Id": "VirtoCommerce.SiteBuilder",
+          "Version": "3.1006.0"
         }
       ]
     }
