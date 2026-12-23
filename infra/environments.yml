@@ -44,7 +44,7 @@
       probePath: /health/ready
       ingressPath: /
       config:
-        LANGFUSE_PUBLIC_KEY: "pk-lf-359acc90-2825-4974-97b2-e0065322b973"
+        LANGFUSE_PUBLIC_KEY: "pk-lf-4b4d0921-081f-4d3c-8848-e642f9805aa3"
         LANGFUSE_BASE_URL: "https://us.cloud.langfuse.com"
         OTEL_EXPERIMENTAL_RESOURCE_DETECTORS: otel
         RESTARTED_AT: 2026-07-10T14:03
