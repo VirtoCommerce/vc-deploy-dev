@@ -158,10 +158,6 @@
           "BlobName": "VirtoCommerce.UCP_3.1013.0-alpha.46.zip"
         },
         {
-          "Id": "VirtoCommerce.NativePaymentMethods",
-          "BlobName": "VirtoCommerce.NativePaymentMethods_3.1007.0-alpha.150.zip"
-        },
-        {
           "Id": "VirtoCommerce.Return",
           "BlobName": "VirtoCommerce.Return_3.1010.0-alpha.185.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.GDPR",
           "BlobName": "VirtoCommerce.GDPR_3.1008.0-alpha.201.zip"
+        },
+        {
+          "Id": "VirtoCommerce.NativePaymentMethods",
+          "BlobName": "VirtoCommerce.NativePaymentMethods_3.1008.0-alpha.152.zip"
         }
       ]
     }
