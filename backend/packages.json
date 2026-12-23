@@ -386,10 +386,6 @@
           "BlobName": "VirtoCommerce.Passkeys_3.1004.0-alpha.20.zip"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "BlobName": "VirtoCommerce.Orders_3.1030.0-alpha.1488.zip"
-        },
-        {
           "Id": "VirtoCommerce.AdminShell",
           "BlobName": "VirtoCommerce.AdminShell_3.1110.0-alpha.82.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.CustomerExportImport",
           "BlobName": "VirtoCommerce.CustomerExportImport_3.1007.0-alpha.246.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "BlobName": "VirtoCommerce.Orders_3.1031.0-alpha.1490.zip"
         }
       ]
     }
