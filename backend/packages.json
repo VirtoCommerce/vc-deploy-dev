@@ -168,10 +168,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.Cart",
-          "Version": "3.1020.0"
-        },
-        {
           "Id": "VirtoCommerce.Xapi",
           "Version": "3.1038.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Return",
           "Version": "3.1011.0"
+        },
+        {
+          "Id": "VirtoCommerce.Cart",
+          "Version": "3.1021.0"
         }
       ]
     },
