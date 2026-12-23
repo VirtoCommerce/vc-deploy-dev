@@ -368,10 +368,6 @@
           "Version": "3.1055.0"
         },
         {
-          "Id": "VirtoCommerce.Orders",
-          "Version": "3.1029.0"
-        },
-        {
           "Id": "VirtoCommerce.XOrder",
           "Version": "3.1022.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1109.0"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "Version": "3.1030.0"
         }
       ]
     },
