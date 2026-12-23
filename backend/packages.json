@@ -176,10 +176,6 @@
           "Version": "3.1006.0"
         },
         {
-          "Id": "VirtoCommerce.CatalogCsvImportModule",
-          "Version": "3.1011.0"
-        },
-        {
           "Id": "VirtoCommerce.Contracts",
           "Version": "3.1011.0"
         },
@@ -381,6 +377,10 @@
         },
         {
           "Id": "VirtoCommerce.CatalogPersonalization",
+          "Version": "3.1012.0"
+        },
+        {
+          "Id": "VirtoCommerce.CatalogCsvImportModule",
           "Version": "3.1012.0"
         }
       ]
