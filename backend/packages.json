@@ -276,10 +276,6 @@
           "Version": "3.1056.0"
         },
         {
-          "Id": "VirtoCommerce.Catalog",
-          "Version": "3.1059.0"
-        },
-        {
           "Id": "VirtoCommerce.WebHooks",
           "Version": "3.1009.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Pricing",
           "Version": "3.1015.0"
+        },
+        {
+          "Id": "VirtoCommerce.Catalog",
+          "Version": "3.1060.0"
         }
       ]
     },
