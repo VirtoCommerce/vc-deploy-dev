@@ -230,10 +230,6 @@
           "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.166.zip"
         },
         {
-          "Id": "VirtoCommerce.Passkeys",
-          "BlobName": "VirtoCommerce.Passkeys_3.1004.0-alpha.20.zip"
-        },
-        {
           "Id": "VirtoCommerce.AdminShell",
           "BlobName": "VirtoCommerce.AdminShell_3.1110.0-alpha.82.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.MFA",
           "BlobName": "VirtoCommerce.MFA_3.1013.0-alpha.42.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Passkeys",
+          "BlobName": "VirtoCommerce.Passkeys_3.1005.0-alpha.22.zip"
         }
       ]
     }
