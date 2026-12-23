@@ -146,10 +146,6 @@
           "BlobName": "VirtoCommerce.EventBus_3.1012.0-alpha.221.zip"
         },
         {
-          "Id": "VirtoCommerce.Punchout",
-          "BlobName": "VirtoCommerce.Punchout_3.1002.0-pr-15-072c.zip"
-        },
-        {
           "Id": "VirtoCommerce.UCP",
           "BlobName": "VirtoCommerce.UCP_3.1013.0-alpha.46.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Return",
           "BlobName": "VirtoCommerce.Return_3.1011.0-alpha.187.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Punchout",
+          "BlobName": "VirtoCommerce.Punchout_3.1002.0-alpha.27.zip"
         }
       ]
     }
