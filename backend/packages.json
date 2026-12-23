@@ -186,10 +186,6 @@
           "BlobName": "VirtoCommerce.BulkActionsModule_3.1007.0-alpha.281.zip"
         },
         {
-          "Id": "VirtoCommerce.Shipping",
-          "BlobName": "VirtoCommerce.Shipping_3.1013.0-alpha.294.zip"
-        },
-        {
           "Id": "VirtoCommerce.ProductSnapshot",
           "BlobName": "VirtoCommerce.ProductSnapshot_3.1008.0-alpha.46.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.CatalogPublishing",
           "BlobName": "VirtoCommerce.CatalogPublishing_3.1012.0-alpha.436.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Shipping",
+          "BlobName": "VirtoCommerce.Shipping_3.1014.0-alpha.296.zip"
         }
       ]
     }
