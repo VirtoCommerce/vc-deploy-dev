@@ -190,10 +190,6 @@
           "BlobName": "VirtoCommerce.ProductSnapshot_3.1008.0-alpha.46.zip"
         },
         {
-          "Id": "VirtoCommerce.CatalogCsvImportModule",
-          "BlobName": "VirtoCommerce.CatalogCsvImportModule_3.1011.0-alpha.421.zip"
-        },
-        {
           "Id": "VirtoCommerce.Contracts",
           "BlobName": "VirtoCommerce.Contracts_3.1011.0-alpha.201.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Export",
           "BlobName": "VirtoCommerce.Export_3.1012.0-alpha.320.zip"
+        },
+        {
+          "Id": "VirtoCommerce.CatalogCsvImportModule",
+          "BlobName": "VirtoCommerce.CatalogCsvImportModule_3.1012.0-alpha.423.zip"
         }
       ]
     }
