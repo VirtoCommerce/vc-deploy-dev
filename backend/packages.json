@@ -258,10 +258,6 @@
           "BlobName": "VirtoCommerce.Notifications_3.1028.0-alpha.531.zip"
         },
         {
-          "Id": "VirtoCommerce.SqlQueries",
-          "BlobName": "VirtoCommerce.SqlQueries_3.1013.0-alpha.84.zip"
-        },
-        {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1035.0-alpha.425.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.BackInStock",
           "BlobName": "VirtoCommerce.BackInStock_3.1008.0-alpha.89.zip"
+        },
+        {
+          "Id": "VirtoCommerce.SqlQueries",
+          "BlobName": "VirtoCommerce.SqlQueries_3.1014.0-alpha.86.zip"
         }
       ]
     }
