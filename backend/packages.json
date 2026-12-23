@@ -150,10 +150,6 @@
           "BlobName": "VirtoCommerce.Punchout_3.1002.0-pr-15-072c.zip"
         },
         {
-          "Id": "VirtoCommerce.BackInStock",
-          "BlobName": "VirtoCommerce.BackInStock_3.1007.0-alpha.87.zip"
-        },
-        {
           "Id": "VirtoCommerce.BackupRestore",
           "BlobName": "VirtoCommerce.BackupRestore_3.1010.0-alpha.40.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.PriceExportImport",
           "BlobName": "VirtoCommerce.PriceExportImport_3.1006.0-alpha.216.zip"
+        },
+        {
+          "Id": "VirtoCommerce.BackInStock",
+          "BlobName": "VirtoCommerce.BackInStock_3.1008.0-alpha.89.zip"
         }
       ]
     }
