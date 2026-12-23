@@ -116,10 +116,6 @@
           "Version": "3.1008.0"
         },
         {
-          "Id": "VirtoCommerce.TaskManagement",
-          "Version": "3.1010.0"
-        },
-        {
           "Id": "VirtoCommerce.EventBus",
           "Version": "3.1012.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.SalesRep",
           "Version": "3.1032.0"
+        },
+        {
+          "Id": "VirtoCommerce.TaskManagement",
+          "Version": "3.1011.0"
         }
       ]
     },
