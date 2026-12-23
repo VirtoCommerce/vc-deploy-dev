@@ -15,12 +15,18 @@
     config:
       # Forward headers to Nginx
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
+      # Trust forwarded headers only from the ingress (cluster pod CIDR, RND-210)
+      ForwardedHeaders__KnownIPNetworks__0: 10.2.0.0/16
       # Azure Active Directory login
       AzureAd__ApplicationId: 54cefda5-2d23-4518-ac12-f55a0e1225d4
       AzureAd__Enabled: true
       AzureAd__TenantId: bc03e660-5e3a-45c4-bf5c-b75489f78923
       AzureAd__Priority: 0
       PasswordLogin__Priority: 1
+      # Azure AD only: no password sign-in (RND-210)
+      PasswordLogin__Enabled: false
+      # Push notifications: the platform Redis is shared, so each environment needs its own channel
+      PushNotifications__RedisBackplane__ChannelName: vcpt-virtoozdev-channel
     secretConfig:
       APPLICATIONINSIGHTS_CONNECTION_STRING: vcpt-virtoozdev-appinsights-connection-string
   storefront:
