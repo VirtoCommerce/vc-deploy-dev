@@ -33,12 +33,13 @@
     app1:
       name: virtooz
       enabled: true
-      imageRepository: virtopaasregistrymain.azurecr.io/vcmp/virto-oz
-      imageTag: 2.1.0-pr-25-rnd-167-subscription-and-tenant-registry-0d05cfed
+      imageRepository: virtopaasregistrymain.azurecr.io/vcpt/virtooz-app
+      imageTag: 2.1.0-pr-29-83ba-rnd-228-dependency-health-checks-83ba201c
       servicePlan: B1
       type: standalone
       hostname: virtooz-qa.govirto.com
-      probePath: /
+      # Not ready until the dependency checks pass once (RND-228): a broken dependency fails the rollout
+      probePath: /health/ready
       ingressPath: /
       config:
         LANGFUSE_PUBLIC_KEY: "pk-lf-359acc90-2825-4974-97b2-e0065322b973"
