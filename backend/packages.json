@@ -226,10 +226,6 @@
           "BlobName": "VirtoCommerce.Pages_3.1014.0-alpha.101.zip"
         },
         {
-          "Id": "VirtoCommerce.CustomerExportImport",
-          "BlobName": "VirtoCommerce.CustomerExportImport_3.1006.0-alpha.244.zip"
-        },
-        {
           "Id": "VirtoCommerce.Search",
           "BlobName": "VirtoCommerce.Search_3.1017.0-alpha.885.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Tax",
           "BlobName": "VirtoCommerce.Tax_3.1014.0-alpha.270.zip"
+        },
+        {
+          "Id": "VirtoCommerce.CustomerExportImport",
+          "BlobName": "VirtoCommerce.CustomerExportImport_3.1007.0-alpha.246.zip"
         }
       ]
     }
