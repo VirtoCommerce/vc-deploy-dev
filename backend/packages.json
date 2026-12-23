@@ -234,10 +234,6 @@
           "BlobName": "VirtoCommerce.SecurityPosture_3.1100.0-pr-1-d6e0.zip"
         },
         {
-          "Id": "VirtoCommerce.Notifications",
-          "BlobName": "VirtoCommerce.Notifications_3.1028.0-alpha.531.zip"
-        },
-        {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
           "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1035.0-alpha.425.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Search",
           "BlobName": "VirtoCommerce.Search_3.1018.0-alpha.887.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Notifications",
+          "BlobName": "VirtoCommerce.Notifications_3.1029.0-alpha.533.zip"
         }
       ]
     }
