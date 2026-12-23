@@ -146,7 +146,13 @@
       FileUpload__Scopes__5__AllowedExtensions__4: .pdf
       # Send notifications via email
       Notifications__DefaultSender: virto.start@virtoway.com
-      Notifications__Gateway: SendGrid
+      # SMTP to an Ethereal test inbox, so QA reads notification mail (npm run mail:read)
+      #Notifications__Gateway: SendGrid
+      Notifications__Gateway: Smtp
+      Notifications__Smtp__SmtpServer: smtp.ethereal.email
+      Notifications__Smtp__Port: 587
+      Notifications__Smtp__ForceSslTls: false
+      Notifications__Smtp__Login: delta.schultz53@ethereal.email
       Notifications__SmsDefaultSender: +17012510519
       # Sync push notifications between platform instances
       PushNotifications__ForceWebSockets: true
@@ -265,6 +271,7 @@
       Search__ElasticSearch8__Key: elastic8
       PushMessages__FcmSenderOptions__PrivateKey: fcm-private-key-new
       Notifications__SendGrid__ApiKey: sendgrid-apikey
+      Notifications__Smtp__Password: smtppassword-ethereal
       Payments__AuthorizeNet__TxnKey: authorizenet-txnkey
       Payments__AuthorizeNet__SHA2Hash: authorizenet-sha2hash
       Payments__Skyflow__PaymentFormAccount__clientID: skyflow-paymentformaccount-clientid
