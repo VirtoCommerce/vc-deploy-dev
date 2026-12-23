@@ -300,10 +300,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.Marketing",
-          "Version": "3.1014.0"
-        },
-        {
           "Id": "VirtoCommerce.Cart",
           "Version": "3.1020.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.CustomerExportImport",
           "Version": "3.1007.0"
+        },
+        {
+          "Id": "VirtoCommerce.Marketing",
+          "Version": "3.1015.0"
         }
       ]
     },
