@@ -114,10 +114,6 @@
           "BlobName": "VirtoCommerce.XPickup_3.1010.0-alpha.71.zip"
         },
         {
-          "Id": "VirtoCommerce.News",
-          "BlobName": "VirtoCommerce.News_3.1008.0-alpha.87.zip"
-        },
-        {
           "Id": "VirtoCommerce.PushMessages",
           "BlobName": "VirtoCommerce.PushMessages_3.1010.0-alpha.131.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.Punchout",
           "BlobName": "VirtoCommerce.Punchout_3.1002.0-alpha.27.zip"
+        },
+        {
+          "Id": "VirtoCommerce.News",
+          "BlobName": "VirtoCommerce.News_3.1009.0-alpha.94.zip"
         }
       ]
     }
