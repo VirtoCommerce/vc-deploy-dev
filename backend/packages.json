@@ -78,10 +78,6 @@
           "BlobName": "VirtoCommerce.Sanity_3.1004.0-alpha.18.zip"
         },
         {
-          "Id": "VirtoCommerce.BuilderIO",
-          "BlobName": "VirtoCommerce.BuilderIO_3.1006.0-alpha.155.zip"
-        },
-        {
           "Id": "VirtoCommerce.GoogleEcommerceAnalytics",
           "BlobName": "VirtoCommerce.GoogleEcommerceAnalytics_4.1007.0-alpha.253.zip"
         },
@@ -404,6 +400,10 @@
         {
           "Id": "VirtoCommerce.ProductSubscription",
           "BlobName": "VirtoCommerce.ProductSubscription_3.1000.0-alpha.10.zip"
+        },
+        {
+          "Id": "VirtoCommerce.BuilderIO",
+          "BlobName": "VirtoCommerce.BuilderIO_3.1007.0-alpha.163.zip"
         }
       ]
     }
