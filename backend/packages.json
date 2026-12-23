@@ -104,10 +104,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.News",
-          "Version": "3.1008.0"
-        },
-        {
           "Id": "VirtoCommerce.ElasticSearch8",
           "Version": "3.1013.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Punchout",
           "Version": "3.1002.0"
+        },
+        {
+          "Id": "VirtoCommerce.News",
+          "Version": "3.1009.0"
         }
       ]
     },
