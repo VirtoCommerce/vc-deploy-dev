@@ -2,7 +2,7 @@
   "ManifestVersion": "2.0",
   "PlatformVersion": "3.1120.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1120.0-pr-3213-5aee-vcst-7360-5aeeb481",
+  "PlatformImageTag": "3.1120.0",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -25,13 +25,19 @@
           "BlobName": "VirtoCommerce.Store_3.1021.0-pr-208-065f.zip"
         },
         {
-          "BlobName": "VirtoCommerce.AdminAngularJs_3.1107.0-pr-17-e33c.zip"
+          "BlobName": "VirtoCommerce.AdminAngularJs_3.1106.0.zip"
         },
         {
-          "BlobName": "VirtoCommerce.AdminShell_3.1110.0-pr-33-60ff.zip"
+          "BlobName": "VirtoCommerce.AdminShell_3.1110.0.zip"
         },
         {
           "BlobName": "VirtoCommerce.Passkeys_3.1004.0-pr-8-b31a.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.MCP_3.1007.0-pr-11-17d2.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1036.0-pr-174-453a.zip"
         }
       ]
     },
@@ -56,10 +62,6 @@
         {
           "Id": "VirtoCommerce.Notifications",
           "Version": "3.1025.0"
-        },
-        {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1035.0"
         },
         {
           "Id": "VirtoCommerce.SqlQueries",
@@ -340,10 +342,6 @@
         {
           "Id": "VirtoCommerce.UCP",
           "Version": "3.1013.0"
-        },
-        {
-          "Id": "VirtoCommerce.MCP",
-          "Version": "3.1006.0"
         },
         {
           "Id": "VirtoCommerce.Skyflow",
