@@ -198,21 +198,21 @@
       # Firebase settings
       PushMessages__UseFirebaseCloudMessaging: true
       PushMessages__FcmSenderOptions__Type: service_account
-      PushMessages__FcmSenderOptions__ProjectId: vcst-qa
-      PushMessages__FcmSenderOptions__PrivateKeyId: 2d6bed5b992d4f7d52ec9e432e929083bb0d86fa 
-      PushMessages__FcmSenderOptions__ClientEmail: firebase-adminsdk-1vh96@vcst-qa.iam.gserviceaccount.com
-      PushMessages__FcmSenderOptions__ClientId: 111108068739348332191
+      PushMessages__FcmSenderOptions__ProjectId: vcst-c6053
+      PushMessages__FcmSenderOptions__PrivateKeyId: 2a70c1db19f1b3e471ce634bf8cf7f1754b77c4a
+      PushMessages__FcmSenderOptions__ClientEmail: firebase-adminsdk-fbsvc@vcst-c6053.iam.gserviceaccount.com
+      PushMessages__FcmSenderOptions__ClientId: 113646787148821181680
       PushMessages__FcmSenderOptions__AuthUri: https://accounts.google.com/o/oauth2/auth
       PushMessages__FcmSenderOptions__TokenUri: https://oauth2.googleapis.com/token
       PushMessages__FcmSenderOptions__AuthProviderX509CertUrl: https://www.googleapis.com/oauth2/v1/certs
-      PushMessages__FcmSenderOptions__ClientX509CertUrl: https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-1vh96%40vcst-qa.iam.gserviceaccount.com
+      PushMessages__FcmSenderOptions__ClientX509CertUrl: https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40vcst-c6053.iam.gserviceaccount.com
       PushMessages__FcmSenderOptions__UniverseDomain: googleapis.com
-      PushMessages__FcmReceiverOptions__AuthDomain: vcst-qa.firebaseapp.com
-      PushMessages__FcmReceiverOptions__ProjectId: vcst-qa
-      PushMessages__FcmReceiverOptions__StorageBucket: vcst-qa.appspot.com
-      PushMessages__FcmReceiverOptions__MessagingSenderId: 1021404404978
-      PushMessages__FcmReceiverOptions__AppId: 1:1021404404978:web:89ab011d054397a04d046b
-      PushMessages__FcmReceiverOptions__VapidKey: BB1Pzs7sBeDkuQWO_cNzo3OhCEruXypVhFsKZaTN4FBL1JhC4fgsgsQSM-vusa99uYVpMcroJzhydyRfMkCQLHc
+      PushMessages__FcmReceiverOptions__AuthDomain: vcst-c6053.firebaseapp.com
+      PushMessages__FcmReceiverOptions__ProjectId: vcst-c6053
+      PushMessages__FcmReceiverOptions__StorageBucket: vcst-c6053.firebasestorage.app
+      PushMessages__FcmReceiverOptions__MessagingSenderId: 421595415537
+      PushMessages__FcmReceiverOptions__AppId: 1:421595415537:web:a04e4593058bed7e887a50
+      PushMessages__FcmReceiverOptions__VapidKey: BK9dNcEGRQPh2pZCFzXyahvIuiUgTKc00yULjXryMYKVcBGGMVmXLhaSLxt_FE_U5JgKa1MD9TVdqnC0jH9ETBs
 
       Seo__SeoInfoResolver__0: Pages
       Seo__SeoInfoResolver__1: ContentFile      
@@ -263,7 +263,7 @@
       Authorization__EnablePersistentStorageTokenValidation: true
     secretConfig:
       Search__ElasticSearch8__Key: elastic8
-      PushMessages__FcmSenderOptions__PrivateKey: fcm-private-key-new
+      PushMessages__FcmSenderOptions__PrivateKey: fcm-private-key-vcst
       Notifications__SendGrid__ApiKey: sendgrid-apikey
       Payments__AuthorizeNet__TxnKey: authorizenet-txnkey
       Payments__AuthorizeNet__SHA2Hash: authorizenet-sha2hash
@@ -284,7 +284,7 @@
       Punchout__Configurations__1__SharedSecret: punchout-1-sharedsecret
       Punchout__Configurations__2__SharedSecret: punchout-2-sharedsecret
       Punchout__Configurations__3__SharedSecret: punchout-3-sharedsecret
-      PushMessages__FcmReceiverOptions__ApiKey: fcm-receiver-apikey-vcst-qa
+      PushMessages__FcmReceiverOptions__ApiKey: fcm-receiver-apikey-vcst
       Tax__Avalara__LicenseKey: avalara-licensekey
       Videos__GoogleApiKey: google-videos-apikey
       Videos__VimeoAccessToken: vimeo-accesstoken
