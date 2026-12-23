@@ -150,10 +150,6 @@
           "BlobName": "VirtoCommerce.Punchout_3.1002.0-pr-15-072c.zip"
         },
         {
-          "Id": "VirtoCommerce.GDPR",
-          "BlobName": "VirtoCommerce.GDPR_3.1007.0-alpha.199.zip"
-        },
-        {
           "Id": "VirtoCommerce.Contracts",
           "BlobName": "VirtoCommerce.Contracts_3.1011.0-alpha.201.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.EnvironmentsCompare",
           "BlobName": "VirtoCommerce.EnvironmentsCompare_3.1006.0-alpha.40.zip"
+        },
+        {
+          "Id": "VirtoCommerce.GDPR",
+          "BlobName": "VirtoCommerce.GDPR_3.1008.0-alpha.201.zip"
         }
       ]
     }
