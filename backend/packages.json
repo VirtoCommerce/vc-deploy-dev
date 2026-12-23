@@ -134,10 +134,6 @@
           "BlobName": "VirtoCommerce.TaskManagement_3.1010.0-alpha.230.zip"
         },
         {
-          "Id": "VirtoCommerce.SalesRep",
-          "BlobName": "VirtoCommerce.SalesRep_3.1031.0-alpha.92.zip"
-        },
-        {
           "Id": "VirtoCommerce.EventBus",
           "BlobName": "VirtoCommerce.EventBus_3.1012.0-alpha.221.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.News",
           "BlobName": "VirtoCommerce.News_3.1009.0-alpha.94.zip"
+        },
+        {
+          "Id": "VirtoCommerce.SalesRep",
+          "BlobName": "VirtoCommerce.SalesRep_3.1032.0-alpha.96.zip"
         }
       ]
     }
