@@ -36,7 +36,7 @@
       name: virtooz
       enabled: true
       imageRepository: virtopaasregistrymain.azurecr.io/vcpt/virtooz-app
-      imageTag: 2.3.0-alpha.870-dev-84abda62
+      imageTag: 2.3.0-alpha.872-dev-475a8513
       servicePlan: B1
       type: standalone
       hostname: virtooz-qa.govirto.com
