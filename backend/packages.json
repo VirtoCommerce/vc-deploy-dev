@@ -136,10 +136,6 @@
           "Version": "3.1012.0"
         },
         {
-          "Id": "VirtoCommerce.Tax",
-          "Version": "3.1013.0"
-        },
-        {
           "Id": "VirtoCommerce.BackupRestore",
           "Version": "3.1010.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Orders",
           "Version": "3.1031.0"
+        },
+        {
+          "Id": "VirtoCommerce.Tax",
+          "Version": "3.1014.0"
         }
       ]
     },
