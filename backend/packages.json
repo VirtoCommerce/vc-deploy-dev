@@ -194,10 +194,6 @@
           "BlobName": "VirtoCommerce.ProductSnapshot_3.1008.0-alpha.46.zip"
         },
         {
-          "Id": "VirtoCommerce.CatalogPublishing",
-          "BlobName": "VirtoCommerce.CatalogPublishing_3.1011.0-alpha.434.zip"
-        },
-        {
           "Id": "VirtoCommerce.CatalogCsvImportModule",
           "BlobName": "VirtoCommerce.CatalogCsvImportModule_3.1011.0-alpha.421.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.CustomerReviews",
           "BlobName": "VirtoCommerce.CustomerReviews_3.1015.0-alpha.325.zip"
+        },
+        {
+          "Id": "VirtoCommerce.CatalogPublishing",
+          "BlobName": "VirtoCommerce.CatalogPublishing_3.1012.0-alpha.436.zip"
         }
       ]
     }
