@@ -25,6 +25,8 @@
       PasswordLogin__Priority: 1
       # Azure AD only: no password sign-in (RND-210)
       PasswordLogin__Enabled: false
+      # Push notifications: the platform Redis is shared, so each environment needs its own channel
+      PushNotifications__RedisBackplane__ChannelName: vcpt-virtoozqa-channel
     secretConfig:
       APPLICATIONINSIGHTS_CONNECTION_STRING: vcpt-virtoozqa-appinsights-connection-string
   storefront:
@@ -34,7 +36,7 @@
       name: virtooz
       enabled: true
       imageRepository: virtopaasregistrymain.azurecr.io/vcpt/virtooz-app
-      imageTag: 2.3.0-pr-31-e2da-rnd-229-upgrade-vulnerable-dependencies-e2dac379
+      imageTag: 2.3.0-alpha.870-dev-84abda62
       servicePlan: B1
       type: standalone
       hostname: virtooz-qa.govirto.com

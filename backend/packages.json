@@ -9,10 +9,6 @@
       "Name": "AzureBlob",
       "Modules": [
         {
-          "Id": "VirtoCommerce.VirtoOZManagement",
-          "BlobName": "VirtoCommerce.VirtoOZManagement_3.1000.0-pr-5-f39f.zip"
-        },
-        {
           "Id": "VirtoCommerce.AdminShell",
           "BlobName": "VirtoCommerce.AdminShell_3.1109.0-pr-29-1cc3.zip"
         }
@@ -41,6 +37,10 @@
         {
           "Id": "VirtoCommerce.WebHooks",
           "Version": "3.1008.0"
+        },
+        {
+          "Id": "VirtoCommerce.VirtoOZManagement",
+          "Version": "3.1000.0"
         }
       ]
     }
