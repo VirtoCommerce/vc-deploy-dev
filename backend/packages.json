@@ -168,10 +168,6 @@
           "Version": "3.1008.0"
         },
         {
-          "Id": "VirtoCommerce.Shipping",
-          "Version": "3.1013.0"
-        },
-        {
           "Id": "VirtoCommerce.DynamicAssociationsModule",
           "Version": "3.1006.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Export",
           "Version": "3.1012.0"
+        },
+        {
+          "Id": "VirtoCommerce.Shipping",
+          "Version": "3.1014.0"
         }
       ]
     },
