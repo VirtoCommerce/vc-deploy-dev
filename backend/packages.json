@@ -166,10 +166,6 @@
           "BlobName": "VirtoCommerce.EnvironmentsCompare_3.1005.0-alpha.38.zip"
         },
         {
-          "Id": "VirtoCommerce.Seo",
-          "BlobName": "VirtoCommerce.Seo_3.1010.0-alpha.119.zip"
-        },
-        {
           "Id": "VirtoCommerce.GDPR",
           "BlobName": "VirtoCommerce.GDPR_3.1007.0-alpha.199.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.DynamicAssociationsModule",
           "BlobName": "VirtoCommerce.DynamicAssociationsModule_3.1007.0-alpha.234.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Seo",
+          "BlobName": "VirtoCommerce.Seo_3.1011.0-alpha.121.zip"
         }
       ]
     }
