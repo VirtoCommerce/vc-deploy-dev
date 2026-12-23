@@ -83,7 +83,7 @@
       DefaultMainMenuState__items__0__path: browse/marketing
       DefaultMainMenuState__items__0__isFavorite: true
       DefaultMainMenuState__items__0__order: 1
-      APPINSIGHTS_INSTRUMENTATIONKEY: 5ce096ae-3213-4759-8851-23ccb028c2fd
+      # APPINSIGHTS_INSTRUMENTATIONKEY: 5ce096ae-3213-4759-8851-23ccb028c2fd  # dead since AI SDK 3.x (VCST-4717) — see APPLICATIONINSIGHTS_CONNECTION_STRING
       VirtoCommerce__ApplicationInsights__EnableProfiler: true
       FrontendSecurity__OrganizationMaintainerRole: Organization maintainer
       IdentityOptions__Password__RequiredLength: 3
@@ -103,6 +103,7 @@
       Notifications__SendGrid__ApiKey: sendkey
       Notifications__Smtp__Password: smtppasswordyandex
       PushNotifications__HubUrl: pushnotifications-huburl-vcptcore-loadtest
+      APPLICATIONINSIGHTS_CONNECTION_STRING: appinsights-connectionstring-vcptcore-loadtest
       Search__OpenSearch__Password: opensearch-password
       Search__AzureSearch__Key: azureseearchkey
       Tax__Avalara__LicenseKey: avalara-licensekey
