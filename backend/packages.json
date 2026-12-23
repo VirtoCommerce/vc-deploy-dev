@@ -344,10 +344,6 @@
           "Version": "3.1015.0"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1041.0"
-        },
-        {
           "Id": "VirtoCommerce.PageBuilderModule",
           "Version": "3.1042.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Marketing",
           "Version": "3.1015.0"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "Version": "3.1042.0"
         }
       ]
     },
