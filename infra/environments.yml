@@ -10,7 +10,6 @@
       X-Response-Time: \$\request_time
     imageRepository: virtopaasregistrymain.azurecr.io/vcst/platform
     sqlReplica: false
-    dbName: vcst-qa-platform_restored
     config:
       # Increment to force environment reload
       reload: 21
