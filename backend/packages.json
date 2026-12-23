@@ -342,10 +342,6 @@
           "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1035.0-alpha.425.zip"
         },
         {
-          "Id": "VirtoCommerce.Sitemaps",
-          "BlobName": "VirtoCommerce.Sitemaps_3.1010.0-alpha.453.zip"
-        },
-        {
           "Id": "VirtoCommerce.Customer",
           "BlobName": "VirtoCommerce.Customer_3.1041.0-alpha.1054.zip"
         },
@@ -400,6 +396,10 @@
         {
           "Id": "VirtoCommerce.AvalaraTax",
           "BlobName": "VirtoCommerce.AvalaraTax_3.1010.0-alpha.388.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Sitemaps",
+          "BlobName": "VirtoCommerce.Sitemaps_3.1011.0-alpha.455.zip"
         }
       ]
     }
