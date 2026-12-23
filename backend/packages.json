@@ -280,10 +280,6 @@
           "Version": "3.1014.0"
         },
         {
-          "Id": "VirtoCommerce.AdminShell",
-          "Version": "3.1107.0"
-        },
-        {
           "Id": "VirtoCommerce.AdminAngularJs",
           "Version": "3.1106.0"
         },
@@ -382,6 +378,10 @@
         {
           "Id": "VirtoCommerce.Passkeys",
           "Version": "3.1004.0"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "Version": "3.1109.0"
         }
       ]
     },
