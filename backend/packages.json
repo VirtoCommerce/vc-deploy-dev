@@ -214,10 +214,6 @@
           "BlobName": "VirtoCommerce.Payment_3.1018.0-alpha.332.zip"
         },
         {
-          "Id": "VirtoCommerce.Store",
-          "BlobName": "VirtoCommerce.Store_3.1021.0-alpha.837.zip"
-        },
-        {
           "Id": "VirtoCommerce.ImageTools",
           "BlobName": "VirtoCommerce.ImageTools_3.1013.0-alpha.444.zip"
         },
@@ -420,6 +416,10 @@
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "BlobName": "VirtoCommerce.AdminAngularJs_3.1107.0-alpha.41.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Store",
+          "BlobName": "VirtoCommerce.Store_3.1022.0-alpha.839.zip"
         }
       ]
     }
