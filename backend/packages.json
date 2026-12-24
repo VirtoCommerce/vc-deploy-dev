@@ -88,10 +88,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.ElasticSearch8",
-          "Version": "3.1013.0"
-        },
-        {
           "Id": "VirtoCommerce.ProductComparison",
           "Version": "3.1000.0"
         },
@@ -410,6 +406,10 @@
         {
           "Id": "VirtoCommerce.Xapi",
           "Version": "3.1039.0"
+        },
+        {
+          "Id": "VirtoCommerce.ElasticSearch8",
+          "Version": "3.1014.0"
         }
       ]
     },
