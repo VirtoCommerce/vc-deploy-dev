@@ -178,10 +178,6 @@
           "BlobName": "VirtoCommerce.XOrder_3.1022.0-alpha.166.zip"
         },
         {
-          "Id": "VirtoCommerce.AdminShell",
-          "BlobName": "VirtoCommerce.AdminShell_3.1110.0-alpha.82.zip"
-        },
-        {
           "Id": "VirtoCommerce.Tax",
           "BlobName": "VirtoCommerce.Tax_3.1014.0-alpha.270.zip"
         },
@@ -420,6 +416,10 @@
         {
           "Id": "VirtoCommerce.Search",
           "BlobName": "VirtoCommerce.Search_3.1019.0-alpha.889.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "BlobName": "VirtoCommerce.AdminShell_3.1111.0-alpha.84.zip"
         }
       ]
     }
