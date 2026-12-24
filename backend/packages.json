@@ -390,6 +390,10 @@
         {
           "Id": "VirtoCommerce.ProductSubscription",
           "Version": "3.1000.0"
+        },
+        {
+          "Id": "VirtoCommerce.AccountLockout",
+          "Version": "3.1000.0"
         }
       ]
     },
