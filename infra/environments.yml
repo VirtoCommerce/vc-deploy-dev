@@ -317,8 +317,6 @@
       Authorization__EnablePersistentStorageTokenValidation: true
       #Authorization__AllowOverrideProtectedUserFields: false
       PasswordLogin__DetailedErrors: true
-      # VCST-7360 retest (temporary): Password off by default for Manager accounts without a setting of their own
-      SignInMethodDefaults__Manager__Password: false
       IdentityOptions__Password__RequiredLength: 3
       IdentityOptions__Password__RequireDigit: false
       IdentityOptions__Password__RequireNonAlphanumeric: false
