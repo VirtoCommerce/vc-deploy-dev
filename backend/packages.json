@@ -78,10 +78,6 @@
           "BlobName": "VirtoCommerce.Sanity_3.1004.0-alpha.18.zip"
         },
         {
-          "Id": "VirtoCommerce.GoogleEcommerceAnalytics",
-          "BlobName": "VirtoCommerce.GoogleEcommerceAnalytics_4.1007.0-alpha.253.zip"
-        },
-        {
           "Id": "VirtoCommerce.ElasticSearch8",
           "BlobName": "VirtoCommerce.ElasticSearch8_3.1012.0-alpha.196.zip"
         },
@@ -420,6 +416,10 @@
         {
           "Id": "VirtoCommerce.SecurityPilot",
           "BlobName": "VirtoCommerce.SecurityPilot_3.1001.0-alpha.3.zip"
+        },
+        {
+          "Id": "VirtoCommerce.GoogleEcommerceAnalytics",
+          "BlobName": "VirtoCommerce.GoogleEcommerceAnalytics_4.1007.0-alpha.260.zip"
         }
       ]
     }
