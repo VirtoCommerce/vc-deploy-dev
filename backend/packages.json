@@ -306,10 +306,6 @@
           "BlobName": "VirtoCommerce.BackupRestore_3.1011.0-alpha.42.zip"
         },
         {
-          "Id": "VirtoCommerce.Search",
-          "BlobName": "VirtoCommerce.Search_3.1018.0-alpha.887.zip"
-        },
-        {
           "Id": "VirtoCommerce.Notifications",
           "BlobName": "VirtoCommerce.Notifications_3.1029.0-alpha.533.zip"
         },
@@ -420,6 +416,10 @@
         {
           "Id": "VirtoCommerce.CatalogCsvImportModule",
           "BlobName": "VirtoCommerce.CatalogCsvImportModule_3.1013.0-alpha.425.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Search",
+          "BlobName": "VirtoCommerce.Search_3.1019.0-alpha.889.zip"
         }
       ]
     }
