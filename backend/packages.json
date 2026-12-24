@@ -35,9 +35,6 @@
         },
         {
           "BlobName": "VirtoCommerce.MCP_3.1007.0-pr-11-17d2.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1036.0-pr-174-453a.zip"
         }
       ]
     },
@@ -62,6 +59,10 @@
         {
           "Id": "VirtoCommerce.Notifications",
           "Version": "3.1025.0"
+        },
+        {
+          "Id": "VirtoCommerce.ProfileExperienceApiModule",
+          "Version": "3.1035.0"
         },
         {
           "Id": "VirtoCommerce.SqlQueries",
