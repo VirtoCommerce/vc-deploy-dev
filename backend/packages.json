@@ -136,10 +136,6 @@
           "Version": "3.1028.0"
         },
         {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1035.0"
-        },
-        {
           "Id": "VirtoCommerce.PageBuilderModule",
           "Version": "3.1042.0"
         },
@@ -410,6 +406,10 @@
         {
           "Id": "VirtoCommerce.ElasticSearch8",
           "Version": "3.1014.0"
+        },
+        {
+          "Id": "VirtoCommerce.ProfileExperienceApiModule",
+          "Version": "3.1036.0"
         }
       ]
     },
