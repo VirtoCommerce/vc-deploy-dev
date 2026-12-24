@@ -71,6 +71,8 @@
       Payments__AuthorizeNet__ApiLogin: 8hPT4p99R
       ASPNETCORE_ENVIRONMENT: Development
       Crud__MaxResultWindow: 10000
+      VirtoCommerce__Swagger__RequireAuthorization: true
+      VirtoCommerce__GraphQLPlayground__RequireAuthorization: true
       VirtoCommerce__GraphQLComplexityValidation__Enable: true
       VirtoCommerce__GraphQLComplexityValidation__MaxDepth: 15
       VirtoCommerce__GraphQLComplexityValidation__MaxComplexity: 1000000

@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1124.0-alpha.13524",
+  "PlatformVersion": "3.1124.0-pr-3219-46dd",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1124.0-alpha.13524-dev-06a8f565",
+  "PlatformImageTag": "3.1124.0-pr-3219-46dd-vcst-7417-46dd4c59",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -143,7 +143,7 @@
         },
         {
           "Id": "VirtoCommerce.Xapi",
-          "BlobName": "VirtoCommerce.Xapi_3.1038.0-alpha.249.zip"
+          "BlobName": "VirtoCommerce.Xapi_3.1039.0-pr-107-3aad.zip"
         },
         {
           "Id": "VirtoCommerce.XCatalog",
