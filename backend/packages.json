@@ -402,6 +402,10 @@
         {
           "Id": "VirtoCommerce.CustomerActivity",
           "Version": "3.1000.0"
+        },
+        {
+          "Id": "VirtoCommerce.Captcha",
+          "Version": "3.1000.0"
         }
       ]
     },
