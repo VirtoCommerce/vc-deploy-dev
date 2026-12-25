@@ -370,10 +370,6 @@
           "BlobName": "VirtoCommerce.CustomerActivity_3.1000.0-alpha.2.zip"
         },
         {
-          "Id": "VirtoCommerce.SecurityPosture",
-          "BlobName": "VirtoCommerce.SecurityPosture_3.1100.0-pr-1-529e.zip"
-        },
-        {
           "Id": "VirtoCommerce.Captcha",
           "BlobName": "VirtoCommerce.Captcha_3.1000.0-alpha.2.zip"
         },
@@ -416,6 +412,10 @@
         {
           "Id": "VirtoCommerce.OpenSearch",
           "BlobName": "VirtoCommerce.OpenSearch_3.1006.0-alpha.61.zip"
+        },
+        {
+          "Id": "VirtoCommerce.SecurityPosture",
+          "BlobName": "VirtoCommerce.SecurityPosture_3.1100.0-alpha.6.zip"
         }
       ]
     }
