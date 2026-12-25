@@ -264,10 +264,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.BackgroundJobs",
-          "Version": "3.1057.0"
-        },
-        {
           "Id": "VirtoCommerce.Content",
           "Version": "3.1014.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.SecurityPosture",
           "Version": "3.1100.0"
+        },
+        {
+          "Id": "VirtoCommerce.BackgroundJobs",
+          "Version": "3.1058.0"
         }
       ]
     },
