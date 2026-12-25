@@ -449,7 +449,7 @@
     enabled: false
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/storefront
     imageTag: 6.43.0-alpha.1043-vcst-905-login-is-admin-0550785e
-    servicePlan: S1
+    servicePlan: S1v2
     config:
       Reload: 21
       DOTNET_USE_POLLING_FILE_WATCHER: true
@@ -474,7 +474,7 @@
         Reload: 20
     app2:
       enabled: false
-      servicePlan: P1
+      servicePlan: P1v2
       type: platform
       name: platfrom1
       imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
