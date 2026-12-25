@@ -109,9 +109,9 @@
       Punchout__Configurations__0__SessionLifeTime: "04:00:00"
       # VCST-7370 captcha: public Cloudflare Turnstile test keys that always pass, not real secrets
       Captcha__Turnstile__SecretKey: "1x0000000000000000000000000000000AA"
-      VirtoCommerce__Settings__Override__DefaultValue__Global__Captcha_Mode: Adaptive
-      VirtoCommerce__Settings__Override__DefaultValue__Global__Captcha_Provider: Turnstile
-      VirtoCommerce__Settings__Override__DefaultValue__Global__Captcha_SiteKey: "1x00000000000000000000AA"
+      VirtoCommerce__Settings__Override__CurrentValue__Global__Captcha_Mode: Adaptive
+      VirtoCommerce__Settings__Override__CurrentValue__Global__Captcha_Provider: Turnstile
+      VirtoCommerce__Settings__Override__CurrentValue__Global__Captcha_SiteKey: "1x00000000000000000000AA"
     secretConfig:
       Search__ElasticAppSearch__PrivateApiKey: elasticappsearch
       Notifications__SendGrid__ApiKey: sendkey
