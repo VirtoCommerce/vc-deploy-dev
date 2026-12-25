@@ -9,7 +9,11 @@
       "Name": "AzureBlob",
       "Container": "packages",
       "ServiceUri": "https://vc3prerelease.blob.core.windows.net",
-      "Modules": []
+      "Modules": [
+        {
+          "BlobName": "VirtoCommerce.XCart_3.1056.0-pr-168-553a.zip"
+        }
+      ]
     },
     {
       "Name": "GithubReleases",
@@ -380,10 +384,6 @@
         {
           "Id": "VirtoCommerce.MFA",
           "Version": "3.1012.0"
-        },
-        {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1055.0"
         },
         {
           "Id": "VirtoCommerce.XOrder",
