@@ -1,7 +1,7 @@
 - name: vcptcore-qa
   gitops: true
   production: false
-  servicePlan: S2
+  servicePlan: S2v2
   platform:
     headers:
       Cross-Origin-Resource-Policy: cross-origin
