@@ -167,6 +167,10 @@
       route: platform
     - path: /api/files
       route: platform
+    - path: /api/captcha
+      route: platform
+    - path: /api/otp
+      route: platform
     - path: /ucp
       route: platform
     - path: /.well-known/ucp
