@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1120.0",
+  "PlatformVersion": "3.1124.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1120.0-pr-3213-5aee-vcst-7360-5aeeb481",
+  "PlatformImageTag": "3.1124.0",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -17,24 +17,6 @@
         },
         {
           "BlobName": "VirtoCommerce.Datatrans_3.1004.0-pr-34-76a4.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.Orders_3.1030.0-pr-516-1a92.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.Store_3.1021.0-pr-208-065f.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.AdminAngularJs_3.1107.0-pr-17-e33c.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.AdminShell_3.1111.0-pr-33-8b75.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.Passkeys_3.1004.0-pr-8-b31a.zip"
-        },
-        {
-          "BlobName": "VirtoCommerce.MCP_3.1007.0-pr-11-17d2.zip"
         },
         {
           "BlobName": "VirtoCommerce.Payment_3.1019.0-pr-81-19d2.zip"
@@ -57,44 +39,68 @@
       ],
       "Modules": [
         {
+          "Id": "VirtoCommerce.AdminAngularJs",
+          "Version": "3.1107.0"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "Version": "3.1111.0"
+        },
+        {
+          "Id": "VirtoCommerce.MCP",
+          "Version": "3.1007.0"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "Version": "3.1031.0"
+        },
+        {
+          "Id": "VirtoCommerce.Passkeys",
+          "Version": "3.1005.0"
+        },
+        {
+          "Id": "VirtoCommerce.Store",
+          "Version": "3.1022.0"
+        },
+        {
           "Id": "VirtoCommerce.Customer",
-          "Version": "3.1041.0"
+          "Version": "3.1042.0"
         },
         {
           "Id": "VirtoCommerce.Export",
-          "Version": "3.1011.0"
-        },
-        {
-          "Id": "VirtoCommerce.Marketing",
-          "Version": "3.1014.0"
-        },
-        {
-          "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1025.0"
-        },
-        {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1035.0"
-        },
-        {
-          "Id": "VirtoCommerce.SqlQueries",
-          "Version": "3.1013.0"
-        },
-        {
-          "Id": "VirtoCommerce.WebHooks",
-          "Version": "3.1009.0"
-        },
-        {
-          "Id": "VirtoCommerce.MFA",
           "Version": "3.1012.0"
         },
         {
+          "Id": "VirtoCommerce.Marketing",
+          "Version": "3.1015.0"
+        },
+        {
+          "Id": "VirtoCommerce.Notifications",
+          "Version": "3.1028.0"
+        },
+        {
+          "Id": "VirtoCommerce.ProfileExperienceApiModule",
+          "Version": "3.1036.0"
+        },
+        {
+          "Id": "VirtoCommerce.SqlQueries",
+          "Version": "3.1014.0"
+        },
+        {
+          "Id": "VirtoCommerce.WebHooks",
+          "Version": "3.1010.0"
+        },
+        {
+          "Id": "VirtoCommerce.MFA",
+          "Version": "3.1013.0"
+        },
+        {
           "Id": "VirtoCommerce.Catalog",
-          "Version": "3.1059.0"
+          "Version": "3.1060.0"
         },
         {
           "Id": "VirtoCommerce.GDPR",
-          "Version": "3.1007.0"
+          "Version": "3.1008.0"
         },
         {
           "Id": "VirtoCommerce.ProductComparison",
@@ -102,11 +108,11 @@
         },
         {
           "Id": "VirtoCommerce.Punchout",
-          "Version": "3.1001.0"
+          "Version": "3.1002.0"
         },
         {
           "Id": "VirtoCommerce.SalesRep",
-          "Version": "3.1031.0"
+          "Version": "3.1032.0"
         },
         {
           "Id": "VirtoCommerce.PageBuilderModule",
@@ -114,7 +120,7 @@
         },
         {
           "Id": "VirtoCommerce.Pages",
-          "Version": "3.1014.0"
+          "Version": "3.1015.0"
         },
         {
           "Id": "VirtoCommerce.XCMS",
@@ -130,11 +136,11 @@
         },
         {
           "Id": "VirtoCommerce.BackgroundJobs",
-          "Version": "3.1056.0"
+          "Version": "3.1058.0"
         },
         {
           "Id": "VirtoCommerce.Cart",
-          "Version": "3.1020.0"
+          "Version": "3.1021.0"
         },
         {
           "Id": "VirtoCommerce.FileExperienceApi",
@@ -146,7 +152,7 @@
         },
         {
           "Id": "VirtoCommerce.Content",
-          "Version": "3.1011.0"
+          "Version": "3.1014.0"
         },
         {
           "Id": "VirtoCommerce.FileSystemAssets",
@@ -154,7 +160,7 @@
         },
         {
           "Id": "VirtoCommerce.Loyalty",
-          "Version": "3.1014.0"
+          "Version": "3.1015.0"
         },
         {
           "Id": "VirtoCommerce.ElasticSearch",
@@ -166,11 +172,11 @@
         },
         {
           "Id": "VirtoCommerce.PriceExportImport",
-          "Version": "3.1005.0"
+          "Version": "3.1006.0"
         },
         {
           "Id": "VirtoCommerce.NativePaymentMethods",
-          "Version": "3.1007.0"
+          "Version": "3.1008.0"
         },
         {
           "Id": "VirtoCommerce.ShipStation",
@@ -178,7 +184,7 @@
         },
         {
           "Id": "VirtoCommerce.CatalogPersonalization",
-          "Version": "3.1011.0"
+          "Version": "3.1012.0"
         },
         {
           "Id": "VirtoCommerce.ElasticAppSearch",
@@ -186,7 +192,7 @@
         },
         {
           "Id": "VirtoCommerce.BuilderIO",
-          "Version": "3.1006.0"
+          "Version": "3.1007.0"
         },
         {
           "Id": "VirtoCommerce.OpenIdConnectModule",
@@ -194,7 +200,7 @@
         },
         {
           "Id": "VirtoCommerce.OrderManagement",
-          "Version": "3.1007.0"
+          "Version": "3.1008.0"
         },
         {
           "Id": "VirtoCommerce.CyberSourcePayment",
@@ -202,7 +208,7 @@
         },
         {
           "Id": "VirtoCommerce.EnvironmentsCompare",
-          "Version": "3.1005.0"
+          "Version": "3.1006.0"
         },
         {
           "Id": "VirtoCommerce.AzureAD",
@@ -214,19 +220,19 @@
         },
         {
           "Id": "VirtoCommerce.Seo",
-          "Version": "3.1010.0"
+          "Version": "3.1011.0"
         },
         {
           "Id": "VirtoCommerce.ElasticSearch8",
-          "Version": "3.1013.0"
+          "Version": "3.1014.0"
         },
         {
           "Id": "VirtoCommerce.BulkActionsModule",
-          "Version": "3.1007.0"
+          "Version": "3.1008.0"
         },
         {
           "Id": "VirtoCommerce.ImageTools",
-          "Version": "3.1012.0"
+          "Version": "3.1013.0"
         },
         {
           "Id": "VirtoCommerce.LuceneSearch",
@@ -234,23 +240,23 @@
         },
         {
           "Id": "VirtoCommerce.CatalogPublishing",
-          "Version": "3.1011.0"
+          "Version": "3.1012.0"
         },
         {
           "Id": "VirtoCommerce.AvalaraTax",
-          "Version": "3.1009.0"
-        },
-        {
-          "Id": "VirtoCommerce.Return",
           "Version": "3.1010.0"
         },
         {
+          "Id": "VirtoCommerce.Return",
+          "Version": "3.1011.0"
+        },
+        {
           "Id": "VirtoCommerce.DynamicAssociationsModule",
-          "Version": "3.1006.0"
+          "Version": "3.1007.0"
         },
         {
           "Id": "VirtoCommerce.CustomerExportImport",
-          "Version": "3.1006.0"
+          "Version": "3.1007.0"
         },
         {
           "Id": "VirtoCommerce.EventBus",
@@ -258,7 +264,7 @@
         },
         {
           "Id": "VirtoCommerce.Search",
-          "Version": "3.1017.0"
+          "Version": "3.1019.0"
         },
         {
           "Id": "VirtoCommerce.AzureSearch",
@@ -266,15 +272,15 @@
         },
         {
           "Id": "VirtoCommerce.ProductSnapshot",
-          "Version": "3.1008.0"
+          "Version": "3.1009.0"
         },
         {
           "Id": "VirtoCommerce.BackInStock",
-          "Version": "3.1007.0"
+          "Version": "3.1008.0"
         },
         {
           "Id": "VirtoCommerce.News",
-          "Version": "3.1008.0"
+          "Version": "3.1009.0"
         },
         {
           "Id": "VirtoCommerce.MarketingExperienceApi",
@@ -282,7 +288,7 @@
         },
         {
           "Id": "VirtoCommerce.Quote",
-          "Version": "3.1012.0"
+          "Version": "3.1013.0"
         },
         {
           "Id": "VirtoCommerce.XRecommend",
@@ -294,47 +300,47 @@
         },
         {
           "Id": "VirtoCommerce.Contracts",
-          "Version": "3.1011.0"
+          "Version": "3.1012.0"
         },
         {
           "Id": "VirtoCommerce.TaskManagement",
-          "Version": "3.1010.0"
+          "Version": "3.1011.0"
         },
         {
           "Id": "VirtoCommerce.Shipping",
-          "Version": "3.1013.0"
+          "Version": "3.1014.0"
         },
         {
           "Id": "VirtoCommerce.Tax",
-          "Version": "3.1013.0"
+          "Version": "3.1014.0"
         },
         {
           "Id": "VirtoCommerce.SystemOperations",
-          "Version": "3.1003.0"
+          "Version": "3.1004.0"
         },
         {
           "Id": "VirtoCommerce.CustomerReviews",
-          "Version": "3.1014.0"
+          "Version": "3.1015.0"
         },
         {
           "Id": "VirtoCommerce.WhiteLabeling",
-          "Version": "3.1009.0"
-        },
-        {
-          "Id": "VirtoCommerce.Subscription",
-          "Version": "3.1006.0"
-        },
-        {
-          "Id": "VirtoCommerce.Pricing",
-          "Version": "3.1014.0"
-        },
-        {
-          "Id": "VirtoCommerce.Sitemaps",
           "Version": "3.1010.0"
         },
         {
+          "Id": "VirtoCommerce.Subscription",
+          "Version": "3.1007.0"
+        },
+        {
+          "Id": "VirtoCommerce.Pricing",
+          "Version": "3.1015.0"
+        },
+        {
+          "Id": "VirtoCommerce.Sitemaps",
+          "Version": "3.1011.0"
+        },
+        {
           "Id": "VirtoCommerce.Inventory",
-          "Version": "3.1014.0"
+          "Version": "3.1015.0"
         },
         {
           "Id": "VirtoCommerce.OpenTelemetry",
@@ -350,7 +356,7 @@
         },
         {
           "Id": "VirtoCommerce.BackupRestore",
-          "Version": "3.1010.0"
+          "Version": "3.1011.0"
         },
         {
           "Id": "VirtoCommerce.XCatalog",
@@ -362,23 +368,23 @@
         },
         {
           "Id": "VirtoCommerce.CatalogCsvImportModule",
-          "Version": "3.1011.0"
+          "Version": "3.1013.0"
         },
         {
           "Id": "VirtoCommerce.OpenSearch",
-          "Version": "3.1005.0"
+          "Version": "3.1006.0"
         },
         {
           "Id": "VirtoCommerce.Core",
-          "Version": "3.1016.0"
+          "Version": "3.1017.0"
         },
         {
           "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1038.0"
+          "Version": "3.1039.0"
         },
         {
           "Id": "VirtoCommerce.Assets",
-          "Version": "3.1015.0"
+          "Version": "3.1016.0"
         },
         {
           "Id": "VirtoCommerce.ApplicationInsights",
@@ -390,7 +396,7 @@
         },
         {
           "Id": "VirtoCommerce.GoogleEcommerceAnalytics",
-          "Version": "4.1006.0"
+          "Version": "4.1007.0"
         }
       ]
     }
