@@ -128,6 +128,7 @@
       Payments__AuthorizeNet__SHA2Hash: authorizenet-sha2hash
       Payments__AuthorizeNet__TxnKey: authorizenet-txnkey
       Punchout__Configurations__0__SharedSecret: punchout-0-sharedsecret
+      Captcha__Altcha__SecretKey: captcha-altcha-secretkey-vcptcore-dev
 
   storefront:
     enabled: false
