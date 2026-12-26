@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1124.0",
+  "PlatformVersion": "3.1125.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1124.0",
+  "PlatformImageTag": "3.1125.0-pr-3223-034a-vcst-6608-login-on-behalf-3-034a8e2a",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -29,6 +29,9 @@
         },
         {
           "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1008.0-pr-16-4903.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Customer_3.1043.0-pr-337-4711.zip"
         }
       ]
     },
@@ -61,10 +64,6 @@
         {
           "Id": "VirtoCommerce.Store",
           "Version": "3.1022.0"
-        },
-        {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1042.0"
         },
         {
           "Id": "VirtoCommerce.Export",
