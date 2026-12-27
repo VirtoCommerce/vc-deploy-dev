@@ -25,13 +25,19 @@
           "BlobName": "VirtoCommerce.XCart_3.1056.0-pr-152-f601.zip"
         },
         {
-          "BlobName": "VirtoCommerce.XOrder_3.1023.0-pr-56-0776.zip"
+          "BlobName": "VirtoCommerce.XOrder_3.1023.0-pr-68-0306.zip"
         },
         {
           "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1008.0-pr-16-bc3e.zip"
         },
         {
           "BlobName": "VirtoCommerce.Customer_3.1043.0-pr-337-4711.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Xapi_3.1040.0-pr-109-5b92.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.XCatalog_3.1030.0-pr-121-7da3.zip"
         }
       ]
     },
@@ -358,10 +364,6 @@
           "Version": "3.1011.0"
         },
         {
-          "Id": "VirtoCommerce.XCatalog",
-          "Version": "3.1029.0"
-        },
-        {
           "Id": "VirtoCommerce.XPickup",
           "Version": "3.1010.0"
         },
@@ -376,10 +378,6 @@
         {
           "Id": "VirtoCommerce.Core",
           "Version": "3.1017.0"
-        },
-        {
-          "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1039.0"
         },
         {
           "Id": "VirtoCommerce.Assets",
