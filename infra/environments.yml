@@ -119,7 +119,6 @@
       GoogleSSO__AuthenticationCaption: Google sign-in
       GoogleSSO__DefaultUserType: Customer
       GoogleSSO__UsePreferredUsername: false
-      GoogleSSO__ApplicationId:  995027985115-qijocrsde8stfmf0d56dv2vjb4lkgfjc.apps.googleusercontent.com
       Content__Provider: FileSystem
       Assets__Provider: FileSystem
       Assets__AzureBlobStorage__RootPath: catalog
@@ -194,7 +193,8 @@
       PushNotifications__HubUrl: pushnotifications-huburl-vcptcore-demo
       Search__AzureSearch__Key: azureseearchkey
       Tax__Avalara__LicenseKey: avalara-licensekey
-      GoogleSSO__Secret: googlesso-secret-vcptcore
+      GoogleSSO__ApplicationId: googlesso-aplicationid
+      GoogleSSO__Secret: googlesso-secret
       Assets__AzureBlobStorage__ConnectionString: qademovc3-blob-connectionstring
       Content__AzureBlobStorage__ConnectionString: qademovc3-blob-connectionstring
       #Payments__AuthorizeNet__SHA2Hash: authorizenet-sha2hash
