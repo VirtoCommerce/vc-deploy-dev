@@ -190,10 +190,6 @@
           "BlobName": "VirtoCommerce.CatalogPersonalization_3.1012.0-alpha.339.zip"
         },
         {
-          "Id": "VirtoCommerce.Catalog",
-          "BlobName": "VirtoCommerce.Catalog_3.1060.0-alpha.2610.zip"
-        },
-        {
           "Id": "VirtoCommerce.Payment",
           "BlobName": "VirtoCommerce.Payment_3.1018.0-alpha.332.zip"
         },
@@ -416,6 +412,10 @@
         {
           "Id": "VirtoCommerce.BackgroundJobs",
           "BlobName": "VirtoCommerce.BackgroundJobs_3.1058.0-alpha.38.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Catalog",
+          "BlobName": "VirtoCommerce.Catalog_3.1061.0-alpha.2612.zip"
         }
       ]
     }
