@@ -176,10 +176,6 @@
           "Version": "3.1015.0"
         },
         {
-          "Id": "VirtoCommerce.Catalog",
-          "Version": "3.1060.0"
-        },
-        {
           "Id": "VirtoCommerce.Payment",
           "Version": "3.1018.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.BackgroundJobs",
           "Version": "3.1058.0"
+        },
+        {
+          "Id": "VirtoCommerce.Catalog",
+          "Version": "3.1061.0"
         }
       ]
     },
