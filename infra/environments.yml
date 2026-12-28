@@ -264,7 +264,6 @@
       GoogleSSO__Enabled: true
       GoogleSSO__AuthenticationType: GoogleSSO
       GoogleSSO__AuthenticationCaption: Google
-      GoogleSSO__ApplicationId:  995027985115-qijocrsde8stfmf0d56dv2vjb4lkgfjc.apps.googleusercontent.com
       GoogleSSO__Priority: 2
 
       #OpenId_settings
@@ -429,7 +428,8 @@
       Search__OpenSearch__Password: opensearch-password
       Search__AlgoliaSearch__ApiKey: algolia-apikey
       Search__AzureSearch__Key: azureseearchkey
-      GoogleSSO__Secret: googlesso-secret-vcptcore
+      GoogleSSO__ApplicationId: googlesso-aplicationid
+      GoogleSSO__Secret: googlesso-secret
       oidc__0__ClientSecret: oidc-0-clientsecret
       Assets__AzureBlobStorage__ConnectionString: qademovc3-blob-connectionstring
       #Content__AzureBlobStorage__ConnectionString: qademovc3-blob-connectionstring
