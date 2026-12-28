@@ -5,7 +5,7 @@
   platform:
     dbProvider: AzureSQL Database
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
-    imageTag: 3.1125.0-c05d484
+    imageTag: 3.1125.0-b386489
     sqlReplica: false
     redis:
       service: redis-uat-vc03-redis-cluster.redis-cluster:6379
@@ -26,7 +26,7 @@
       # dealer map has nothing to plot. The exception text names this exact key.
       Search__PickupLocationFullTextSearchEnabled: true
       # --- UCP buyer agent over MCP (added 2026-11-24, list_orders test of VirtoCommerce/vc-module-ucp#15) ---
-      UCP__DefaultStoreId: B2B-store
+      UCP__DefaultStoreId: northgate-store
       UCP__DefaultCurrency: USD
       UCP__DefaultCultureName: en-US
       UCP__StorefrontOrigin: "https://front-vcptcore-summit.govirto.com"
@@ -42,13 +42,15 @@
       # Admin UI at the site root (vc-environment). Unset, the AngularJS admin (priority 100) owns "/" and
       # Admin Shell sits at /apps/admin-shell/. Needs platform 3.1093+.
       VirtoCommerce__PlatformUI__RootApp: admin-shell
+      # Hosts that no store claims (front-vcptcore-summit, the empty pop-up host) open this store.
+      VirtoCommerce__Stores__DefaultStore: northgate-store
   storefront:
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/storefront
     imageTag: 6.0
     config:
       APPINSIGHTS_INSTRUMENTATIONKEY: adc98546-3f8a-4462-a0b2-7c822b5565ba
     themes:
-      FE: https://github.com/VirtoCommerce/vc-frontend-next/releases/download/3.5.0/vc-frontend-next-3.5.0.zip
+      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.5.0-summit-3-5-0-gbdc033b.zip
   customApps:
     app1:
       enabled: false
