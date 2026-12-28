@@ -24,8 +24,8 @@
         },
         {
           "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1023.0-pr-67-e159",
-          "BlobName": "VirtoCommerce.XOrder_3.1023.0-pr-67-e159.zip"
+          "Version": "3.1024.0-pr-56-5c29",
+          "BlobName": "VirtoCommerce.XOrder_3.1024.0-pr-56-5c29.zip"
         },
         {
           "Id": "VirtoCommerce.Xapi",
@@ -36,6 +36,21 @@
           "Id": "VirtoCommerce.XCatalog",
           "Version": "3.1030.0-pr-121-7da3",
           "BlobName": "VirtoCommerce.XCatalog_3.1030.0-pr-121-7da3.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AuthorizeNetPayment",
+          "Version": "3.1008.0-pr-16-40fe",
+          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1008.0-pr-16-40fe.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Payment",
+          "Version": "3.1019.0-pr-81-df2b",
+          "BlobName": "VirtoCommerce.Payment_3.1019.0-pr-81-df2b.zip"
+        },
+        {
+          "Id": "VirtoCommerce.XCart",
+          "Version": "3.1056.0-pr-152-365e",
+          "BlobName": "VirtoCommerce.XCart_3.1056.0-pr-152-365e.zip"
         }
       ]
     },
@@ -102,16 +117,8 @@
           "Version": "3.1007.0"
         },
         {
-          "Id": "VirtoCommerce.XCart",
-          "Version": "3.1055.0"
-        },
-        {
           "Id": "VirtoCommerce.Assets",
           "Version": "3.1016.0"
-        },
-        {
-          "Id": "VirtoCommerce.AuthorizeNetPayment",
-          "Version": "3.1007.0"
         },
         {
           "Id": "VirtoCommerce.Core",
@@ -128,10 +135,6 @@
         {
           "Id": "VirtoCommerce.OTP",
           "Version": "3.1004.0"
-        },
-        {
-          "Id": "VirtoCommerce.Payment",
-          "Version": "3.1018.0"
         },
         {
           "Id": "VirtoCommerce.Quote",
