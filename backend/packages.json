@@ -152,10 +152,6 @@
           "Version": "3.1015.0"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1042.0"
-        },
-        {
           "Id": "VirtoCommerce.Orders",
           "Version": "3.1031.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.Catalog",
           "Version": "3.1062.0"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "Version": "3.1043.0"
         }
       ]
     },
