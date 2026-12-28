@@ -392,10 +392,6 @@
           "Version": "3.1062.0"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1043.0"
-        },
-        {
           "Id": "VirtoCommerce.SalesRep",
           "Version": "3.1033.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.XOrder",
           "Version": "3.1023.0"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "Version": "3.1043.0"
         }
       ]
     },
