@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1112.0",
+  "PlatformVersion": "3.1124.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1112.0",
+  "PlatformImageTag": "3.1124.0",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -29,28 +29,28 @@
         },
         {
           "Id": "VirtoCommerce.ProductSubscription",
-          "Version": "3.1000.0-pr-1-443c",
-          "BlobName": "VirtoCommerce.ProductSubscription_3.1000.0-pr-1-443c.zip"
+          "Version": "3.1001.0-pr-1-d0c6",
+          "BlobName": "VirtoCommerce.ProductSubscription_3.1001.0-pr-1-d0c6.zip"
         },
         {
           "Id": "VirtoCommerce.Payment",
-          "Version": "3.1018.0-pr-81-e250",
-          "BlobName": "VirtoCommerce.Payment_3.1018.0-pr-81-e250.zip"
+          "Version": "3.1019.0-pr-81-dfab",
+          "BlobName": "VirtoCommerce.Payment_3.1019.0-pr-81-dfab.zip"
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1052.0-pr-152-d472",
-          "BlobName": "VirtoCommerce.XCart_3.1052.0-pr-152-d472.zip"
+          "Version": "3.1056.0-pr-152-f601",
+          "BlobName": "VirtoCommerce.XCart_3.1056.0-pr-152-f601.zip"
         },
         {
           "Id": "VirtoCommerce.XOrder",
-          "Version": "3.1022.0-pr-56-d826",
-          "BlobName": "VirtoCommerce.XOrder_3.1022.0-pr-56-d826.zip"
+          "Version": "3.1023.0-pr-56-0776",
+          "BlobName": "VirtoCommerce.XOrder_3.1023.0-pr-56-0776.zip"
         },
         {
           "Id": "VirtoCommerce.AuthorizeNetPayment",
-          "Version": "3.1008.0-pr-16-4903",
-          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1008.0-pr-16-4903.zip"
+          "Version": "3.1008.0-pr-16-bc3e",
+          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1008.0-pr-16-bc3e.zip"
         },
         {
           "Id": "VirtoCommerce.Catalog",
@@ -70,11 +70,11 @@
       "Modules": [
         {
           "Id": "VirtoCommerce.AdminAngularJs",
-          "Version": "3.1099.0"
+          "Version": "3.1107.0"
         },
         {
           "Id": "VirtoCommerce.AdminShell",
-          "Version": "3.1104.0"
+          "Version": "3.1111.0"
         },
         {
           "Id": "VirtoCommerce.Passkeys",
@@ -102,7 +102,7 @@
         },
         {
           "Id": "VirtoCommerce.Orders",
-          "Version": "3.1023.0"
+          "Version": "3.1031.0"
         },
         {
           "Id": "VirtoCommerce.SalesRep",
@@ -118,11 +118,11 @@
         },
         {
           "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1033.0"
+          "Version": "3.1039.0"
         },
         {
           "Id": "VirtoCommerce.Cart",
-          "Version": "3.1016.0"
+          "Version": "3.1021.0"
         },
         {
           "Id": "VirtoCommerce.PageBuilderModule",
