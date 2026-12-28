@@ -1,8 +1,8 @@
 {
   "ManifestVersion": "2.0",
-  "PlatformVersion": "3.1116.0",
+  "PlatformVersion": "3.1120.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1116.0",
+  "PlatformImageTag": "3.1120.0",
   "PlatformAssetUrl": "",
   "Sources": [
     {
@@ -10,14 +10,6 @@
       "Container": "packages",
       "ServiceUri": "https://vc3prerelease.blob.core.windows.net",
       "Modules": [
-        {
-          "Id": "VirtoCommerce.Orders",
-          "BlobName": "VirtoCommerce.Orders_3.1028.0-pr-521-2125.zip"
-        },
-        {
-          "Id": "VirtoCommerce.XOrder",
-          "BlobName": "VirtoCommerce.XOrder_3.1022.0-pr-63-525d.zip"
-        },
         {
           "Id": "VirtoCommerce.SiteBuilder",
           "BlobName": "VirtoCommerce.SiteBuilder_3.1007.0-pr-36-9705.zip"
@@ -32,7 +24,7 @@
       "Modules": [
         {
           "Id": "VirtoCommerce.AdminShell",
-          "Version": "3.1107.0"
+          "Version": "3.1110.0"
         },
         {
           "Id": "VirtoCommerce.AdminAngularJs",
@@ -104,7 +96,7 @@
         },
         {
           "Id": "VirtoCommerce.SqlQueries",
-          "Version": "3.1011.0"
+          "Version": "3.1013.0"
         },
         {
           "Id": "VirtoCommerce.Core",
@@ -136,7 +128,7 @@
         },
         {
           "Id": "VirtoCommerce.Export",
-          "Version": "3.1010.0"
+          "Version": "3.1011.0"
         },
         {
           "Id": "VirtoCommerce.AzureBlobAssets",
@@ -160,7 +152,7 @@
         },
         {
           "Id": "VirtoCommerce.Content",
-          "Version": "3.1010.0"
+          "Version": "3.1013.0"
         },
         {
           "Id": "VirtoCommerce.CatalogPersonalization",
@@ -176,7 +168,7 @@
         },
         {
           "Id": "VirtoCommerce.AvalaraTax",
-          "Version": "3.1008.0"
+          "Version": "3.1009.0"
         },
         {
           "Id": "VirtoCommerce.Subscription",
@@ -208,7 +200,7 @@
         },
         {
           "Id": "VirtoCommerce.Assets",
-          "Version": "3.1014.0"
+          "Version": "3.1015.0"
         },
         {
           "Id": "VirtoCommerce.BackupRestore",
@@ -292,7 +284,7 @@
         },
         {
           "Id": "VirtoCommerce.Notifications",
-          "Version": "3.1027.0"
+          "Version": "3.1028.0"
         },
         {
           "Id": "VirtoCommerce.Pages",
@@ -308,7 +300,7 @@
         },
         {
           "Id": "VirtoCommerce.XCart",
-          "Version": "3.1054.0"
+          "Version": "3.1055.0"
         },
         {
           "Id": "VirtoCommerce.XCatalog",
@@ -316,11 +308,11 @@
         },
         {
           "Id": "VirtoCommerce.Customer",
-          "Version": "3.1039.0"
+          "Version": "3.1041.0"
         },
         {
           "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1034.0"
+          "Version": "3.1035.0"
         },
         {
           "Id": "VirtoCommerce.CustomerReviews",
@@ -340,7 +332,7 @@
         },
         {
           "Id": "VirtoCommerce.Sitemaps",
-          "Version": "3.1009.0"
+          "Version": "3.1010.0"
         },
         {
           "Id": "VirtoCommerce.SalesRep",
@@ -377,6 +369,14 @@
         {
           "Id": "VirtoCommerce.CatalogCsvImportModule",
           "Version": "3.1011.0"
+        },
+        {
+          "Id": "VirtoCommerce.Orders",
+          "Version": "3.1030.0"
+        },
+        {
+          "Id": "VirtoCommerce.XOrder",
+          "Version": "3.1022.0"
         }
       ]
     }
