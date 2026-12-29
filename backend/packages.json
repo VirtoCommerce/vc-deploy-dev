@@ -264,10 +264,6 @@
           "Version": "3.1008.0"
         },
         {
-          "Id": "VirtoCommerce.MFA",
-          "Version": "3.1013.0"
-        },
-        {
           "Id": "VirtoCommerce.Passkeys",
           "Version": "3.1005.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.Customer",
           "Version": "3.1045.0"
+        },
+        {
+          "Id": "VirtoCommerce.MFA",
+          "Version": "3.1014.0"
         }
       ]
     },
