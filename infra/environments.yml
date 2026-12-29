@@ -36,7 +36,7 @@
       name: virtooz
       enabled: true
       imageRepository: virtopaasregistrymain.azurecr.io/vcpt/virtooz-app
-      imageTag: 2.4.0-pr-34-8666-fastmcp-4-upgrade-86666c82
+      imageTag: 2.4.0-pr-35-c7f1-dependency-reconnect-c7f185a6
       servicePlan: B1
       type: standalone
       hostname: virtooz-qa.govirto.com
