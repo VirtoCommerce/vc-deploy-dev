@@ -282,10 +282,6 @@
           "BlobName": "VirtoCommerce.Contracts_3.1012.0.zip"
         },
         {
-          "Id": "VirtoCommerce.MFA",
-          "BlobName": "VirtoCommerce.MFA_3.1013.0.zip"
-        },
-        {
           "Id": "VirtoCommerce.Passkeys",
           "BlobName": "VirtoCommerce.Passkeys_3.1005.0.zip"
         },
@@ -412,6 +408,10 @@
         {
           "Id": "VirtoCommerce.Customer",
           "BlobName": "VirtoCommerce.Customer_3.1045.0-alpha.1062.zip"
+        },
+        {
+          "Id": "VirtoCommerce.MFA",
+          "BlobName": "VirtoCommerce.MFA_3.1014.0-alpha.44.zip"
         }
       ]
     }
