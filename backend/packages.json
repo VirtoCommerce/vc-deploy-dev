@@ -360,10 +360,6 @@
           "Version": "3.1022.0"
         },
         {
-          "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1039.0"
-        },
-        {
           "Id": "VirtoCommerce.ElasticSearch8",
           "Version": "3.1014.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.XCatalog",
           "Version": "3.1030.0"
+        },
+        {
+          "Id": "VirtoCommerce.Xapi",
+          "Version": "3.1040.0"
         }
       ]
     },
