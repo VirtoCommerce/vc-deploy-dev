@@ -348,10 +348,6 @@
           "Version": "3.1019.0"
         },
         {
-          "Id": "VirtoCommerce.AdminShell",
-          "Version": "3.1111.0"
-        },
-        {
           "Id": "VirtoCommerce.ElasticSearch8",
           "Version": "3.1014.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "Version": "3.1108.0"
+        },
+        {
+          "Id": "VirtoCommerce.AdminShell",
+          "Version": "3.1112.0"
         }
       ]
     },
