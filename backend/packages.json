@@ -370,10 +370,6 @@
           "BlobName": "VirtoCommerce.Store_3.1023.0-pr-211-8a0e.zip"
         },
         {
-          "Id": "VirtoCommerce.Xapi",
-          "BlobName": "VirtoCommerce.Xapi_3.1040.0-pr-104-bcac.zip"
-        },
-        {
           "Id": "VirtoCommerce.ElasticSearch8",
           "BlobName": "VirtoCommerce.ElasticSearch8_3.1014.0-alpha.206.zip"
         },
@@ -416,6 +412,10 @@
         {
           "Id": "VirtoCommerce.XCatalog",
           "BlobName": "VirtoCommerce.XCatalog_3.1030.0-alpha.258.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Xapi",
+          "BlobName": "VirtoCommerce.Xapi_3.1040.0-alpha.253.zip"
         }
       ]
     }
