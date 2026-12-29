@@ -2,7 +2,7 @@
   "ManifestVersion": "2.0",
   "PlatformVersion": "3.1125.0",
   "PlatformImage": "ghcr.io/virtocommerce/platform",
-  "PlatformImageTag": "3.1125.0-pr-3223-034a-vcst-6608-login-on-behalf-3-034a8e2a",
+  "PlatformImageTag": "3.1125.0",
   "ModuleSources": [
     "https://raw.githubusercontent.com/VirtoCommerce/vc-modules/master/modules_v3.json"
   ],
@@ -19,25 +19,37 @@
           "BlobName": "VirtoCommerce.Datatrans_3.1004.0-pr-34-76a4.zip"
         },
         {
-          "BlobName": "VirtoCommerce.Payment_3.1019.0-pr-81-dfab.zip"
+          "BlobName": "VirtoCommerce.Payment_3.1019.0-pr-81-df2b.zip"
         },
         {
-          "BlobName": "VirtoCommerce.XCart_3.1056.0-pr-152-f601.zip"
+          "BlobName": "VirtoCommerce.XCart_3.1056.0-pr-152-365e.zip"
         },
         {
-          "BlobName": "VirtoCommerce.XOrder_3.1023.0-pr-68-0306.zip"
+          "BlobName": "VirtoCommerce.XOrder_3.1023.0-pr-56-0776.zip"
         },
         {
-          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1008.0-pr-16-bc3e.zip"
+          "BlobName": "VirtoCommerce.AuthorizeNetPayment_3.1008.0-pr-16-40fe.zip"
         },
         {
-          "BlobName": "VirtoCommerce.Customer_3.1043.0-pr-337-4711.zip"
+          "BlobName": "VirtoCommerce.Customer_3.1044.0-pr-337-c6e0.zip"
         },
         {
-          "BlobName": "VirtoCommerce.Xapi_3.1040.0-pr-109-5b92.zip"
+          "BlobName": "VirtoCommerce.SalesRep_3.1033.0-pr-58-f329.zip"
         },
         {
-          "BlobName": "VirtoCommerce.XCatalog_3.1030.0-pr-121-7da3.zip"
+          "BlobName": "VirtoCommerce.Xapi_3.1040.0-pr-106-f932.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1037.0-pr-174-62b5.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.MCP_3.1007.0-pr-11-17d2.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.MarketplaceVendor_3.1004.0-pr-207-5ca7.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.StateMachine_3.1005.0.zip"
         }
       ]
     },
@@ -54,10 +66,6 @@
         {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1111.0"
-        },
-        {
-          "Id": "VirtoCommerce.MCP",
-          "Version": "3.1007.0"
         },
         {
           "Id": "VirtoCommerce.Orders",
@@ -82,10 +90,6 @@
         {
           "Id": "VirtoCommerce.Notifications",
           "Version": "3.1028.0"
-        },
-        {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1036.0"
         },
         {
           "Id": "VirtoCommerce.SqlQueries",
@@ -114,10 +118,6 @@
         {
           "Id": "VirtoCommerce.Punchout",
           "Version": "3.1002.0"
-        },
-        {
-          "Id": "VirtoCommerce.SalesRep",
-          "Version": "3.1032.0"
         },
         {
           "Id": "VirtoCommerce.PageBuilderModule",
@@ -362,6 +362,10 @@
         {
           "Id": "VirtoCommerce.BackupRestore",
           "Version": "3.1011.0"
+        },
+        {
+          "Id": "VirtoCommerce.XCatalog",
+          "Version": "3.1029.0"
         },
         {
           "Id": "VirtoCommerce.XPickup",
