@@ -32,6 +32,27 @@
         },
         {
           "BlobName": "VirtoCommerce.Customer_3.1044.0-pr-337-c6e0.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.SalesRep_3.1033.0-pr-58-f329.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.Xapi_3.1041.0-pr-106-5d50.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.ProfileExperienceApiModule_3.1037.0-pr-174-7a9a.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.MCP_3.1007.0-pr-11-17d2.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.MarketplaceVendor_3.1004.0-pr-207-b67d.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.StateMachine_3.1005.0.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.AccountLockout_3.1001.0-pr-2-18a7.zip"
         }
       ]
     },
@@ -48,10 +69,6 @@
         {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1111.0"
-        },
-        {
-          "Id": "VirtoCommerce.MCP",
-          "Version": "3.1007.0"
         },
         {
           "Id": "VirtoCommerce.Orders",
@@ -76,10 +93,6 @@
         {
           "Id": "VirtoCommerce.Notifications",
           "Version": "3.1028.0"
-        },
-        {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1036.0"
         },
         {
           "Id": "VirtoCommerce.SqlQueries",
@@ -108,10 +121,6 @@
         {
           "Id": "VirtoCommerce.Punchout",
           "Version": "3.1002.0"
-        },
-        {
-          "Id": "VirtoCommerce.SalesRep",
-          "Version": "3.1032.0"
         },
         {
           "Id": "VirtoCommerce.PageBuilderModule",
@@ -376,10 +385,6 @@
         {
           "Id": "VirtoCommerce.Core",
           "Version": "3.1017.0"
-        },
-        {
-          "Id": "VirtoCommerce.Xapi",
-          "Version": "3.1039.0"
         },
         {
           "Id": "VirtoCommerce.Assets",
