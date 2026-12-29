@@ -384,10 +384,6 @@
           "Version": "3.1016.0"
         },
         {
-          "Id": "VirtoCommerce.Customer",
-          "Version": "3.1044.0"
-        },
-        {
           "Id": "VirtoCommerce.XCatalog",
           "Version": "3.1030.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.Store",
           "Version": "3.1023.0"
+        },
+        {
+          "Id": "VirtoCommerce.Customer",
+          "Version": "3.1045.0"
         }
       ]
     },
