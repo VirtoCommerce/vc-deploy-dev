@@ -134,10 +134,6 @@
           "BlobName": "VirtoCommerce.AzureBlobAssets_3.1011.0-alpha.208.zip"
         },
         {
-          "Id": "VirtoCommerce.XCatalog",
-          "BlobName": "VirtoCommerce.XCatalog_3.1029.0-alpha.256.zip"
-        },
-        {
           "Id": "VirtoCommerce.XRecommend",
           "BlobName": "VirtoCommerce.XRecommend_3.1005.0-alpha.85.zip"
         },
@@ -416,6 +412,10 @@
         {
           "Id": "VirtoCommerce.Customer",
           "BlobName": "VirtoCommerce.Customer_3.1044.0-alpha.1060.zip"
+        },
+        {
+          "Id": "VirtoCommerce.XCatalog",
+          "BlobName": "VirtoCommerce.XCatalog_3.1030.0-alpha.258.zip"
         }
       ]
     }
