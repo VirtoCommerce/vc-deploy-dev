@@ -102,7 +102,6 @@
       Search__ElasticAppSearch__PrivateApiKey: elasticappsearch
       Notifications__SendGrid__ApiKey: sendkey
       Notifications__Smtp__Password: smtppasswordyandex
-      PushNotifications__HubUrl: pushnotifications-huburl-vcptcore-loadtest
       APPLICATIONINSIGHTS_CONNECTION_STRING: appinsights-connectionstring-vcptcore-loadtest
       Search__OpenSearch__Password: opensearch-password
       Search__AzureSearch__Key: azureseearchkey
