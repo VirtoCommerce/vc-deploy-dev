@@ -34,8 +34,8 @@
         },
         {
           "Id": "VirtoCommerce.XCatalog",
-          "Version": "3.1030.0-pr-121-7da3",
-          "BlobName": "VirtoCommerce.XCatalog_3.1030.0-pr-121-7da3.zip"
+          "Version": "3.1030.0-pr-121-57b1",
+          "BlobName": "VirtoCommerce.XCatalog_3.1030.0-pr-121-57b1.zip"
         },
         {
           "Id": "VirtoCommerce.AuthorizeNetPayment",
@@ -51,6 +51,9 @@
           "Id": "VirtoCommerce.XCart",
           "Version": "3.1056.0-pr-152-365e",
           "BlobName": "VirtoCommerce.XCart_3.1056.0-pr-152-365e.zip"
+        },
+        {
+          "BlobName": "VirtoCommerce.AvalaraTax_3.1011.0-pr-91-42ab.zip"
         }
       ]
     },
@@ -63,10 +66,6 @@
         {
           "Id": "VirtoCommerce.AdminShell",
           "Version": "3.1111.0"
-        },
-        {
-          "Id": "VirtoCommerce.AvalaraTax",
-          "Version": "3.1010.0"
         },
         {
           "Id": "VirtoCommerce.Content",
