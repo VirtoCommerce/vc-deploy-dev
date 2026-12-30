@@ -22,10 +22,6 @@
           "BlobName": "VirtoCommerce.SeqLog_3.800.0.zip"
         },
         {
-          "Id": "VirtoCommerce.Contentful",
-          "BlobName": "VirtoCommerce.Contentful_3.1002.0-alpha.130.zip"
-        },
-        {
           "Id": "VirtoCommerce.ElasticSearch",
           "BlobName": "VirtoCommerce.ElasticSearch_3.807.0-alpha.292.zip"
         },
@@ -412,6 +408,10 @@
         {
           "Id": "VirtoCommerce.MCP",
           "BlobName": "VirtoCommerce.MCP_3.1008.0-alpha.28.zip"
+        },
+        {
+          "Id": "VirtoCommerce.Contentful",
+          "BlobName": "VirtoCommerce.Contentful_3.1002.0-alpha.156.zip"
         }
       ]
     }
