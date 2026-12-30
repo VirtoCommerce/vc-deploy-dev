@@ -46,10 +46,6 @@
           "BlobName": "VirtoCommerce.GoogleSSO_3.1003.0.zip"
         },
         {
-          "Id": "VirtoCommerce.AzureAD",
-          "BlobName": "VirtoCommerce.AzureAD_3.1003.0.zip"
-        },
-        {
           "Id": "VirtoCommerce.FileSystemAssets",
           "BlobName": "VirtoCommerce.FileSystemAssets_3.1006.0.zip"
         },
@@ -412,6 +408,10 @@
         {
           "Id": "VirtoCommerce.OpenIdConnectModule",
           "BlobName": "VirtoCommerce.OpenIdConnectModule_3.1002.0-alpha.64.zip"
+        },
+        {
+          "Id": "VirtoCommerce.AzureAD",
+          "BlobName": "VirtoCommerce.AzureAD_3.1004.0-alpha.97.zip"
         }
       ]
     }
