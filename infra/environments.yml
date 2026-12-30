@@ -5,7 +5,7 @@
   platform:
     dbProvider: AzureSQL Database
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
-    imageTag: 3.1125.0-d257567
+    imageTag: 3.1125.0-37aa210
     sqlReplica: false
     redis:
       service: redis-uat-vc03-redis-cluster.redis-cluster:6379
@@ -52,7 +52,7 @@
     config:
       APPINSIGHTS_INSTRUMENTATIONKEY: adc98546-3f8a-4462-a0b2-7c822b5565ba
     themes:
-      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.6.0-rics-3-6-0-gd2f28c8.zip
+      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.6.0-rics-3-6-0-gd073c75.zip
   customApps:
     app1:
       enabled: false
