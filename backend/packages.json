@@ -282,10 +282,6 @@
           "BlobName": "VirtoCommerce.Cart_3.1021.0.zip"
         },
         {
-          "Id": "VirtoCommerce.MCP",
-          "BlobName": "VirtoCommerce.MCP_3.1007.0.zip"
-        },
-        {
           "Id": "VirtoCommerce.TaskManagement",
           "BlobName": "VirtoCommerce.TaskManagement_3.1011.0.zip"
         },
@@ -412,6 +408,10 @@
         {
           "Id": "VirtoCommerce.AdminAngularJs",
           "BlobName": "VirtoCommerce.AdminAngularJs_3.1109.0-alpha.46.zip"
+        },
+        {
+          "Id": "VirtoCommerce.MCP",
+          "BlobName": "VirtoCommerce.MCP_3.1008.0-alpha.28.zip"
         }
       ]
     }
