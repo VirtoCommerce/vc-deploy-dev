@@ -32,10 +32,6 @@
           "Version": "3.1003.0"
         },
         {
-          "Id": "VirtoCommerce.GoogleSSO",
-          "Version": "3.1003.0"
-        },
-        {
           "Id": "VirtoCommerce.OpenTelemetry",
           "Version": "3.1002.0"
         },
@@ -405,6 +401,10 @@
         },
         {
           "Id": "VirtoCommerce.AzureAD",
+          "Version": "3.1004.0"
+        },
+        {
+          "Id": "VirtoCommerce.GoogleSSO",
           "Version": "3.1004.0"
         }
       ]
