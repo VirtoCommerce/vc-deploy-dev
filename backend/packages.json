@@ -324,10 +324,6 @@
           "Version": "3.1014.0"
         },
         {
-          "Id": "VirtoCommerce.ProfileExperienceApiModule",
-          "Version": "3.1036.0"
-        },
-        {
           "Id": "VirtoCommerce.OpenSearch",
           "Version": "3.1006.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.Xapi",
           "Version": "3.1041.0"
+        },
+        {
+          "Id": "VirtoCommerce.ProfileExperienceApiModule",
+          "Version": "3.1037.0"
         }
       ]
     },
