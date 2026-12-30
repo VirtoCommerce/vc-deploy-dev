@@ -148,10 +148,6 @@
           "Version": "3.1015.0"
         },
         {
-          "Id": "VirtoCommerce.Payment",
-          "Version": "3.1018.0"
-        },
-        {
           "Id": "VirtoCommerce.CatalogPublishing",
           "Version": "3.1012.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.OpenIdConnectModule",
           "Version": "3.1002.0"
+        },
+        {
+          "Id": "VirtoCommerce.Payment",
+          "Version": "3.1019.0"
         }
       ]
     },
