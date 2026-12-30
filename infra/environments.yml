@@ -1,11 +1,11 @@
-- name: vcptcore-summit
+- name: vcptcore-rics
   gitops: true
   production: false
   servicePlan: B1
   platform:
     dbProvider: AzureSQL Database
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/platform
-    imageTag: 3.1125.0-b386489
+    imageTag: 3.1125.0-d257567
     sqlReplica: false
     redis:
       service: redis-uat-vc03-redis-cluster.redis-cluster:6379
@@ -26,38 +26,40 @@
       # dealer map has nothing to plot. The exception text names this exact key.
       Search__PickupLocationFullTextSearchEnabled: true
       # --- UCP buyer agent over MCP (added 2026-11-24, list_orders test of VirtoCommerce/vc-module-ucp#15) ---
-      UCP__DefaultStoreId: northgate-store
-      UCP__DefaultCurrency: USD
+      UCP__DefaultStoreId: rics-store
+      UCP__DefaultCurrency: GBP
       UCP__DefaultCultureName: en-US
-      UCP__StorefrontOrigin: "https://front-vcptcore-summit.govirto.com"
-      UCP__UcpBaseUrl: "https://front-vcptcore-summit.govirto.com/ucp/v1"
-      UCP__HandoffUrlTemplate: "https://front-vcptcore-summit.govirto.com/checkout?ucp_session={token}"
+      UCP__StorefrontOrigin: "https://front-vcptcore-rics.govirto.com"
+      UCP__UcpBaseUrl: "https://front-vcptcore-rics.govirto.com/ucp/v1"
+      UCP__HandoffUrlTemplate: "https://front-vcptcore-rics.govirto.com/checkout?ucp_session={token}"
       # The MCP endpoint as an OAuth-protected resource, so the agent's OAuth client can be scoped to it (RFC 8707).
-      Authorization__Resources__0: https://front-vcptcore-summit.govirto.com/ucp/mcp
+      Authorization__Resources__0: https://front-vcptcore-rics.govirto.com/ucp/mcp
       Authorization__OAuthLoginPath: /oauth/authorize
-      Authorization__OAuthLoginPaths__0__Host: vcptcore-summit.govirto.com
+      Authorization__OAuthLoginPaths__0__Host: vcptcore-rics.govirto.com
       MCP__Scopes__ucp__AllowSelfRegisteredClients: true
       # Behind the ingress the platform sees http; without this the OAuth issuer is http:// and no client accepts it (virtostart sets it too).
       ASPNETCORE_FORWARDEDHEADERS_ENABLED: true
       # Admin UI at the site root (vc-environment). Unset, the AngularJS admin (priority 100) owns "/" and
       # Admin Shell sits at /apps/admin-shell/. Needs platform 3.1093+.
       VirtoCommerce__PlatformUI__RootApp: admin-shell
-      # Hosts that no store claims (front-vcptcore-summit, the empty pop-up host) open this store.
-      VirtoCommerce__Stores__DefaultStore: northgate-store
+      # Hosts that no store claims (the default front host) open this store.
+      VirtoCommerce__Stores__DefaultStore: rics-store
+      # Test cards for subscriptions; no payment provider is connected on this demo stand.
+      ProductSubscription__EnableMockPaymentMethod: true
   storefront:
     imageRepository: virtopaasregistrymain.azurecr.io/vcptcore/storefront
     imageTag: 6.0
     config:
       APPINSIGHTS_INSTRUMENTATIONKEY: adc98546-3f8a-4462-a0b2-7c822b5565ba
     themes:
-      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.5.0-summit-3-5-0-gbdc033b.zip
+      FE: https://vc3prerelease.blob.core.windows.net/demo/vc-frontend-next-3.6.0-rics-3-6-0-gd2f28c8.zip
   customApps:
     app1:
       enabled: false
     app2:
       enabled: false
   routes:
-  - host: front-vcptcore-summit.govirto.com
+  - host: front-vcptcore-rics.govirto.com
     root: FE
     paths:
     - path: /xapi
@@ -100,7 +102,7 @@
       route: platform
     - path: /api/otp
       route: platform
-  - host: vcptcore-summit-northgate.govirto.com
+  - host: vcptcore-rics-uk.govirto.com
     root: FE
     paths:
     - path: /xapi
@@ -143,93 +145,7 @@
       route: platform
     - path: /api/otp
       route: platform
-  - host: vcptcore-summit-brightwell.govirto.com
-    root: FE
-    paths:
-    - path: /xapi
-      route: platform
-    - path: /files
-      route: platform
-    - path: /connect/token
-      route: platform
-    - path: /connect/authorize
-      route: platform
-    - path: /connect/session
-      route: platform
-    - path: /.well-known/openid-configuration
-      route: platform
-    - path: /.well-known/oauth-authorization-server
-      route: platform
-    - path: /.well-known/oauth-protected-resource
-      route: platform
-    - path: /.well-known/jwks
-      route: platform
-    - path: /ucp
-      route: platform
-    - path: /.well-known/ucp
-      route: platform
-    - path: /graphql
-      route: platform
-    - path: /revoke/token
-      route: platform
-    - path: /api/files
-      route: platform
-    - path: /externalsignin
-      route: platform
-    - path: /signin-oidc
-      route: platform
-    - path: /signin-google
-      route: platform
-    - path: /modules
-      route: platform
-    - path: /api/mfa
-      route: platform
-    - path: /api/otp
-      route: platform
-  - host: vcptcore-summit-harbor.govirto.com
-    root: FE
-    paths:
-    - path: /xapi
-      route: platform
-    - path: /files
-      route: platform
-    - path: /connect/token
-      route: platform
-    - path: /connect/authorize
-      route: platform
-    - path: /connect/session
-      route: platform
-    - path: /.well-known/openid-configuration
-      route: platform
-    - path: /.well-known/oauth-authorization-server
-      route: platform
-    - path: /.well-known/oauth-protected-resource
-      route: platform
-    - path: /.well-known/jwks
-      route: platform
-    - path: /ucp
-      route: platform
-    - path: /.well-known/ucp
-      route: platform
-    - path: /graphql
-      route: platform
-    - path: /revoke/token
-      route: platform
-    - path: /api/files
-      route: platform
-    - path: /externalsignin
-      route: platform
-    - path: /signin-oidc
-      route: platform
-    - path: /signin-google
-      route: platform
-    - path: /modules
-      route: platform
-    - path: /api/mfa
-      route: platform
-    - path: /api/otp
-      route: platform
-  - host: vcptcore-summit-popup.govirto.com
+  - host: vcptcore-rics-mena.govirto.com
     root: FE
     paths:
     - path: /xapi
