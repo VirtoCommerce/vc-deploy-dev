@@ -140,10 +140,6 @@
           "Version": "3.1012.0"
         },
         {
-          "Id": "VirtoCommerce.CustomerReviews",
-          "Version": "3.1015.0"
-        },
-        {
           "Id": "VirtoCommerce.Sitemaps",
           "Version": "3.1011.0"
         },
@@ -406,6 +402,10 @@
         {
           "Id": "VirtoCommerce.Contentful",
           "Version": "3.1002.0"
+        },
+        {
+          "Id": "VirtoCommerce.CustomerReviews",
+          "Version": "3.1016.0"
         }
       ]
     },
